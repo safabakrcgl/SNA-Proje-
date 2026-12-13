@@ -1,0 +1,7 @@
+scope,branch,period,n_decisions_annotated,n_decisions_with_missed,mean_jaccard_nonempty,null_jaccard_nonempty,mean_jaccard_all,null_jaccard_all
+overall,all,2006-2025,300,60,0.5417,0.0016,0.9083,0.7063
+criminal,criminal,2006-2025,150,30,0.5833,0.0032,0.9167,0.7013
+civil,civil,2006-2025,150,30,0.5,0.0023,0.9,0.7117
+2006-2010,all,2006-2010,100,20,0.45,0.0026,0.89,0.7229
+2011-2016,all,2011-2016,100,20,0.425,0.004,0.885,0.7231
+2017-2025,all,2017-2025,100,20,0.75,0.0046,0.95,0.6733

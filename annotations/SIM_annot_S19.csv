@@ -1,0 +1,152 @@
+decision_id,ref_seq,raw_text,v0_string,law_id,article_id,provision_id,paragraph_no,section,law_resolved_from,ref_role,in_text_check,law_in_text_check,anachronism,fix_applied,annot_verdict,annot_correct_law_id,annot_correct_article,annot_ref_role,annotator
+YRG_12HD_2009_15059_2009_22629,1,"İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 15.60. TL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 16/11/2009 gününde oybirliğiyle karar verildi.",2004:366,2004,2004:366,2004:366,4.0,result,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_12HD_2009_15059_2009_22629,2,"HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 15.60. TL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 16/11/2009 gününde oybirliğiyle karar verildi.",1086:438,1086,1086:438,1086:438,4.0,result,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_12HD_2010_40_2010_12568,1,"İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA), 15,60 TL onama harcı alındığından mahsubuna bakiye, 1,55 TL harcın temyiz eden davacı vekilinden alınmasına, davalı vekilinin harçtan muaf olma",2004:366,2004,2004:366,2004:366,4.0,result,abbreviation,applied,1,1,,,wrong_law,6100,,applied,S19
+YRG_12HD_2010_40_2010_12568,2,"HUMK. 438. maddeleri uyarınca (ONANMASINA), 15,60 TL onama harcı alındığından mahsubuna bakiye, 1,55 TL harcın temyiz eden davacı vekilinden alınmasına, davalı vekilinin harçtan muaf olmasına, 24.05.2",1086:438,1086,1086:438,1086:438,4.0,result,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_12HD_2016_18929_2017_3449,1,"İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğind",6100:366,2004,2004:366,2004:366,4.0,result,abbreviation,applied,1,1,,R_IIK_366,wrong_law,5271,,applied,S19
+YRG_12HD_2016_18929_2017_3449,2,"HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 g",6102:438,1086,1086:438,1086:438,4.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S19
+YRG_12HD_2017_1513_2017_4764,1,"İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğind",6100:366,2004,2004:366,2004:366,4.0,result,abbreviation,applied,1,1,,R_IIK_366,not_statute,,,applied,S19
+YRG_12HD_2017_1513_2017_4764,2,"HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 g",6102:438,1086,1086:438,1086:438,4.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S19
+YRG_12HD_2018_14222_2019_17026,1,"uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken ",5311:,5311,5311:,5311:,4.0,result,number,amending_pointer,1,1,,,correct,,,amending_pointer,S19
+YRG_12HD_2018_14222_2019_17026,2,"HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 25/11/2019 gününde oy birliğiyle ka",6100:370,6100,6100:370,6100:370,4.0,result,number,applied,1,1,0.0,,correct,,,applied,S19
+YRG_12HD_2021_6147_2021_7340,1,"uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken ",5311:,5311,5311:,5311:,4.0,result,number,amending_pointer,1,1,,,correct,,,amending_pointer,S19
+YRG_12HD_2021_6147_2021_7340,2,"HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 59,30 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 13/09/2021 gününde oy birliğiyle ka",6100:370,6100,6100:370,6100:370,4.0,result,number,applied,1,1,0.0,,correct,,,applied,S19
+YRG_13CD_2019_10214_2020_1021,1,"6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi uyarınca ve 191. madde hükümleri çerçevesinde yeniden değerlendirme yapılarak, sonucuna göre sanığın hukuki durumunun yeniden değ",6545:68,6545,6545:68,6545:68,7.0,reasoning,number,amending_pointer,1,1,,,correct,,,amending_pointer,S19
+YRG_13CD_2019_10214_2020_1021,2,"TCK'nın 191. maddesi uyarınca ve 191. madde hükümleri çerçevesinde yeniden değerlendirme yapılarak, sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alına",90:191,90,90:191,90:191,7.0,reasoning,context,applied,1,0,,,correct,,,applied,S19
+YRG_13CD_2019_10214_2020_1021,3,"TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususu infaz aşamasında gözetilmesi olanaklı kabul edilerek bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline iliş",90:58,90,90:58,90:58,7.0,reasoning,context,applied,1,0,,,correct,,,applied,S19
+YRG_13CD_2019_10214_2020_1021,4,"TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu madded",5237:53,5237,5237:53,5237:53,7.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_13CD_2019_10214_2020_1021,5,"CMK'nın 193/1 ve 196/5. uyarınca bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtl",1402:193/1,5271,5271:193,5271:193/1,10.0,reasoning,abbreviation,applied,1,1,,R_NEAREST_LAW,wrong_law,1086,,applied,S19
+YRG_13CD_2019_10214_2020_1021,6,"CMK'nın 193/1 ve 196/5. uyarınca bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtl",1402:196/5,1402,1402:196,1402:196/5,10.0,reasoning,context,applied,1,0,,,not_statute,,,applied,S19
+YRG_13CD_2019_10214_2020_1021,7,"TCK’nın 39. maddesinin uygulanmaması ihtimaline ilişkin CMK'nın 226. maddesi uyarınca ek savunma hakkı tanınmadan yazılı şekilde uygulama yapılarak savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş",5237:39,5237,5237:39,5237:39,13.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_13CD_2019_10214_2020_1021,8,"CMK'nın 226. maddesi uyarınca ek savunma hakkı tanınmadan yazılı şekilde uygulama yapılarak savunma haklarının kısıtlanması,
+Bozmayı gerektirmiş, sanık ... vasisi ile sanık ...’ün temyiz itirazları bu",1402:226,5271,5271:226,5271:226,13.0,reasoning,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S19
+YRG_19CD_2015_2406_2015_2308,1,"SI : 2011/353 (E) ve 2011/843 (K)
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği",5846:,5846,5846:,5846:,6.0,header,number,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,1,"TCK'nun 81/1, 35/2, 29/1, 62/1, CMUK.nun 326/son, 53/1, 63/1, 54. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur .",5237:81/1,5237,5237:81,5237:81/1,4.0,header,number,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,2,"TCK'nun 81/1, 35/2, 29/1, 62/1, CMUK.nun 326/son, 53/1, 63/1, 54. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur .",5237:35/2,5237,5237:35,5237:35/2,4.0,header,number,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,3,"TCK'nun 81/1, 35/2, 29/1, 62/1, CMUK.nun 326/son, 53/1, 63/1, 54. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur .",5237:29/1,5237,5237:29,5237:29/1,4.0,header,number,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,4,"TCK'nun 81/1, 35/2, 29/1, 62/1, CMUK.nun 326/son, 53/1, 63/1, 54. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur .",5237:62/1,5237,5237:62,5237:62/1,4.0,header,number,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,5,"CMUK.nun 326/son, 53/1, 63/1, 54. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur ...’ı kasten öldürmeye teşebbüs s",914:326/son,1412,1412:326,1412:326/son,4.0,header,abbreviation,applied,1,1,,R_NEAREST_LAW,not_statute,,,applied,S19
+YRG_1CD_2015_5202_2017_73,6,"CMUK.nun 326/son, 53/1, 63/1, 54. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur ...’ı kasten öldürmeye teşebbüs s",914:53/1,914,914:53,914:53/1,4.0,header,context,applied,1,0,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,7,"CMUK.nun 326/son, 53/1, 63/1, 54. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur ...’ı kasten öldürmeye teşebbüs s",914:63/1,914,914:63,914:63/1,4.0,header,context,applied,1,0,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,8,"CMUK.nun 326/son, 53/1, 63/1, 54. maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur ...’ı kasten öldürmeye teşebbüs s",914:54,914,914:54,914:54,4.0,header,context,applied,1,0,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,9,"TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322.",5237:53/1,5237,5237:53,5237:53/1,7.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,10,"CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün ""Anayasa Mahkemesinin iptal kararındaki hususlar g",914:322,1412,1412:322,1412:322,7.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,11,"TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün ""Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine"" şeklinde değiştirilmesine karar verilmek sur",5237:53/3,5237,5237:53,5237:53/3,7.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2015_5202_2017_73,12,"TCK'nun 53/1-2-3. maddelerinin tatbikine"" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 23/01/2017 gününde oybirliği ile karar verildi.",5237:53/2,5237,5237:53,5237:53/2,7.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2016_237_2016_574,1,"TCK'nun 106/1, 62 maddeleri uyarınca 5 ay hapis cezası
+2-TCK'nun 81, 35, 29/1, 62, CMUK'nun 326/son maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası
+TÜRK MİLLETİ ADINA
+Sanık ...'nın müdafiinin 1 haft",5237:106/1,5237,5237:106,5237:106/1,4.0,header,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2016_237_2016_574,2,"TCK'nun 81, 35, 29/1, 62, CMUK'nun 326/son maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası
+TÜRK MİLLETİ ADINA
+Sanık ...'nın müdafiinin 1 haftalık yasal süre içindeki temyiz isteminden sonra, cezaevi",5237:81,5237,5237:81,5237:81,5.0,header,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2016_237_2016_574,3,"TCK'nun 81, 35, 29/1, 62, CMUK'nun 326/son maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası
+TÜRK MİLLETİ ADINA
+Sanık ...'nın müdafiinin 1 haftalık yasal süre içindeki temyiz isteminden sonra, cezaevi",5237:35,5237,5237:35,5237:35,5.0,header,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2016_237_2016_574,4,"TCK'nun 81, 35, 29/1, 62, CMUK'nun 326/son maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası
+TÜRK MİLLETİ ADINA
+Sanık ...'nın müdafiinin 1 haftalık yasal süre içindeki temyiz isteminden sonra, cezaevi",5237:29/1,5237,5237:29,5237:29/1,5.0,header,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2016_237_2016_574,5,"TCK'nun 81, 35, 29/1, 62, CMUK'nun 326/son maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası
+TÜRK MİLLETİ ADINA
+Sanık ...'nın müdafiinin 1 haftalık yasal süre içindeki temyiz isteminden sonra, cezaevi",5237:62,5237,5237:62,5237:62,5.0,header,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_1CD_2016_237_2016_574,6,"CMUK'nun 326/son maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası
+TÜRK MİLLETİ ADINA
+Sanık ...'nın müdafiinin 1 haftalık yasal süre içindeki temyiz isteminden sonra, cezaevinden gönderdiği 28.01.2016",6136:326/son,1412,1412:326,1412:326/son,5.0,header,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S19
+YRG_20HD_2009_306_2009_1164,1,"it tarihinden önce 16.04.1975 tarihinde 1744 Sayılı Yasaya göre ilanı yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye v",1744:,1744,1744:,1744:,7.0,reasoning,number,applied,1,1,,,wrong_article,,1,applied,S19
+YRG_20HD_2019_5202_2019_7442,1,"rarı verilmiştir.
+Türk Medenî Kanununun 411. maddesine göre, “Vesayet işlerinde yetki, küçüğün veya kısıtlının yerleşim yerindeki vesayet dairelerine aittir.” Aynı Kanunun 19/1. maddesi uyarınca “Yerl",4721:411,4721,4721:411,4721:411,10.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_20HD_2019_5202_2019_7442,2,"sayet dairelerine aittir.” Aynı Kanunun 19/1. maddesi uyarınca “Yerleşim yeri bir kimsenin sürekli kalma niyetiyle oturduğu yerdir.”
+.... yapılan araştırmaya göre dava tarihi itibarıyla kısıtlı adayın",4721:19,4721,4721:19,4721:19,10.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_20HD_2019_5202_2019_7442,3,HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanunun 36/3. maddesi gereğince ..... YARGI YERİ OLARAK BELİRLENMESİNE 12/12/2019 tarihinde oy birliğiyle karar verildi.,6100:21,6100,6100:21,6100:21,12.0,result,number,applied,1,1,0.0,,correct,,,applied,S19
+YRG_20HD_2019_5202_2019_7442,4,HMK’nın 21 ve 22. maddeleri ile 5235 sayılı Kanunun 36/3. maddesi gereğince ..... YARGI YERİ OLARAK BELİRLENMESİNE 12/12/2019 tarihinde oy birliğiyle karar verildi.,6100:22,6100,6100:22,6100:22,12.0,result,number,applied,1,1,0.0,,correct,,,applied,S19
+YRG_20HD_2019_5202_2019_7442,5,5235 sayılı Kanunun 36/3. maddesi gereğince ..... YARGI YERİ OLARAK BELİRLENMESİNE 12/12/2019 tarihinde oy birliğiyle karar verildi.,5235:36/3,5235,5235:36,5235:36/3,12.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_21HD_2008_3504_2008_4686,1,"506 sayılı Yasa’nın 79. maddesinde belirtilen sigortalının gün sayısını, kazanç durumunu, çalışma tarihleriyle birlikte ortaya koyan aylık sigorta gün bilgileri ile Sosyal Sigorta İşlemleri Yönetmeliğ",506:79/10,506,506:79,506:79/10,10.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_21HD_2008_3504_2008_4686,2,"506  sayılı  Yasanın  79/10.
+maddesine dayalı sigortalılığın tespiti davaları yönünden kabul edilen ilkelere uygun biçimde belirlenmelidir. Zira, sigortalılığın başlangıcına yönelik her dava sigortalı",506:79,506,506:79,506:79,10.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_21HD_2008_3504_2008_4686,3,"506 sayılı Yasanın 2, 6, 9 ve 79/10. maddeleri gereğince kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+Öte yandan  mahkemenin kabul şekli bakımından 506. sayılı Yasa'nın 116. maddesine ",506:2,506,506:2,506:2,12.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_21HD_2008_3504_2008_4686,4,"506 sayılı Yasanın 2, 6, 9 ve 79/10. maddeleri gereğince kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+Öte yandan  mahkemenin kabul şekli bakımından 506. sayılı Yasa'nın 116. maddesine ",506:6,506,506:6,506:6,12.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_21HD_2008_3504_2008_4686,5,"506 sayılı Yasanın 2, 6, 9 ve 79/10. maddeleri gereğince kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+Öte yandan  mahkemenin kabul şekli bakımından 506. sayılı Yasa'nın 116. maddesine ",506:9,506,506:9,506:9,12.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_21HD_2008_3504_2008_4686,6,l şekli bakımından 506. sayılı Yasa'nın 116. maddesine göre tahsis talep tarihini takip eden aybaşı olan 1.3.2007 tarihinden itibaren  yaşlılık aylığına hak kazandığının tesbitine  karar verilmesi ger,506:116,506,506:116,506:116,13.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2009_38708_2010_2030,1,5728 sayılı Yasa’nın 562.maddesi ile değişik 5271 sayılı CMK.nun 231.maddesi uyarınca; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendi,5728:562,5728,5728:562,5728:562,6.0,reasoning,number,amending_pointer,1,1,,,correct,,,amending_pointer,S19
+YRG_2CD_2009_38708_2010_2030,2,"CMK.nun 231.maddesi uyarınca; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş sanı",5271:231,5271,5271:231,5271:231,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2009_44535_2010_2410,1,"TCK.nun 66/1-e, 66/2 ve 67/4. maddelerine göre hesaplanan 6 yıllık zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin ",5237:66/1-e,5237,5237:66,5237:66/1-e,6.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2009_44535_2010_2410,2,"TCK.nun 66/1-e, 66/2 ve 67/4. maddelerine göre hesaplanan 6 yıllık zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin ",5237:66/2,5237,5237:66,5237:66/2,6.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2009_44535_2010_2410,3,"TCK.nun 66/1-e, 66/2 ve 67/4. maddelerine göre hesaplanan 6 yıllık zamanaşımının suç ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin ",5237:67/4,5237,5237:67,5237:67/4,6.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2009_44535_2010_2410,4,"CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının 5271 Sayılı CMK.nun 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 02.02.2010 gününde oybirliğiyle karar verildi.",1412:322,1412,1412:322,1412:322,6.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2009_44535_2010_2410,5,"CMK.nun 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 02.02.2010 gününde oybirliğiyle karar verildi.",5271:223/8,5271,5271:223,5271:223/8,6.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2009_54036_2010_16100,1,5728 sayılı Yasa’nın 562.maddesi ile değişik 5271 sayılı CMK.nun 231.maddesi uyarınca; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendi,5728:562,5728,5728:562,5728:562,9.0,reasoning,number,amending_pointer,1,1,,,correct,,,amending_pointer,S19
+YRG_2CD_2009_54036_2010_16100,2,"CMK.nun 231.maddesi uyarınca; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, san",5271:231,5271,5271:231,5271:231,9.0,reasoning,number,applied,1,1,,,wrong_article,,232,applied,S19
+YRG_2CD_2023_8548_2023_9723,1,"5275 sayılı Kanun'un 108/2. maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, ilamın tamamının tekerrüre esas alınması ile yazılı şekilde karar verilmesi,
+Bo",5275:108/2,5275,5275:108,5275:108/2,16.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,2,"Ceza Muhakemeleri Usulü Kanunu'nun 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılık yeniden yargılanmayı gerektirmediğinden, 1412 sayılı Kanun’un 322. maddesi uyarınca sanık",1412:321,1412,1412:321,1412:321,17.0,reasoning,number,applied,1,1,,,wrong_article,,324,applied,S19
+YRG_2CD_2023_8548_2023_9723,3,"1412 sayılı Kanun’un 322. maddesi uyarınca sanık hakkında tekerrür hükümlerinin uygulanmasıyla ilgili olan hüküm fıkrasının çıkartılarak, yerine ""sanığın adli sicil kaydına esas alınan Afşin Asliye Ce",1412:322,1412,1412:322,1412:322,17.0,reasoning,number,applied,1,1,,,not_statute,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,4,"rar sayılı ilamında 6136 saylı Yasa'nın 13/1. maddesindeki suç nedeniyle hükmolunan 6.375,00 TL adlî para cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınarak, sanık hakkında hükmolunan hapis ",6136:13/1,6136,6136:13,6136:13/1,17.0,reasoning,context,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,5,"5237 sayılı Türk Ceza Kanunu'nun 64. ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/8. maddeleri gereği kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+2. Katılan sıfatını alabile",5237:64,5237,5237:64,5237:64,19.0,reasoning,number,applied,1,1,,,wrong_law,1086,,applied,S19
+YRG_2CD_2023_8548_2023_9723,6,"Ceza Muhakemesi Kanunu'nun 223/8. maddeleri gereği kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+2. Katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan ve 5271 sayı",5271:223/8,5271,5271:223,5271:223/8,19.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,7,"5271 sayılı Kanun'un 260/1. maddesi uyarınca hükmü temyiz hakkı bulunduğu belirlenen şikâyetçi İçişleri Bakanlığının, duruşmadan usulüne uygun haberdar edilmediği, yapılan iade işlemi üzerine şikâyetç",5271:260/1,5271,5271:260,5271:260/1,20.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,8,"5271 sayılı Kanun'un 233 ve 234. maddelerine aykırı davranılması,
+3. Sanık ... hakkında trafik güvenliğini tehlikeye sokma suçu bakımından; Anayasa Mahkemesinin, 02.08.2022 tarihli ve 31911 sayılı Res",5271:233,5271,5271:233,5271:233,21.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,9,"5271 sayılı Kanun'un 233 ve 234. maddelerine aykırı davranılması,
+3. Sanık ... hakkında trafik güvenliğini tehlikeye sokma suçu bakımından; Anayasa Mahkemesinin, 02.08.2022 tarihli ve 31911 sayılı Res",5271:234,5271,5271:234,5271:234,21.0,reasoning,number,applied,1,1,,,not_statute,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,10,"7188 sayılı Kanun'un 31. maddesiyle eklenen geçici 5. maddenin (d) bendinde yer alan ""... kovuşturma evresine geçilmiş, hükme bağlanmış..."" ibaresinin ""... Seri muhakeme usulü..."" yönünden Anayasaya a",7188:31,7188,7188:31,7188:31,22.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,11,"5237 sayılı Kanun'un 179/3-2. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunun seri muhakeme usulüne tabi olması karşısında, sanık hakkında 5271 sayılı Kanun'un 250. maddesinde düzenle",5237:179/3-2,5237,5237:179,5237:179/3-2,22.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,12,"5271 sayılı Kanun'un 250. maddesinde düzenlenen seri muhakeme usulünün uygulanabilmesi için Yerel Mahkemece dosyanın Cumhuriyet Başsavcılığına tevdi edilmesinde zorunluluk bulunması,
+4. Sanık ... hakk",5271:250,5271,5271:250,5271:250,22.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2CD_2023_8548_2023_9723,13,"7188 sayılı Kanun’un 24. maddesiyle değişik 5271 sayılı Kanun’un 251. maddesinde Basit Yargılama Usulü düzenlenmiş olup, bu düzenlemenin uygulanmasıyla ilgili olarak, 5271 sayılı Kanun’a, 7188 sayılı ",7188:24,7188,7188:24,7188:24,23.0,reasoning,number,amending_pointer,1,1,,,correct,,,amending_pointer,S19
+YRG_2CD_2023_8548_2023_9723,14,"5271 sayılı Kanun’un 251. maddeleri gereğince yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ..., sanık ... ve şikâyetçi ... vekilinin temyiz nedenleri bu itibarla",5271:251/1,5271,5271:251,5271:251/1,23.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_2HD_2011_22184_2012_246,1,Türk Medeni Kanununun 197. maddesine dayalı tedbir nafakasına hükmedilmiştir. Mahkemece davalı kadın lehine hükmedilen nafakanın hükmün kesinleşmesine kadar devamına şeklinde karar verilmesi usul ve y,4721:197,4721,4721:197,4721:197,7.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_3CD_2009_11179_2010_8005,1,"5728 Sayılı Kanunla, özel nitelikte olan 6831 Sayılı Orman Kanununda getirilen köklü değişikliklerin ve ceza sisteminin lehe hükümlerinin bütün halinde değerlendirme sonucu 5237 Sayılı Türk Ceza Kanun",6831:,6831,6831:,6831:,7.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_3CD_2009_11179_2010_8005,2,"5237 Sayılı Türk Ceza Kanunun 7. maddesi dikkate alınarak sanık lehine uygulanması gerekliliği ve 5728 Sayılı Kanunun 562. maddesinin 1. fıkrası uyarınca CMK'nun 231/5, 14. madde ve fıkralarında öngör",5237:7,5237,5237:7,5237:7,7.0,reasoning,number,applied,1,1,,,not_statute,,,applied,S19
+YRG_3CD_2009_11179_2010_8005,3,"5728 Sayılı Kanunun 562. maddesinin 1. fıkrası uyarınca CMK'nun 231/5, 14. madde ve fıkralarında öngörülen, hükmün açıklanmasının geri bırakılmasında ceza sınırının 2 yıla çıkartılması ve soruşturma i",5728:562,5728,5728:562,5728:562,7.0,reasoning,number,applied,1,1,,,not_statute,,,applied,S19
+YRG_3CD_2011_384_2012_24081,1,"CMK’nin 34/2, 231/2, 232/6 ve Anayasanın 40. maddesi hükümlerine aykırı davranıldığı, bu durumda yasa yolu süresinin işlemeye başlamadığı değerlendirilerek sanık müdafiinin 02/11/2009 tarihinde yapmış",5271:34/2,5271,5271:34,5271:34/2,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_3CD_2011_384_2012_24081,2,"CMK’nin 34/2, 231/2, 232/6 ve Anayasanın 40. maddesi hükümlerine aykırı davranıldığı, bu durumda yasa yolu süresinin işlemeye başlamadığı değerlendirilerek sanık müdafiinin 02/11/2009 tarihinde yapmış",5271:231/2,5271,5271:231,5271:231/2,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_3CD_2011_384_2012_24081,3,"CMK’nin 34/2, 231/2, 232/6 ve Anayasanın 40. maddesi hükümlerine aykırı davranıldığı, bu durumda yasa yolu süresinin işlemeye başlamadığı değerlendirilerek sanık müdafiinin 02/11/2009 tarihinde yapmış",5271:232/6,5271,5271:232,5271:232/6,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_3CD_2011_384_2012_24081,4,"Anayasanın 40. maddesi hükümlerine aykırı davranıldığı, bu durumda yasa yolu süresinin işlemeye başlamadığı değerlendirilerek sanık müdafiinin 02/11/2009 tarihinde yapmış başvurunun süresinde yapılmış",1:40,2709,2709:40,2709:40,6.0,reasoning,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S19
+YRG_5CD_2010_3183_2010_5745,1,"CMK.nun 225. maddesine aykırı davranılması,
+Sanığın mağdurenin yaşına itiraz etmiş olması nedeniyle suç niteliğine etkisi bakımından mağdureye ait doğum tutanağı getirtilerek resmi bir kurumda doğmadı",5271:225,5271,5271:225,5271:225,3.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S19
+YRG_5CD_2010_3183_2010_5745,2,"TCK.nun 109/1 yerine 109/2. maddesiyle uygulama yapılması,
+Kanuna aykırı ve bu itibarla sanık müdafiin temyiz itirazları yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetil",5237:109/1,5237,5237:109,5237:109/1,7.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_5CD_2010_3183_2010_5745,3,"TCK.nun 109/1 yerine 109/2. maddesiyle uygulama yapılması,
+Kanuna aykırı ve bu itibarla sanık müdafiin temyiz itirazları yerinde görülmüş olduğundan hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetil",5237:109/2,5237,5237:109,5237:109/2,7.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_5CD_2010_3183_2010_5745,4,"5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.06.2010 tarihinde oybirliğiyle karar verildi.",5320:8/1,5320,5320:8,5320:8/1,8.0,result,number,applied,1,1,,,correct,,,applied,S19
+YRG_5CD_2010_3183_2010_5745,5,"CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.06.2010 tarihinde oybirliğiyle karar verildi.",1412:321,1412,1412:321,1412:321,8.0,result,abbreviation,applied,1,1,,,wrong_law,1086,,applied,S19
+YRG_8CD_2014_6328_2014_12103,1,"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ",6136:,6136,6136:,6136:,3.0,header,number,applied,1,1,,,correct,,,applied,S19
+YRG_9HD_2010_9992_2010_8208,1,"4046 sayılı yasada değişikliğin yapıldığı 5398 sayılı yasa ile sözü edilen metin maddeden çıkarılmış ve yerine, iş kaybı tazminatının asgari ücretin 2 katı tutarında belirleneceği hükme bağlanmıştır. ",5398:,5398,5398:,5398:,11.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_9HD_2010_9992_2010_8208,2,"4046 sayılı yasanın 21. maddesi uyarınca feshedilen işçiler yönünden iş kaybı tazminatı 506 sayılı yasanın 77 ve 78. maddelerine göre belirlenmeli, 3.7.2005 tarihi sonrasında yapılan feshiler bakımınd",4046:21,4046,4046:21,4046:21,11.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_9HD_2010_9992_2010_8208,3,"506 sayılı yasanın 77. maddesinin 2. fıkrasından yola çıkılarak, yolluk, çocuk ve aile yardımı, ölüm doğum evlendirme yardımları, ayni ve sosyal yardımların bu hesaplamada gözetilemeyeceği belirtilmel",506:77,506,506:77,506:77,13.0,reasoning,number,applied,1,1,,,correct,,,applied,S19
+YRG_9HD_2010_9992_2010_8208,4,"506 sayılı yasanın 78. maddesinde öngörülen yasal sınırlamaların dikkate alınması gerekir.
+Mahkemece iş kaybı tazminatı farkı isteğinin kabulüne karar verilmiş, hükmün davalı tarafından temyizi üzerin",506:78,506,506:78,506:78,13.0,reasoning,number,applied,1,1,,,correct,,,applied,S19

@@ -1,0 +1,126 @@
+decision_id,ref_seq,raw_text,v0_string,law_id,article_id,provision_id,paragraph_no,section,law_resolved_from,ref_role,in_text_check,law_in_text_check,anachronism,fix_applied,annot_verdict,annot_correct_law_id,annot_correct_article,annot_ref_role,annotator
+YRG_11CD_2008_18136_2010_4222,1,"TCKnın 204/1,204/3,43,53.mad.ge.3 yıl 9 ay hapis cezasına ilişkin.
+Sanık ...’nın değişik kişilere ait çalıntı araçları beş aylık süre içinde sahte belgelerle değişik isimler adına trafiğe tescil ettir",5237:204/3,5237,5237:204,5237:204/3,4.0,header,number,applied,1,1,,,correct,,,applied,S01
+YRG_11CD_2008_18136_2010_4222,2,"TCKnın 204/1,204/3,43,53.mad.ge.3 yıl 9 ay hapis cezasına ilişkin.
+Sanık ...’nın değişik kişilere ait çalıntı araçları beş aylık süre içinde sahte belgelerle değişik isimler adına trafiğe tescil ettir",5237:204/1,5237,5237:204,5237:204/1,4.0,header,number,applied,1,1,,,correct,,,applied,S01
+YRG_11CD_2008_18136_2010_4222,3,"TCKnın 204/1,204/3,43,53.mad.ge.3 yıl 9 ay hapis cezasına ilişkin.
+Sanık ...’nın değişik kişilere ait çalıntı araçları beş aylık süre içinde sahte belgelerle değişik isimler adına trafiğe tescil ettir",5237:43,5237,5237:43,5237:43,4.0,header,number,applied,1,1,,,wrong_law,4721,,applied,S01
+YRG_11CD_2008_18136_2010_4222,4,"TCKnın 204/1,204/3,43,53.mad.ge.3 yıl 9 ay hapis cezasına ilişkin.
+Sanık ...’nın değişik kişilere ait çalıntı araçları beş aylık süre içinde sahte belgelerle değişik isimler adına trafiğe tescil ettir",5237:53,5237,5237:53,5237:53,4.0,header,number,applied,1,1,,,correct,,,applied,S01
+YRG_11CD_2008_18136_2010_4222,5,5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri Uyarınca mahkemece 765 ve 5237 sayılı Yasa hük,5237:7,5237,5237:7,5237:7,6.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_11CD_2008_18136_2010_4222,6,5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri Uyarınca mahkemece 765 ve 5237 sayılı Yasa hük,5349:,5349,5349:,5349:,6.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_11CD_2008_18136_2010_4222,7,5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri Uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan,5252:,5252,5252:,5252:,6.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_12HD_2008_27962_2009_7807,1,"İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 14,00 TL onama harcının mahsubuna bakiye 1,60 TL harcın temyiz edenden alınmasına, 13.04.2009 gününde oybirliğiyle karar verildi.",5065:366,2004,2004:366,2004:366,4.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S01
+YRG_12HD_2008_27962_2009_7807,2,"HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 14,00 TL onama harcının mahsubuna bakiye 1,60 TL harcın temyiz edenden alınmasına, 13.04.2009 gününde oybirliğiyle karar verildi.",4721:438,1086,1086:438,1086:438,4.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,wrong_law,5237,,applied,S01
+YRG_12HD_2009_15614_2009_24306,1,"İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 15,60 TL onama harcı alındığından başkaca harç alınmasına yer olmadığına, 08.12.2009 gününde oybirliğiyle karar verildi.",5433:366,2004,2004:366,2004:366,4.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S01
+YRG_12HD_2009_15614_2009_24306,2,"HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 15,60 TL onama harcı alındığından başkaca harç alınmasına yer olmadığına, 08.12.2009 gününde oybirliğiyle karar verildi.",4721:438,1086,1086:438,1086:438,4.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,wrong_article,,439,applied,S01
+YRG_12HD_2011_18466_2011_30900,1,"İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 27/12/2011 gününde oybirliğiyle karar verildi.",5177:366,2004,2004:366,2004:366,4.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S01
+YRG_12HD_2011_18466_2011_30900,2,"HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 18,40 TL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 27/12/2011 gününde oybirliğiyle karar verildi.",4721:438,1086,1086:438,1086:438,4.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S01
+YRG_12HD_2019_9856_2020_5609,1,"İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 54,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik",5311:364/2,5311,5311:364,5311:364/2,4.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_12HD_2019_9856_2020_5609,2,"HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 54,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 25/06/2020 gününde oy birliğiyle ka",6100:370,6100,6100:370,6100:370,4.0,result,number,applied,1,1,0.0,,correct,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,1,"TCK'nın 493/1-son, 55/3. maddesinde belirtilen hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4, 104/2. maddeleri ile 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı ",765:493/1-son,765,765:493,765:493/1-son,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,2,"TCK'nın 493/1-son, 55/3. maddesinde belirtilen hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Yasanın 102/4, 104/2. maddeleri ile 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı ",765:55/3,765,765:55,765:55/3,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,3,"TCK'nın aynı suça uyan 142/1-b, 31/3, 66/1-e, 66/2, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bak",5237:142/1-b,5237,5237:142,5237:142/1-b,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,4,"TCK'nın aynı suça uyan 142/1-b, 31/3, 66/1-e, 66/2, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bak",5237:31/3,5237,5237:31,5237:31/3,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,5,"arak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bakımından 5237 sayılı Yasa hükümlerinin sanıklar yararına olması ve aynı Yasanın 66/1-e, 66/2 ve 6",5237:7/2,5237,5237:7,5237:7/2,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,6,"5252 sayılı Yasanın 9/3. maddeleri ışığında, zamanaşımı bakımından 5237 sayılı Yasa hükümlerinin sanıklar yararına olması ve aynı Yasanın 66/1-e, 66/2 ve 67/4. maddelerinde öngörülen 5 yıl 4 aylık asl",5252:9/3,5252,5252:9,5252:9/3,6.0,reasoning,number,applied,1,1,,,not_statute,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,7,"5237 sayılı Yasa hükümlerinin sanıklar yararına olması ve aynı Yasanın 66/1-e, 66/2 ve 67/4. maddelerinde öngörülen 5 yıl 4 aylık asli dava zamanaşımının, sanık ... için sorgusunun yapıldığı 30.06.200",5237:66/2,5237,5237:66,5237:66/2,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,8,"5237 sayılı Yasa hükümlerinin sanıklar yararına olması ve aynı Yasanın 66/1-e, 66/2 ve 67/4. maddelerinde öngörülen 5 yıl 4 aylık asli dava zamanaşımının, sanık ... için sorgusunun yapıldığı 30.06.200",5237:66/1-e,5237,5237:66,5237:66/1-e,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,9,"olması ve aynı Yasanın 66/1-e, 66/2 ve 67/4. maddelerinde öngörülen 5 yıl 4 aylık asli dava zamanaşımının, sanık ... için sorgusunun yapıldığı 30.06.2006 tarihinden , sanık ... için iddianamenin düze",5237:67/4,5237,5237:67,5237:67/4,6.0,reasoning,number,applied,1,1,,,wrong_article,,70,applied,S01
+YRG_13CD_2011_6715_2012_6702,10,"5320 sayılı yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE, 22.03.2",5320:8/1,5320,5320:8,5320:8/1,7.0,result,number,applied,1,1,,,not_statute,,,applied,S01
+YRG_13CD_2011_6715_2012_6702,11,"CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle ayrı ayrı DÜŞMESİNE, 22.03.2012 tarihinde oybirliğiyle karar verildi.",1412:322,1412,1412:322,1412:322,7.0,result,number,applied,1,1,,,wrong_article,,326,applied,S01
+YRG_15CD_2012_4167_2012_35834,1,TCK’un 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi,765:102/4,765,765:102,765:102/4,6.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_15CD_2012_4167_2012_35834,2,TCK’un 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi,765:104/2,765,765:104,765:104/2,6.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_15CD_2012_4167_2012_35834,3,5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’un 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanun,5320:8/1,5320,5320:8,5320:8/1,6.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_15CD_2012_4167_2012_35834,4,CMUK’un 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’un 223/8. mad,1412:321,1412,1412:321,1412:321,6.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_15CD_2012_4167_2012_35834,5,"CMK’un 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 26.04.2012 tarihinde oybirliğiyle karar verildi.",5271:223/8,5271,5271:223,5271:223/8,6.0,result,number,applied,1,1,,,not_statute,,,applied,S01
+YRG_16CD_2016_3750_2016_7278,1,"TCK’nın 86/2,86/3-e,35/1,53,58 maddeleri gereğince mahkumiyet
+3-TCK’nın 86/2,86/3-e,53,58 maddeleri gereğince mahkumiyet
+4-TCK’nın 86/2,86/3-e,53,58 maddeleri gereğince mahkumiyet
+5-TCK’nın 297/1,297/",5237:35/1,5237,5237:35,5237:35/1,6.0,header,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_16CD_2016_3750_2016_7278,2,"TCK’nın 86/2,86/3-e,53,58 maddeleri gereğince mahkumiyet
+5-TCK’nın 297/1,297/1-son,53,54,58 maddeleri gereğince mahkumiyet
+B) Sanık ... hakkında
+1-TCK’nın 297/1,297/1-son,53,54,58 maddeleri gereğince ",5237:86/3-e,5237,5237:86,5237:86/3-e,8.0,header,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_16CD_2016_3750_2016_7278,3,"TCK’nın 297/1,297/1-son,53,54,58 maddeleri gereğince mahkumiyet
+2-TCK’nın 86/2,53 maddeleri gereğince mahkumiyet
+C) Sanık ... hakkında:
+TCK’nın 297/1,297/1-son,53,54 maddeleri gereğince mahkumiyet
+Dos",5237:58,5237,5237:58,5237:58,11.0,header,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_16CD_2016_3750_2016_7278,4,"TCK’nın 86/2,53 maddeleri gereğince mahkumiyet
+C) Sanık ... hakkında:
+TCK’nın 297/1,297/1-son,53,54 maddeleri gereğince mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Tekerrüre esas mahkumiyeti buluna",5237:86/2,5237,5237:86,5237:86/2,12.0,header,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_16CD_2016_3750_2016_7278,5,"TCK’nın 297/1,297/1-son,53,54 maddeleri gereğince mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Tekerrüre esas mahkumiyeti bulunan sanıklardan ... hakkında basit yaralama suçundan hüküm kurulurken te",5237:297/1-son,5237,5237:297,5237:297/1-son,14.0,header,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_16CD_2016_3750_2016_7278,6,"TCK’nın 297/1,297/1-son,53,54 maddeleri gereğince mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Tekerrüre esas mahkumiyeti bulunan sanıklardan ... hakkında basit yaralama suçundan hüküm kurulurken te",5237:297/1,5237,5237:297,5237:297/1,14.0,header,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_16CD_2016_3750_2016_7278,7,"TCK’nın 297/1,297/1-son,53,54 maddeleri gereğince mahkumiyet
+Dosya incelenerek gereği düşünüldü:
+Tekerrüre esas mahkumiyeti bulunan sanıklardan ... hakkında basit yaralama suçundan hüküm kurulurken te",5237:54,5237,5237:54,5237:54,14.0,header,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_16CD_2016_3750_2016_7278,8,"TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun o",5237:53,5237,5237:53,5237:53,16.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_16HD_2011_8346_2012_3342,1,"İİK'nun 347. maddesi gereğince müştekinin şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama",5271:347,2004,2004:347,2004:347,4.0,reasoning,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S01
+YRG_16HD_2011_8346_2012_3342,2,"İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA, 10.04.2012 gününde oybirliğiyle karar verildi.",5271:366,2004,2004:366,2004:366,5.0,result,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S01
+YRG_2CD_2009_24517_2010_31382,1,5728 sayılı Yasa'nın 562.maddesi ile değişik 5271 sayılı CMK.nun 231.maddesi uyarınca ve bu maddenin 6.fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7.maddesi ile eklenen cümle de,5728:562,5728,5728:562,5728:562,9.0,reasoning,number,amending_pointer,1,1,,,correct,,,amending_pointer,S01
+YRG_2CD_2009_24517_2010_31382,2,CMK.nun 231.maddesi uyarınca ve bu maddenin 6.fıkrasına 25.07.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7.maddesi ile eklenen cümle de gözetilerek hükmolunan cezanın tür ve süresine göre hükm,5271:231,5271,5271:231,5271:231,9.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_2CD_2009_24517_2010_31382,3,6008 sayılı Yasanın 7.maddesi ile eklenen cümle de gözetilerek hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bu,6008:7,6008,6008:7,6008:7,9.0,reasoning,number,amending_pointer,1,1,,,wrong_law,6100,,amending_pointer,S01
+YRG_2HD_2006_9492_2006_16725,1,"Türk Medeni Kanununun 175 nci madde koşulları oluşmuştur. Kadın yararına uygun miktar nafaka takdiri gerekirken talebin reddi doğru olmamıştır.
+SONUÇ:Temyiz edilen hükmün 2. bentte belirtilen nedenle ",4721:175,4721,4721:175,4721:175,6.0,reasoning,abbreviation,applied,1,1,,,wrong_law,5510,,applied,S01
+YRG_2HD_2007_21170_2008_37,1,"kme bağlamıştır.(5253 s. Dernekler K. m.15/1) Kanun, bu hususta görevli mahkemenin hangi mahkeme olduğunu göstermemiştir. Bu durumda görevli mahkeme genel hükümlere göre belirlenecektir.
+5235 sayılı A",5253:15/1,5253,5253:15,5253:15/1,5.0,reasoning,context,applied,1,1,,,correct,,,applied,S01
+YRG_2HD_2007_21170_2008_37,2,"nun, 1.6.2005 tarihinde yürürlüğe giren 6. maddesi gereğince; Sulh Hukuk mahkemeleri, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ile diğer kanunlarda belirtilen görevleri yerine getirirler. Asliye ma",5235:6,5235,5235:6,5235:6,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_2HD_2007_21170_2008_37,3,"Hukuk Usulü Muhakemeleri Kanununun 8. maddesinde, Sulh Hukuk mahkemesinin görevli olduğu dava ve işler sayılmıştır. Bunlar arasında, mahkeme kararıyla feshedilen veya münfesih hale düşen derneğin para",1086:8,1086,1086:8,1086:8,7.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_2HD_2010_744_2010_2212,1,"Türk Medeni Kanununun 174/1. maddesi mevcut veya beklenen bir menfaati boşanma yüzünden haleldar olan kusursuz ya da daha az kusurlu tarafın, kusurlu taraftan uygun bir maddi tazminat isteyebileceğini",4721:174/2,4721,4721:174,4721:174/2,5.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_2HD_2010_744_2010_2212,2,"un bir maddi tazminat isteyebileceğini, 186. maddesi, eşlerin evi birlikte seçeceklerini, birliğin giderlerine güçleri oranında emek ve mal varlıkları ile katılacaklarını öngörmüştür. Toplanan delille",4721:186,4721,4721:186,4721:186,5.0,reasoning,abbreviation,applied,1,1,,,not_statute,,,applied,S01
+YRG_2HD_2010_744_2010_2212,3,"Türk Medeni Kanununun 174/2 maddesi, boşanmaya sebebiyet vermiş olan olaylar yüzünden kişilik hakları saldırıya uğrayan tarafın, kusurlu olandan manevi tazminat isteyebileceğini öngörmüştür. Toplanan ",4721:174/1,4721,4721:174,4721:174/1,6.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_2HD_2010_744_2010_2212,4,"TMK. md.4 BK. md. 42,43,44,49) dikkate alınarak davacı-karşılık davalı yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.
+SONUÇ : Hükmün yu",4721:4,4721,4721:4,4721:4,6.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_2HD_2010_744_2010_2212,5,"BK. md. 42,43,44,49) dikkate alınarak davacı-karşılık davalı yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.
+SONUÇ : Hükmün yukarıda 2. ",4721:42,818,818:42,818:42,6.0,reasoning,abbreviation,applied,1,1,,R_NEAREST_LAW,correct,,,applied,S01
+YRG_2HD_2010_744_2010_2212,6,"BK. md. 42,43,44,49) dikkate alınarak davacı-karşılık davalı yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.
+SONUÇ : Hükmün yukarıda 2. ",4721:43,4721,4721:43,4721:43,6.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_2HD_2010_744_2010_2212,7,"BK. md. 42,43,44,49) dikkate alınarak davacı-karşılık davalı yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.
+SONUÇ : Hükmün yukarıda 2. ",4721:44,4721,4721:44,4721:44,6.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_2HD_2010_744_2010_2212,8,"BK. md. 42,43,44,49) dikkate alınarak davacı-karşılık davalı yararına uygun miktarda manevi tazminata hükmedilmesi gerekir. Bu yönün dikkate alınmaması doğru görülmemiştir.
+SONUÇ : Hükmün yukarıda 2. ",4721:49,4721,4721:49,4721:49,6.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_3CD_2011_38611_2013_7860,1,"TCK'nin 86/2, 3-e, 35 maddeleri kapsamında olup, soruşturulması ve kovuşturulması şikayete tabi olmamasına rağmen,mağdurun şikayetten vazgeçmesi gerekçesi ile sanık hakkındaki mağdur ... yönelik kamu ",5237:86/2,5237,5237:86,5237:86/2,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_3CD_2011_38611_2013_7860,2,"TCK'nin 86/2, 3-e, 35 maddeleri kapsamında olup, soruşturulması ve kovuşturulması şikayete tabi olmamasına rağmen,mağdurun şikayetten vazgeçmesi gerekçesi ile sanık hakkındaki mağdur ... yönelik kamu ",5237:3,5237,5237:3,5237:3,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_3CD_2011_38611_2013_7860,3,"TCK'nin 86/2, 3-e, 35 maddeleri kapsamında olup, soruşturulması ve kovuşturulması şikayete tabi olmamasına rağmen,mağdurun şikayetten vazgeçmesi gerekçesi ile sanık hakkındaki mağdur ... yönelik kamu ",5237:35,5237,5237:35,5237:35,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_3CD_2011_38611_2013_7860,4,"5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 27.02.2013 gününde oy birliğiyle karar verildi.
+.",5320:8/1,5320,5320:8,5320:8/1,7.0,result,number,applied,1,1,,,wrong_law,6098,,applied,S01
+YRG_3CD_2011_38611_2013_7860,5,"CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 27.02.2013 gününde oy birliğiyle karar verildi.
+.",1412:321,1412,1412:321,1412:321,7.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_4HD_2022_3701_2022_9678,1,492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davalıdan harç alınmamasına 29/06/2022 gününde oybirliğiyle karar verildi.,492:13/j,492,492:13,492:13/j,8.0,result,number,applied,1,1,,,wrong_law,5271,,applied,S01
+YRG_5HD_2009_15120_2010_459,1,"ği görüşülüp düşünüldü:
+- KARAR -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı ida",4650:,4650,4650:,4650:,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_5HD_2009_15120_2010_459,2,"2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Arazi niteliğindeki taşınmaza ",2942:10,2942,2942:10,2942:10,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_5HD_2014_14586_2014_28666,1,"T.M.K’nun 999.maddesi uyarınca tapudan terkinine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA",4721:999,4721,4721:999,4721:999,8.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_6CD_2009_19436_2010_9962,1,5728 sayılı Kanunun Geçici madde; 1/1. fıkrası yollamasıyla aynı Kanunun 562. maddesi ile değişik 5271 sayılı CMK.nun 231/5-14. madde ve fıkraları gereği sanığın hukuki durumunun yeniden değerlendiril,5728:562,5728,5728:562,5728:562,6.0,reasoning,number,amending_pointer,1,1,,,correct,,,amending_pointer,S01
+YRG_6CD_2009_19436_2010_9962,2,"CMK.nun 231/5-14. madde ve fıkraları gereği sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık savunmanının temyiz itirazı bu bakımdan yerinde görülmüş olduğund",5271:231/5-14,5271,5271:231,5271:231/5-14,6.0,reasoning,number,applied,1,1,,,not_statute,,,applied,S01
+YRG_6CD_2009_19436_2010_9962,3,,5728:Geçici Madde 1/1,5728,5728:G1,5728:G1/1,,,number,unknown,0,1,,,correct,,,unknown,S01
+YRG_7CD_2008_18121_2011_1525,1,"TCK.nun 154.maddesinde düzenlenen ""Hakkı olmayan yere tecavüz"" suçuna dönüşmeyeceği gözetilmeden 2863 sayılı yasaya muhalefet suçundan hüküm kurulması yerine yazılı şekilde karar verilmesi,
+Yasaya ayk",5237:154,5237,5237:154,5237:154,6.0,reasoning,abbreviation,applied,1,1,,,correct,,,applied,S01
+YRG_7CD_2008_18121_2011_1525,2,"avüz"" suçuna dönüşmeyeceği gözetilmeden 2863 sayılı yasaya muhalefet suçundan hüküm kurulması yerine yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldü",2863:,2863,2863:,2863:,6.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_7CD_2017_5196_2017_5225,1,"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Beraat, Müsadere
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre",5607:,5607,5607:,5607:,3.0,header,number,applied,1,1,,,correct,,,applied,S01
+YRG_8CD_2021_15620_2022_19575,1,"CMK.nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Şikayetçi...A.Ş'nin duruşmadan haberdar edilip iddia ve delillerini sunma ve davaya katılma ola",5271:260,5271,5271:260,5271:260,6.0,reasoning,number,applied,1,1,,,wrong_article,,263,applied,S01
+YRG_8CD_2021_15620_2022_19575,2,"CMK.nın 233. ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, şikayetçi banka vekili ve sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu se",5271:233,5271,5271:233,5271:233,7.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_8CD_2021_15620_2022_19575,3,"CMK.nın 233. ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, şikayetçi banka vekili ve sanık müdafinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu se",5271:234,5271,5271:234,5271:234,7.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
+YRG_8CD_2021_15620_2022_19575,4,"5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA, 22.12.2022 gününde oybirliğiyle karar verildi.",5320:8,5320,5320:8,5320:8,8.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_8CD_2021_15620_2022_19575,5,"CMUK.nın 321. maddesi uyarınca BOZULMASINA, 22.12.2022 gününde oybirliğiyle karar verildi.",1412:321,1412,1412:321,1412:321,8.0,result,number,applied,1,1,,,correct,,,applied,S01
+YRG_CGK_2007_187_2007_212,1,"5237 sayılı TCY'nın 257. maddesinin 2. fıkrasında düzenlenen görevi kötüye kullanma suçunun manevi unsuru oluşmamıştır.
+Bu itibarla, olayda soruşturma evrakının işlemsiz bırakılmasında görevi savsama ",5237:257,5237,5237:257,5237:257,35.0,reasoning,number,applied,1,1,,,correct,,,applied,S01
