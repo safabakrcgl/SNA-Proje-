@@ -27,7 +27,7 @@ Bu dosyayı bir öğrenci sana verdi. Öğrenci, CSE4081 dersindeki dönem proje
 - **Bir notebook = bir figür (veya bir tablo).** Notebook baştan sona "Restart & Run All" ile hatasız çalışmalı.
 - Her sayının yanında **dal (criminal/civil) ve dönem** yazılı olmalı.
 - Her sonuç bir **null model veya baseline** ile karşılaştırılmalı. Hoca bunu notlandırıyor (%30).
-- Veri ders dışına çıkamaz: veri CSV'leri ve karar metni alıntıları **repoya da girmez** (`.gitignore` engelliyor). Karar metni içeren tabloları `g3.save_table(df, ad, private=True)` ile `outputs/private/` klasörüne kaydet. Hiçbir şeyi internete veya harici servislere yükleme; karar metinlerini başka bir yapay zeka servisine toplu halde gönderme.
+- Veri ders dışına çıkamaz: veri CSV'leri **repoya girmez** (`.gitignore` engelliyor). Tek istisna `annotations/` klasöründeki anotasyon dosyaları: grup kararıyla private repoda paylaşılır. Analiz sırasında üretilen, karar metni içeren tabloları `g3.save_table(df, ad, private=True)` ile `outputs/private/` klasörüne kaydet. Hiçbir şeyi internete veya harici servislere yükleme; karar metinlerini başka bir yapay zeka servisine toplu halde gönderme.
 - **Sadece öğrencinin kendi notebook'larını ve çıktılarını düzenle** (dosya sahipliği tablosu: Bölüm 3 ve `grup3/README.md`). Başkasının dosyasına ve `src/g3utils.py`'ye dokunma; değişiklik gerekiyorsa öğrenciye söyle, o ilgili kişiye iletsin.
 - Git: işe başlamadan `git pull`, bitince sadece kendi dosyalarını `git add` edip `git push`. Herkes `main` dalında çalışır, kişisel branch yok.
 - Belirsiz bir şey varsa tahmin yürütme; varsayımını açıkça yaz ve öğrenciye "bunu grupta/hocaya teyit et" de.
@@ -215,7 +215,7 @@ Ara sunumda sonuçlar **ön sonuç** olabilir (tüm sınıfın anotasyonları ge
 - **18 Ara Cuma:** Ara sunum.
 
 ### A. Ortak altyapı — ✅ KURULDU (13 Ara)
-Repo `grup3/` olarak hazır: klasörler, `.gitignore` (veri ve anotasyonları engeller), `.gitattributes` (nbstripout), `requirements.txt`, `README.md`, test edilmiş `src/g3utils.py`. Aşağıdaki liste ne kurulduğunun özeti; senin kalan işlerin:
+Repo `grup3/` olarak hazır: klasörler, `.gitignore` (veri CSV'lerini engeller, anotasyonlara izin verir), `.gitattributes` (nbstripout), `requirements.txt`, `README.md`, test edilmiş `src/g3utils.py`. Aşağıdaki liste ne kurulduğunun özeti; senin kalan işlerin:
 - İlk push'u yap, 4 arkadaşı GitHub'da Collaborator olarak ekle (Settings → Collaborators → Add people).
 - Diğer gruplardaki öğrencilerin anotasyon dosyalarını topla ve `annotations/` klasörüne ekle (hocanın teslim yoluna göre).
 - Herkesin kurulumu çalıştırdığını kontrol et (README'deki kontrol komutu `202740` yazmalı).
