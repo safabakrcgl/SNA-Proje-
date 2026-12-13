@@ -8,9 +8,8 @@
 !outputs/*.csv
 # Karar metninden alıntı içeren her şey buraya: asla repoya girmez
 outputs/private/
-# Anotasyon dosyaları raw_text alıntısı içerir: Drive'da paylaşılır, repoda değil
-annotations/*
-!annotations/README.md
+# Anotasyon dosyaları repoda paylaşılır (private repo)
+!annotations/*.csv
 
 # Python / Jupyter
 __pycache__/

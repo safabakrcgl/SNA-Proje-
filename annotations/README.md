@@ -1,7 +1,8 @@
 # annotations/
 
-Bu klasör **repoya gönderilmez** (`.gitignore`). Anotasyon dosyaları karar metninden alıntı (`raw_text`) içerir.
+Herkesin anotasyon dosyaları burada, **repoda** paylaşılır (repo private).
 
 - Kendi dosyalarını buraya koy: `annot_S??.csv`, `missed_S??.csv` (S?? = kendi S-kodun).
-- Paylaşım: grubun Google Drive klasörü (Safa link verir). Çağlar herkesinkini oradan alıp kendi `annotations/` klasörüne koyar.
+- Sadece kendi dosyanı `git add` et, başkasınınkine dokunma.
+- Grup dışından gelen anotasyonları (diğer gruplardaki öğrenciler) Safa veya Çağlar buraya ekler.
 - Simüle (sahte) test dosyaları `SIM_` önekiyle başlar.

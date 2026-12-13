@@ -143,7 +143,7 @@ cse4081_student_data_v1/        ← veri (dokunulmaz, repoda DEĞİL)
     notebooks/                  ← her figür/tablo için bir notebook (çıktısız commit)
     outputs/                    ← sonuç csv/png (repoda)
     outputs/private/            ← karar metni alıntılı tablolar (repoda DEĞİL)
-    annotations/                ← annot_S??.csv, missed_S??.csv (repoda DEĞİL, Drive'da)
+    annotations/                ← annot_S??.csv, missed_S??.csv (repoda, private)
     docs/                       ← plan, sunum notları, 2 sayfalık metin
 ```
 Notebook isimleri: `NN_kisaad.ipynb` (ör. `02_kappa.ipynb`). Çıktılar `outputs/` altında, notebook ile aynı numarayla başlar (ör. `outputs/02_kappa.csv`).
@@ -175,7 +175,7 @@ Hoca ayrı bir format verirse **hocanınki geçerlidir**. Vermediyse:
 
 Dosya adı: `annot_S07.csv`, `missed_S07.csv` gibi. Sadece kendi 24 kararının satırlarını içersin. Kendi kararlarını görmek için: `g3.my_gold_decisions("S07")`.
 
-Anotasyon dosyaları `grup3/annotations/` klasörüne konur ama **repoya gönderilmez** (karar metni alıntısı içeriyor). Grubun Drive klasöründe paylaşılır; Çağlar oradan toplar.
+Anotasyon dosyaları `grup3/annotations/` klasörüne konur ve **repoya push edilir** (repo private). Sadece kendi dosyanı `git add` et. Çağlar herkesinkini oradan okur; diğer gruplardaki öğrencilerin dosyalarını Safa/Çağlar ekler.
 
 **S-kodları henüz netleşmedi.** Kodunu öğrenene kadar anotasyona başlama; ama kişisel görevindeki kod işine (Bölüm 4) başlayabilirsin.
 
@@ -217,7 +217,7 @@ Ara sunumda sonuçlar **ön sonuç** olabilir (tüm sınıfın anotasyonları ge
 ### A. Ortak altyapı — ✅ KURULDU (13 Ara)
 Repo `grup3/` olarak hazır: klasörler, `.gitignore` (veri ve anotasyonları engeller), `.gitattributes` (nbstripout), `requirements.txt`, `README.md`, test edilmiş `src/g3utils.py`. Aşağıdaki liste ne kurulduğunun özeti; senin kalan işlerin:
 - İlk push'u yap, 4 arkadaşı GitHub'da Collaborator olarak ekle (Settings → Collaborators → Add people).
-- Anotasyonlar için grubun Google Drive klasörünü aç, linki paylaş.
+- Diğer gruplardaki öğrencilerin anotasyon dosyalarını topla ve `annotations/` klasörüne ekle (hocanın teslim yoluna göre).
 - Herkesin kurulumu çalıştırdığını kontrol et (README'deki kontrol komutu `202740` yazmalı).
 - Grup 5 dönemleri açıklayınca `g3utils.PERIODS`'u güncelle.
 
