@@ -1,0 +1,22 @@
+# ---- VERİ KURALI: ders verisi repoya GİRMEZ ----
+# Tüm csv/json/zip dosyaları varsayılan olarak yasak
+*.csv
+*.jsonl
+*.zip
+*.parquet
+# Sadece outputs/ altındaki sonuç tabloları serbest (karar metni içermemeli!)
+!outputs/*.csv
+# Karar metninden alıntı içeren her şey buraya: asla repoya girmez
+outputs/private/
+# Anotasyon dosyaları raw_text alıntısı içerir: Drive'da paylaşılır, repoda değil
+annotations/*
+!annotations/README.md
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
