@@ -1,0 +1,301 @@
+﻿decision_id,anotator_1,anotator_2
+YRG_10HD_2012_17931_2013_10625,Kutluay Talay,Hazal Bahadur
+YRG_10HD_2013_11388_2013_19695,Hazal Bahadur,Erol Kahyaoğlu
+YRG_10HD_2017_4483_2017_7100,Hazal Bahadur,Erol Kahyaoğlu
+YRG_10HD_2019_6538_2021_3137,Kutluay Talay,Hazal Bahadur
+YRG_11CD_2008_18136_2010_4222,Safa Bakırcıoğlu,Doğukan Demir
+YRG_11CD_2009_839_2009_10065,Ulvi Aliyev,Furkan Ekiz
+YRG_11CD_2009_9682_2010_13944,Doğukan Şahin,Uğur Aydoğan
+YRG_11CD_2010_105_2010_1289,Uğur Aydoğan,İlker Elgin
+YRG_11CD_2012_27994_2013_9060,Yunus Gül,Ali Doğan Pekdaş
+YRG_11CD_2015_5435_2016_2739,Emirhan Can,Kutluay Talay
+YRG_11CD_2019_7761_2022_17538,Sena Can,Ömer Faruk Aydın
+YRG_11CD_2021_42388_2022_6148,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_11CD_2021_7904_2022_17082,Yunus Gül,Ali Doğan Pekdaş
+YRG_11CD_2022_538_2022_4284,Yunus Gül,Ali Doğan Pekdaş
+YRG_11HD_2015_2602_2015_7368,Buğrahan Dutucu,Doğukan Şahin
+YRG_12CD_2011_4893_2011_8209,Buğrahan Dutucu,Doğukan Şahin
+YRG_12CD_2012_27089_2012_28611,Hazal Bahadur,Safa Bakırcıoğlu
+YRG_12CD_2013_26951_2014_5668,Ali Doğan Pekdaş,Emirhan Can
+YRG_12CD_2014_19194_2015_7835,Doğukan Şahin,Uğur Aydoğan
+YRG_12CD_2017_2844_2018_2029,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_12CD_2020_9025_2022_9495,Doğukan Şahin,Uğur Aydoğan
+YRG_12HD_2006_13271_2006_15446,Ömer Faruk Aydın,Berkem Aras
+YRG_12HD_2006_15778_2006_18686,Sena Can,Ömer Faruk Aydın
+YRG_12HD_2006_1865_2006_4796,Furkan Ekiz,Sena Can
+YRG_12HD_2006_22778_2007_517,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_12HD_2006_261_2006_2988,Kutluay Talay,Hazal Bahadur
+YRG_12HD_2007_10383_2007_12395,Emirhan Can,Kutluay Talay
+YRG_12HD_2007_1154_2007_4108,Yunus Gül,Ali Doğan Pekdaş
+YRG_12HD_2007_8840_2007_11220,Berkem Aras,Safa Bakırcıoğlu
+YRG_12HD_2008_25006_2009_4860,Furkan Ekiz,Sena Can
+YRG_12HD_2008_27962_2009_7807,Doğukan Demir,Kerem Adalı
+YRG_12HD_2008_4068_2008_6929,Uğur Aydoğan,İlker Elgin
+YRG_12HD_2008_8665_2008_11256,Aleksandar Petreski,Yunus Gül
+YRG_12HD_2009_15059_2009_22629,Ali Doğan Pekdaş,Serdar Alsan
+YRG_12HD_2009_15614_2009_24306,Safa Bakırcıoğlu,Doğukan Demir
+YRG_12HD_2009_27998_2010_9567,Emirhan Can,Kutluay Talay
+YRG_12HD_2009_8116_2009_15420,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_12HD_2010_16198_2010_30028,Ömer Faruk Aydın,Berkem Aras
+YRG_12HD_2010_1835_2010_13270,Hazal Bahadur,Erol Kahyaoğlu
+YRG_12HD_2010_22881_2011_3476,Yunus Gül,Ali Doğan Pekdaş
+YRG_12HD_2010_40_2010_12568,Ali Doğan Pekdaş,Serdar Alsan
+YRG_12HD_2011_15445_2012_1325,Erol Kahyaoğlu,Emirhan Can
+YRG_12HD_2011_18466_2011_30900,Doğukan Demir,Kerem Adalı
+YRG_12HD_2011_18870_2011_31264,Doğukan Şahin,Uğur Aydoğan
+YRG_12HD_2011_25437_2011_24591,Berkem Aras,Furkan Ekiz
+YRG_12HD_2012_18216_2012_33589,Ömer Faruk Aydın,Berkem Aras
+YRG_12HD_2012_30853_2013_7334,Hazal Bahadur,Erol Kahyaoğlu
+YRG_12HD_2013_15667_2013_23581,Ömer Faruk Aydın,Berkem Aras
+YRG_12HD_2013_27910_2013_36506,Hazal Bahadur,Erol Kahyaoğlu
+YRG_12HD_2014_16876_2014_20473,Kutluay Talay,Hazal Bahadur
+YRG_12HD_2015_22510_2015_25252,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_12HD_2015_3792_2015_14405,Doğukan Şahin,Uğur Aydoğan
+YRG_12HD_2015_9318_2015_9306,Ali Doğan Pekdaş,Emirhan Can
+YRG_12HD_2016_10846_2017_1529,Furkan Ekiz,Sena Can
+YRG_12HD_2016_18929_2017_3449,Serdar Alsan,Ebubekir Bağdaş
+YRG_12HD_2016_26742_2017_15222,İlker Elgin,Aleksandar Petreski
+YRG_12HD_2016_28383_2018_1675,Emirhan Can,Kutluay Talay
+YRG_12HD_2016_3589_2016_17538,Berkem Aras,Ebubekir Bağdaş
+YRG_12HD_2017_1513_2017_4764,Serdar Alsan,Ebubekir Bağdaş
+YRG_12HD_2017_9404_2018_6118,Kutluay Talay,Hazal Bahadur
+YRG_12HD_2018_14222_2019_17026,Ali Doğan Pekdaş,Serdar Alsan
+YRG_12HD_2018_4424_2018_10029,Aleksandar Petreski,Yunus Gül
+YRG_12HD_2018_4641_2018_10720,Aleksandar Petreski,Yunus Gül
+YRG_12HD_2019_9856_2020_5609,Safa Bakırcıoğlu,Doğukan Demir
+YRG_12HD_2020_2597_2020_9981,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_12HD_2020_3132_2020_10272,Furkan Ekiz,Sena Can
+YRG_12HD_2020_3215_2020_7198,Furkan Ekiz,Sena Can
+YRG_12HD_2021_1118_2021_5562,Ulvi Aliyev,Furkan Ekiz
+YRG_12HD_2021_6147_2021_7340,Serdar Alsan,Ebubekir Bağdaş
+YRG_12HD_2021_7230_2022_80,Sena Can,Ömer Faruk Aydın
+YRG_12HD_2022_1297_2022_2003,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_12HD_2022_1720_2022_9136,Yunus Gül,Ali Doğan Pekdaş
+YRG_12HD_2022_4207_2022_11505,Furkan Ekiz,Sena Can
+YRG_12HD_2022_4745_2022_6776,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_12HD_2023_3964_2024_1825,Buğrahan Dutucu,Doğukan Şahin
+YRG_12HD_2024_2560_2024_7559,Emirhan Can,Kutluay Talay
+YRG_12HD_2024_4730_2024_9524,Kutluay Talay,Hazal Bahadur
+YRG_13CD_2011_6715_2012_6702,Doğukan Demir,Kerem Adalı
+YRG_13CD_2012_1075_2013_11701,Furkan Ekiz,Emirhan Can
+YRG_13CD_2013_10527_2015_7151,Uğur Aydoğan,İlker Elgin
+YRG_13CD_2015_14000_2015_18059,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_13CD_2015_16905_2016_9903,Erol Kahyaoğlu,Hazal Bahadur
+YRG_13CD_2016_1330_2017_10055,İlker Elgin,Aleksandar Petreski
+YRG_13CD_2018_1655_2018_10872,Ulvi Aliyev,Furkan Ekiz
+YRG_13CD_2019_10214_2020_1021,Ali Doğan Pekdaş,Serdar Alsan
+YRG_13CD_2019_5485_2019_17495,Doğukan Şahin,Uğur Aydoğan
+YRG_13HD_2013_17728_2013_18352,Aleksandar Petreski,Yunus Gül
+YRG_13HD_2014_31307_2014_28184,Sena Can,Safa Bakırcıoğlu
+YRG_13HD_2015_13621_2016_18565,Emirhan Can,Kutluay Talay
+YRG_13HD_2016_28961_2019_2834,Uğur Aydoğan,İlker Elgin
+YRG_13HD_2017_3851_2017_3819,Ulvi Aliyev,Furkan Ekiz
+YRG_13HD_2019_6071_2020_11135,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_14CD_2011_2770_2011_3370,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_14CD_2014_259_2015_10344,Aleksandar Petreski,Yunus Gül
+YRG_14CD_2017_1864_2018_3257,Ömer Faruk Aydın,Emirhan Can
+YRG_14HD_2006_7597_2006_9372,Emirhan Can,Kutluay Talay
+YRG_14HD_2007_9620_2007_10773,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_14HD_2012_1102_2012_1892,Sena Can,Ömer Faruk Aydın
+YRG_14HD_2012_3933_2012_5475,Sena Can,Ömer Faruk Aydın
+YRG_15CD_2012_16386_2014_8195,Berkem Aras,Safa Bakırcıoğlu
+YRG_15CD_2012_4167_2012_35834,Doğukan Demir,Kerem Adalı
+YRG_15CD_2012_4168_2012_35843,Emirhan Can,Safa Bakırcıoğlu
+YRG_15CD_2013_13521_2015_27463,Sena Can,Safa Bakırcıoğlu
+YRG_15CD_2013_6734_2015_497,Yunus Gül,Ali Doğan Pekdaş
+YRG_15CD_2017_16950_2017_15597,Aleksandar Petreski,Yunus Gül
+YRG_15HD_2008_3510_2009_3462,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_16CD_2016_3750_2016_7278,Safa Bakırcıoğlu,Doğukan Demir
+YRG_16HD_2006_5398_2006_6495,Berkem Aras,Ebubekir Bağdaş
+YRG_16HD_2011_8346_2012_3342,Safa Bakırcıoğlu,Doğukan Demir
+YRG_17CD_2015_16408_2016_7738,Ömer Faruk Aydın,Berkem Aras
+YRG_17CD_2018_3978_2018_10836,Hazal Bahadur,Safa Bakırcıoğlu
+YRG_17CD_2018_5335_2018_15829,Ömer Faruk Aydın,Emirhan Can
+YRG_17CD_2019_11878_2019_14792,Kutluay Talay,Hazal Bahadur
+YRG_17HD_2006_1970_2006_7398,İlker Elgin,Aleksandar Petreski
+YRG_17HD_2013_21397_2014_6090,İlker Elgin,Aleksandar Petreski
+YRG_17HD_2016_1112_2018_10495,Doğukan Şahin,Uğur Aydoğan
+YRG_18CD_2015_8820_2015_8087,Aleksandar Petreski,Yunus Gül
+YRG_18CD_2016_17789_2017_1602,Hazal Bahadur,Erol Kahyaoğlu
+YRG_18CD_2016_8069_2018_8138,Erol Kahyaoğlu,Sena Can
+YRG_18CD_2017_7947_2019_16778,Hazal Bahadur,Erol Kahyaoğlu
+YRG_18CD_2019_6640_2019_13362,Buğrahan Dutucu,Doğukan Şahin
+YRG_18HD_2010_10486_2010_15811,Hazal Bahadur,Erol Kahyaoğlu
+YRG_18HD_2011_3139_2011_4984,Erol Kahyaoğlu,Sena Can
+YRG_18HD_2014_10262_2014_11573,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_18HD_2016_9322_2016_10610,İlker Elgin,Aleksandar Petreski
+YRG_19CD_2015_2406_2015_2308,Ali Doğan Pekdaş,Serdar Alsan
+YRG_19CD_2015_9765_2017_9389,Hazal Bahadur,Erol Kahyaoğlu
+YRG_19CD_2017_4050_2017_11320,Kutluay Talay,Hazal Bahadur
+YRG_19CD_2017_5904_2018_6312,Ulvi Aliyev,Furkan Ekiz
+YRG_19HD_2015_16742_2015_16815,Berkem Aras,Furkan Ekiz
+YRG_19HD_2016_7269_2016_7953,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_1CD_2008_7906_2010_3284,Aleksandar Petreski,Yunus Gül
+YRG_1CD_2008_9456_2010_384,Furkan Ekiz,Sena Can
+YRG_1CD_2010_2414_2010_7035,Furkan Ekiz,Sena Can
+YRG_1CD_2015_5202_2017_73,Serdar Alsan,Ebubekir Bağdaş
+YRG_1CD_2016_237_2016_574,Ali Doğan Pekdaş,Serdar Alsan
+YRG_1CD_2016_4061_2017_375,Uğur Aydoğan,İlker Elgin
+YRG_1HD_2011_8206_2011_10065,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_1HD_2014_18907_2016_9400,Sena Can,Ömer Faruk Aydın
+YRG_20HD_2007_10682_2007_13604,Buğrahan Dutucu,Doğukan Şahin
+YRG_20HD_2007_7191_2007_8456,Aleksandar Petreski,Yunus Gül
+YRG_20HD_2008_10435_2008_12223,Buğrahan Dutucu,Doğukan Şahin
+YRG_20HD_2008_1721_2008_5478,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_20HD_2008_3876_2008_5723,Furkan Ekiz,Sena Can
+YRG_20HD_2009_16200_2009_18387,Hazal Bahadur,Erol Kahyaoğlu
+YRG_20HD_2009_306_2009_1164,Serdar Alsan,Ebubekir Bağdaş
+YRG_20HD_2009_7831_2009_10013,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_20HD_2013_3154_2013_8600,Berkem Aras,Ebubekir Bağdaş
+YRG_20HD_2013_9507_2014_625,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_20HD_2016_1931_2016_4810,Erol Kahyaoğlu,Berkem Aras
+YRG_20HD_2016_6371_2016_8594,Erol Kahyaoğlu,Berkem Aras
+YRG_20HD_2019_5202_2019_7442,Ali Doğan Pekdaş,Serdar Alsan
+YRG_20HD_2020_1492_2020_2419,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_21HD_2006_19050_2006_16146,Erol Kahyaoğlu,Hazal Bahadur
+YRG_21HD_2006_6503_2007_4955,Furkan Ekiz,Emirhan Can
+YRG_21HD_2008_3504_2008_4686,Serdar Alsan,Ebubekir Bağdaş
+YRG_21HD_2011_16415_2011_13783,Uğur Aydoğan,İlker Elgin
+YRG_21HD_2014_2238_2014_4632,Berkem Aras,Furkan Ekiz
+YRG_21HD_2015_20882_2016_15190,Emirhan Can,Safa Bakırcıoğlu
+YRG_21HD_2015_21641_2016_1065,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_22CD_2015_27047_2016_17645,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_22HD_2012_19897_2013_7455,Berkem Aras,Safa Bakırcıoğlu
+YRG_22HD_2016_21753_2019_19783,Kutluay Talay,Hazal Bahadur
+YRG_22HD_2017_11806_2017_27509,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_22HD_2017_9176_2017_3135,Ömer Faruk Aydın,Berkem Aras
+YRG_23HD_2016_7508_2019_4747,Ömer Faruk Aydın,Berkem Aras
+YRG_23HD_2019_2476_2021_795,Furkan Ekiz,Sena Can
+YRG_2CD_2009_24517_2010_31382,Safa Bakırcıoğlu,Doğukan Demir
+YRG_2CD_2009_38708_2010_2030,Serdar Alsan,Ebubekir Bağdaş
+YRG_2CD_2009_41449_2010_5839,Buğrahan Dutucu,Doğukan Şahin
+YRG_2CD_2009_44535_2010_2410,Ali Doğan Pekdaş,Serdar Alsan
+YRG_2CD_2009_46956_2010_10745,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_2CD_2009_54036_2010_16100,Ali Doğan Pekdaş,Serdar Alsan
+YRG_2CD_2010_10972_2010_22717,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_2CD_2010_16441_2010_18682,İlker Elgin,Aleksandar Petreski
+YRG_2CD_2010_20529_2010_27388,Yunus Gül,Ali Doğan Pekdaş
+YRG_2CD_2010_26733_2010_30235,Emirhan Can,Safa Bakırcıoğlu
+YRG_2CD_2010_9478_2010_23370,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_2CD_2011_10638_2011_10919,Doğukan Şahin,Uğur Aydoğan
+YRG_2CD_2011_27318_2013_11790,Sena Can,Ömer Faruk Aydın
+YRG_2CD_2012_26199_2013_16221,Emirhan Can,Kutluay Talay
+YRG_2CD_2012_27987_2013_1148,Ömer Faruk Aydın,Berkem Aras
+YRG_2CD_2013_16748_2013_17739,Serdar Alsan,Ebubekir Bağdaş
+YRG_2CD_2016_14203_2018_15552,Doğukan Şahin,Uğur Aydoğan
+YRG_2CD_2020_22141_2021_10134,Furkan Ekiz,Sena Can
+YRG_2CD_2021_7640_2022_21470,Kutluay Talay,Hazal Bahadur
+YRG_2CD_2021_8356_2022_4555,Ömer Faruk Aydın,Berkem Aras
+YRG_2CD_2023_20972_2024_2062,Ali Doğan Pekdaş,Emirhan Can
+YRG_2CD_2023_8548_2023_9723,Ali Doğan Pekdaş,Serdar Alsan
+YRG_2HD_2006_12904_2007_1171,İlker Elgin,Aleksandar Petreski
+YRG_2HD_2006_9492_2006_16725,Doğukan Demir,Kerem Adalı
+YRG_2HD_2007_19237_2008_16504,Yunus Gül,Ali Doğan Pekdaş
+YRG_2HD_2007_21170_2008_37,Safa Bakırcıoğlu,Doğukan Demir
+YRG_2HD_2007_2961_2008_3357,Sena Can,Ömer Faruk Aydın
+YRG_2HD_2007_674_2007_12756,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_2HD_2009_10066_2009_6789,Ömer Faruk Aydın,Emirhan Can
+YRG_2HD_2010_744_2010_2212,Safa Bakırcıoğlu,Doğukan Demir
+YRG_2HD_2011_22184_2012_246,Serdar Alsan,Ebubekir Bağdaş
+YRG_2HD_2011_5078_2012_2421,Hazal Bahadur,Erol Kahyaoğlu
+YRG_2HD_2016_13984_2016_15932,Erol Kahyaoğlu,Sena Can
+YRG_3CD_2008_6825_2010_17977,Erol Kahyaoğlu,Berkem Aras
+YRG_3CD_2009_11179_2010_8005,Ali Doğan Pekdaş,Serdar Alsan
+YRG_3CD_2009_12833_2010_9331,Emirhan Can,Kutluay Talay
+YRG_3CD_2009_13747_2010_9975,Ulvi Aliyev,Furkan Ekiz
+YRG_3CD_2009_15795_2010_18213,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_3CD_2009_24842_2010_4813,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_3CD_2011_33820_2012_38819,Sena Can,Ömer Faruk Aydın
+YRG_3CD_2011_384_2012_24081,Serdar Alsan,Ebubekir Bağdaş
+YRG_3CD_2011_38611_2013_7860,Doğukan Demir,Kerem Adalı
+YRG_3CD_2012_1881_2013_2117,Ömer Faruk Aydın,Emirhan Can
+YRG_3CD_2015_15701_2015_29550,Uğur Aydoğan,İlker Elgin
+YRG_3CD_2015_21200_2016_873,Buğrahan Dutucu,Doğukan Şahin
+YRG_3CD_2015_34584_2016_14254,Aleksandar Petreski,Yunus Gül
+YRG_3CD_2016_1375_2016_14268,Doğukan Şahin,Uğur Aydoğan
+YRG_3CD_2018_7252_2019_2529,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_3HD_2022_287_2022_1168,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_4CD_2008_11423_2010_9137,Berkem Aras,Ali Doğan Pekdaş
+YRG_4CD_2010_13975_2010_10879,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_4CD_2012_32231_2014_2593,Kutluay Talay,Hazal Bahadur
+YRG_4CD_2012_7231_2012_8273,Buğrahan Dutucu,Doğukan Şahin
+YRG_4CD_2021_17579_2023_25429,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_4CD_2022_14661_2024_8482,Yunus Gül,Ali Doğan Pekdaş
+YRG_4HD_2010_1004_2010_12789,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_4HD_2010_14117_2012_1826,Ömer Faruk Aydın,Berkem Aras
+YRG_4HD_2020_870_2020_4061,Berkem Aras,Furkan Ekiz
+YRG_4HD_2022_3701_2022_9678,Doğukan Demir,Kerem Adalı
+YRG_5CD_2009_14585_2010_2202,Erol Kahyaoğlu,Sena Can
+YRG_5CD_2009_14628_2010_3064,Ebubekir Bağdaş,Emirhan Can
+YRG_5CD_2010_3183_2010_5745,Serdar Alsan,Ebubekir Bağdaş
+YRG_5CD_2010_3777_2010_6902,Doğukan Şahin,Uğur Aydoğan
+YRG_5CD_2010_6940_2010_7958,Doğukan Şahin,Uğur Aydoğan
+YRG_5CD_2020_5185_2020_14372,Sena Can,Ömer Faruk Aydın
+YRG_5CD_2022_6516_2022_11751,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_5HD_2009_15120_2010_459,Safa Bakırcıoğlu,Doğukan Demir
+YRG_5HD_2010_1990_2010_9661,Hazal Bahadur,Safa Bakırcıoğlu
+YRG_5HD_2010_8431_2010_17874,Ulvi Aliyev,Furkan Ekiz
+YRG_5HD_2011_4923_2011_14727,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_5HD_2014_14586_2014_28666,Safa Bakırcıoğlu,Doğukan Demir
+YRG_5HD_2015_5584_2015_18615,Ali Doğan Pekdaş,Emirhan Can
+YRG_5HD_2016_26646_2018_462,Ulvi Aliyev,Furkan Ekiz
+YRG_5HD_2016_3926_2017_7786,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_5HD_2018_10654_2019_7843,Sena Can,Ömer Faruk Aydın
+YRG_5HD_2018_12819_2019_11063,Emirhan Can,Kutluay Talay
+YRG_5HD_2021_11841_2021_13510,Aleksandar Petreski,Yunus Gül
+YRG_5HD_2021_12584_2021_14987,Uğur Aydoğan,İlker Elgin
+YRG_5HD_2021_992_2021_1736,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_5HD_2022_7608_2022_14735,Buğrahan Dutucu,Doğukan Şahin
+YRG_6CD_2006_13045_2010_5317,Uğur Aydoğan,İlker Elgin
+YRG_6CD_2007_1137_2010_1352,Buğrahan Dutucu,Doğukan Şahin
+YRG_6CD_2008_13010_2010_6208,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_6CD_2008_19929_2010_7287,Yunus Gül,Ali Doğan Pekdaş
+YRG_6CD_2009_19436_2010_9962,Doğukan Demir,Kerem Adalı
+YRG_6CD_2009_8363_2010_3381,İlker Elgin,Aleksandar Petreski
+YRG_6CD_2009_9865_2010_9928,Berkem Aras,Ebubekir Bağdaş
+YRG_6CD_2010_15654_2010_19501,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_6CD_2018_2707_2020_3859,Ulvi Aliyev,Furkan Ekiz
+YRG_6CD_2021_12890_2021_12316,Kerem Adalı,Ali Arda Fıstıkçı
+YRG_6CD_2021_14176_2022_9869,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_6CD_2021_16537_2022_6754,Ulvi Aliyev,Furkan Ekiz
+YRG_6CD_2021_6329_2022_2499,Ulvi Aliyev,Furkan Ekiz
+YRG_6CD_2024_2864_2024_9783,İlker Elgin,Aleksandar Petreski
+YRG_6HD_2021_2413_2022_842,Safa Bakırcıoğlu,Doğukan Demir
+YRG_7CD_2007_10145_2010_559,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_7CD_2007_17185_2010_939,Kutluay Talay,Hazal Bahadur
+YRG_7CD_2007_9069_2010_1543,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_7CD_2008_16013_2010_11373,Berkem Aras,Ömer Faruk Aydın
+YRG_7CD_2008_16516_2010_10541,Hazal Bahadur,Erol Kahyaoğlu
+YRG_7CD_2008_17258_2010_9121,Erol Kahyaoğlu,Emirhan Can
+YRG_7CD_2008_17350_2010_11682,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_7CD_2008_18121_2011_1525,Doğukan Demir,Kerem Adalı
+YRG_7CD_2008_4907_2010_15344,İlker Elgin,Aleksandar Petreski
+YRG_7CD_2009_15973_2011_18999,Furkan Ekiz,Sena Can
+YRG_7CD_2009_7331_2011_6044,Buğrahan Dutucu,Doğukan Şahin
+YRG_7CD_2012_16282_2012_17611,Uğur Aydoğan,İlker Elgin
+YRG_7CD_2012_19681_2013_9837,Emirhan Can,Kutluay Talay
+YRG_7CD_2013_21594_2014_18609,Ulvi Aliyev,Furkan Ekiz
+YRG_7CD_2013_21822_2014_17092,Erol Kahyaoğlu,Emirhan Can
+YRG_7CD_2017_5196_2017_5225,Doğukan Demir,Kerem Adalı
+YRG_7CD_2019_1493_2019_29882,Yunus Gül,Ali Doğan Pekdaş
+YRG_7CD_2019_4754_2021_11825,Emirhan Can,Kutluay Talay
+YRG_7CD_2019_7634_2022_18000,Sena Can,Ömer Faruk Aydın
+YRG_7CD_2021_1240_2022_11889,İlker Elgin,Aleksandar Petreski
+YRG_7HD_2009_7562_2009_5401,Hazal Bahadur,Safa Bakırcıoğlu
+YRG_7HD_2021_6767_2022_428,Doğukan Demir,Kerem Adalı
+YRG_8CD_2009_8778_2009_12493,Ömer Faruk Aydın,Berkem Aras
+YRG_8CD_2012_17764_2013_4591,Uğur Aydoğan,İlker Elgin
+YRG_8CD_2014_6328_2014_12103,Serdar Alsan,Ebubekir Bağdaş
+YRG_8CD_2017_8293_2017_12583,Berkem Aras,Ebubekir Bağdaş
+YRG_8CD_2021_10847_2023_7131,Ali Arda Fıstıkçı,Umut Çağlar Çelik
+YRG_8CD_2021_15620_2022_19575,Doğukan Demir,Kerem Adalı
+YRG_8HD_2012_6242_2012_8888,Ebubekir Bağdaş,Ulvi Aliyev
+YRG_8HD_2013_9843_2013_14970,Uğur Aydoğan,İlker Elgin
+YRG_9CD_2007_6554_2008_11177,Aleksandar Petreski,Yunus Gül
+YRG_9CD_2015_7693_2015_5130,Berkem Aras,Ömer Faruk Aydın
+YRG_9CD_2015_9834_2016_6873,İlker Elgin,Aleksandar Petreski
+YRG_9CD_2024_6447_2024_10946,Ömer Faruk Aydın,Berkem Aras
+YRG_9HD_2010_9992_2010_8208,Ali Doğan Pekdaş,Serdar Alsan
+YRG_9HD_2014_32258_2015_10386,Ali Doğan Pekdaş,Emirhan Can
+YRG_9HD_2022_513_2022_1089,Umut Çağlar Çelik,Buğrahan Dutucu
+YRG_CGK_2007_187_2007_212,Safa Bakırcıoğlu,Doğukan Demir

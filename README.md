@@ -45,7 +45,7 @@ python -c "import sys; sys.path.insert(0,'src'); import g3utils as g3; print(len
 | `notebooks/` | Her figür/tablo için bir notebook | Evet (çıktısız) |
 | `outputs/` | Notebook'ların ürettiği png ve sonuç csv'leri | Evet |
 | `outputs/private/` | Karar metni alıntısı içeren tablolar | **Hayır** |
-| `annotations/` | `annot_S??.csv`, `missed_S??.csv` | Evet |
+| `annotations/` | `annot_Ad_Soyad.csv`, `missed_Ad_Soyad.csv`, `anotasyon_dagilimi.csv` | Evet |
 | `docs/` | Analiz planı, sunum notları, 2 sayfalık metin | Evet |
 
 ## 3. Notebook ve dosya sahipliği (çakışma olmaması için)

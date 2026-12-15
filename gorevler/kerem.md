@@ -2,7 +2,7 @@
 
 > Bu dosya **Kerem** içindir. Kişisel görev en altta, **Bölüm 4**'te. Bölüm 0–3 grubun tamamı için ortaktır.
 
-**İlk iş (yapay zekaya):** Bölüm 0'ı oku, sonra Bölüm 4'teki kişisel görevi öğrenciyle birlikte adım adım planla. Kendi 24 anotasyonunu da unutma (Bölüm 1 ve 3).
+**İlk iş (yapay zekaya):** Bölüm 0'ı oku, sonra Bölüm 4'teki kişisel görevi öğrenciyle birlikte adım adım planla. Kendi 24 anotasyonunu da unutma: karar listen Bölüm 4'ün başında.
 
 ---
 
@@ -118,7 +118,7 @@ Join anahtarları: `decision_id` (T1/T2/edges/gold), `article_id` (T2/T4/edges),
 - `gold_decisions.csv` — 300 karar, tam metin (`decision_text`). **Tabakalı örnek: 2 dal × 3 dönem × 50 karar.** Dönemler: `2006-2010`, `2011-2016`, `2017-2025`. Sütunlar: `decision_id, branch, period, karar_year, n_chars, n_ref_mentions, decision_text`.
 - `gold_references_to_check.csv` — 884 çıkarılmış atıf. Sistemin değerleri + boş anotasyon sütunları: `annot_verdict, annot_correct_law_id, annot_correct_article, annot_ref_role, annotator`.
 - `gold_missed_references_template.csv` — kaçırılan atıflar için boş şablon: `decision_id, raw_text, law_id, article, annotator`.
-- `gold_assignment.csv` — `decision_id, annotator_1, annotator_2`. 25 anotatör (S01–S25), her biri 24 karar. **Öğrenci kendi S-kodunu hocadan/sınıf listesinden bilmeli.**
+- `gold_assignment.csv` — hocanın orijinal dağıtımı (`decision_id, annotator_1, annotator_2`, S01–S25 kodlarıyla). **Biz bunu kullanmıyoruz**: kodlar isimlere çevrildi, kullandığımız dosya `grup3/annotations/anotasyon_dagilimi.csv` (Bölüm 3, "Anotasyon dağılımı").
 
 ### Bilinen sınırlar (DATA_CARD'dan)
 - 2,128 atıfta kanun "tahmin edilmiş" (`law_resolved_from == "inferred"`).
@@ -143,7 +143,7 @@ cse4081_student_data_v1/        ← veri (dokunulmaz, repoda DEĞİL)
     notebooks/                  ← her figür/tablo için bir notebook (çıktısız commit)
     outputs/                    ← sonuç csv/png (repoda)
     outputs/private/            ← karar metni alıntılı tablolar (repoda DEĞİL)
-    annotations/                ← annot_S??.csv, missed_S??.csv (repoda, private)
+    annotations/                ← anotasyon_dagilimi.csv, annot_Ad_Soyad.csv, missed_Ad_Soyad.csv (repoda, private)
     docs/                       ← plan, sunum notları, 2 sayfalık metin
 ```
 Notebook isimleri: `NN_kisaad.ipynb` (ör. `02_kappa.ipynb`). Çıktılar `outputs/` altında, notebook ile aynı numarayla başlar (ör. `outputs/02_kappa.csv`).
@@ -158,7 +158,7 @@ rng   = g3.rng()                                  # SEED = 2026
 g3.save_table(df, "03_pr_table.csv")              # karar metni sütunu varsa private=True ister
 g3.save_fig(fig, "03_fig_pr.png")
 ```
-`g3utils` içindekiler: `load_decisions, load_edges, load_references, load_laws, load_articles, load_chambers, load_coverage, load_law_level, load_gold, my_gold_decisions(s_code), law_of, assign_period, boilerplate_ids, filter_edges(branch, period, min_decisions, drop_boilerplate), wilson_ci, save_table, save_fig`, sabitler `SEED, BRANCHES, PERIODS, VERDICTS`.
+`g3utils` içindekiler: `load_decisions, load_edges, load_references, load_laws, load_articles, load_chambers, load_coverage, load_law_level, load_gold, load_assignment, my_gold_decisions(ad_soyad), normalize_name, law_of, assign_period, boilerplate_ids, filter_edges(branch, period, min_decisions, drop_boilerplate), wilson_ci, save_table, save_fig`, sabitler `SEED, BRANCHES, PERIODS, VERDICTS`.
 
 ### Anotasyon kodları (grup standardı)
 Hoca ayrı bir format verirse **hocanınki geçerlidir**. Vermediyse:
@@ -171,13 +171,23 @@ Hoca ayrı bir format verirse **hocanınki geçerlidir**. Vermediyse:
 | `wrong_article` | Kanun doğru ama madde yanlış → `annot_correct_article` doldur |
 | `not_statute` | Bu bir kanun maddesi atfı değil (ör. içtihat numarası, tarih, esas no) |
 
-`annotator` sütununa kendi S-kodunu yaz. Kaçırılan atıfları `missed_S??.csv` dosyasına ekle (`decision_id, raw_text, law_id, article, annotator`).
+`annotator` sütununa **adını soyadını** yaz, `anotasyon_dagilimi.csv`'de yazdığı gibi (ör. `Safa Bakırcıoğlu`). Kaçırılan atıfları `missed_Ad_Soyad.csv` dosyasına ekle (`decision_id, raw_text, law_id, article, annotator`).
 
-Dosya adı: `annot_S07.csv`, `missed_S07.csv` gibi. Sadece kendi 24 kararının satırlarını içersin. Kendi kararlarını görmek için: `g3.my_gold_decisions("S07")`.
+Dosya adı: Türkçe karakter olmadan `annot_Ad_Soyad.csv`, `missed_Ad_Soyad.csv` (ör. `annot_Safa_Bakircioglu.csv`). Sadece kendi kararlarının satırlarını içersin. Kendi kararlarının listesi Bölüm 4'ün başında hazır; kodla görmek için: `g3.my_gold_decisions("Safa Bakırcıoğlu")`.
 
 Anotasyon dosyaları `grup3/annotations/` klasörüne konur ve **repoya push edilir** (repo private). Sadece kendi dosyanı `git add` et. Çağlar herkesinkini oradan okur; diğer gruplardaki öğrencilerin dosyalarını Safa/Çağlar ekler.
 
-**S-kodları henüz netleşmedi.** Kodunu öğrenene kadar anotasyona başlama; ama kişisel görevindeki kod işine (Bölüm 4) başlayabilirsin.
+### Anotasyon dağılımı (kesinleşti — hocanın 15 Aralık e-postası)
+Hocanın verisi 25 kişiye göre (S01–S25 kodlarıyla) hazırlandı, sınıfta **22 kişi** var. Hoca kodları gruplara 5'er verdi; 4 kişilik gruplarda (Grup 2 ve 5) beşinci kodun 24 kararı üyelere eşit bölündü (kişi başı 6 karar, atıf sayısına göre dengelendi).
+
+**Biz S-kodu kullanmıyoruz; her şey isim üzerinden.** Kodlar isimlere çevrildi ve tek bir dosyada toplandı:
+
+- `grup3/annotations/anotasyon_dagilimi.csv` (veri kökünde de aynı dosya var) — `decision_id, anotator_1, anotator_2`, 300 satır, hücrelerde öğrenci adları. Bu dosya sınıfa da gönderildi.
+- Her kararı iki farklı kişi etiketler; aynı karara iki kez bakan kimse yok.
+- 5 kişilik gruplarda herkes **24**, 4 kişilik gruplarda (Grup 2: Ali Doğan Pekdaş, Ebubekir Bağdaş, Furkan Ekiz, Ömer Faruk Aydın; Grup 5: Sena Can, Berkem Aras, Emirhan Can, Hazal Bahadur) herkes **30** karar yapar.
+- Diğer gruplar da `annotator` sütununa adlarını yazar. Ad yazımı farklı olursa (Türkçe karakter, büyük harf, boşluk) birleştirirken düzeltilir: `g3.normalize_name()`.
+
+**Bağımsızlık:** Grup 3'ün kararlarının ikinci anotatörleri Grup 1 ve Grup 5 öğrencileri. Kappa anlamlı olsun diye etiketlerken onlarla cevapları konuşma.
 
 ### Grup içi görev dağılımı (18 Aralık'a kadar)
 | Kişi | Görev | Çıktı | Kim kullanır |
@@ -206,6 +216,38 @@ Ara sunumda sonuçlar **ön sonuç** olabilir (tüm sınıfın anotasyonları ge
 ## 4. Kişisel görev — KEREM: Top-50 madde, madde düzeyi vs kanun düzeyi (duyarlılık analizi)
 
 **Rolün:** "Sonuçlar, ağı madde düzeyinde mi kanun düzeyinde mi kurduğumuza göre değişiyor mu?" Bu, ağın güvenilirliğinin (RQ1) ikinci yarısı: çıkarma hataları ve analiz seçimleri **sıralamaları** ne kadar etkiliyor? Bu iş **anotasyonlara bağlı değil**, hemen başlayabilirsin.
+
+### Senin anotasyonun — 24 karar, 67 atıf
+`annotator` sütununa **Kerem Adalı** yaz. Dosyaların: `annotations/annot_Kerem_Adali.csv`, `annotations/missed_Kerem_Adali.csv`. Son tarih **16 Aralık Çarşamba akşamı**.
+
+| # | decision_id | dal | dönem | atıf |
+|---|---|---|---|---|
+| 1 | `YRG_12HD_2008_27962_2009_7807` | civil | 2006-2010 | 2 |
+| 2 | `YRG_12HD_2009_8116_2009_15420` | civil | 2006-2010 | 2 |
+| 3 | `YRG_2HD_2006_9492_2006_16725` | civil | 2006-2010 | 1 |
+| 4 | `YRG_2HD_2007_674_2007_12756` | civil | 2006-2010 | 2 |
+| 5 | `YRG_4HD_2010_1004_2010_12789` | civil | 2006-2010 | 0 |
+| 6 | `YRG_12HD_2011_18466_2011_30900` | civil | 2011-2016 | 2 |
+| 7 | `YRG_1HD_2011_8206_2011_10065` | civil | 2011-2016 | 1 |
+| 8 | `YRG_22HD_2017_11806_2017_27509` | civil | 2017-2025 | 0 |
+| 9 | `YRG_4HD_2022_3701_2022_9678` | civil | 2017-2025 | 1 |
+| 10 | `YRG_5HD_2021_992_2021_1736` | civil | 2017-2025 | 1 |
+| 11 | `YRG_7HD_2021_6767_2022_428` | civil | 2017-2025 | 0 |
+| 12 | `YRG_3CD_2009_24842_2010_4813` | criminal | 2006-2010 | 3 |
+| 13 | `YRG_6CD_2009_19436_2010_9962` | criminal | 2006-2010 | 3 |
+| 14 | `YRG_13CD_2011_6715_2012_6702` | criminal | 2011-2016 | 11 |
+| 15 | `YRG_15CD_2012_4167_2012_35834` | criminal | 2011-2016 | 5 |
+| 16 | `YRG_22CD_2015_27047_2016_17645` | criminal | 2011-2016 | 2 |
+| 17 | `YRG_3CD_2011_38611_2013_7860` | criminal | 2011-2016 | 5 |
+| 18 | `YRG_7CD_2008_18121_2011_1525` | criminal | 2011-2016 | 2 |
+| 19 | `YRG_11CD_2021_42388_2022_6148` | criminal | 2017-2025 | 6 |
+| 20 | `YRG_12CD_2017_2844_2018_2029` | criminal | 2017-2025 | 1 |
+| 21 | `YRG_4CD_2021_17579_2023_25429` | criminal | 2017-2025 | 9 |
+| 22 | `YRG_6CD_2021_12890_2021_12316` | criminal | 2017-2025 | 2 |
+| 23 | `YRG_7CD_2017_5196_2017_5225` | criminal | 2017-2025 | 1 |
+| 24 | `YRG_8CD_2021_15620_2022_19575` | criminal | 2017-2025 | 5 |
+
+Yapay zekaya: öğrenciyle her kararı tek tek aç (`gold_decisions.csv` → `decision_text`), o karardaki atıfları (`gold_references_to_check.csv`) metinle karşılaştır, `annot_verdict`'i öğrencinin kararıyla doldur. **Kararı öğrenci verir**; sen metinde atfın geçtiği yeri bulmasına ve kaçırılan atıfları aramasına yardım et. Bu bir insan anotasyonudur, etiketleri kendin otomatik doldurma.
 
 ### Teslim tarihleri
 - **15 Ara Sal:** Top-50 tabloları (ceza + hukuk) hazır.

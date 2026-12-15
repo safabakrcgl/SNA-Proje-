@@ -108,10 +108,30 @@ def load_gold() -> dict[str, pd.DataFrame]:
     }
 
 
-def my_gold_decisions(s_code: str) -> pd.DataFrame:
-    """Bir öğrencinin (ör. 'S07') anotasyon yapacağı 24 karar."""
-    a = load_gold()["assignment"]
-    return a[(a["annotator_1"] == s_code) | (a["annotator_2"] == s_code)].reset_index(drop=True)
+_TR = str.maketrans("ıİşŞğĞüÜöÖçÇâÂîÎ", "iisSgGuUoOcCaAiI")
+
+
+def normalize_name(name) -> str:
+    """Ad yazım farklarını giderir: 'Ömer  Faruk AYDIN' -> 'omer faruk aydin'."""
+    return " ".join(str(name).translate(_TR).lower().split())
+
+
+def load_assignment() -> pd.DataFrame:
+    """İsim bazlı anotasyon dağılımı: decision_id, anotator_1, anotator_2 (300 satır).
+
+    Sınıfta S-kodu kullanılmıyor; herkes `annotator` sütununa adını soyadını yazar.
+    """
+    return pd.read_csv(ANNOT_DIR / "anotasyon_dagilimi.csv", encoding="utf-8-sig")
+
+
+def my_gold_decisions(name: str) -> pd.DataFrame:
+    """Bir öğrencinin (ör. 'Safa Bakırcıoğlu') anotasyon yapacağı kararlar (24 veya 30)."""
+    a = load_assignment()
+    n = normalize_name(name)
+    mask = (a["anotator_1"].map(normalize_name) == n) | (a["anotator_2"].map(normalize_name) == n)
+    if not mask.any():
+        raise ValueError(f"'{name}' anotasyon_dagilimi.csv içinde yok; adını listedeki gibi yaz.")
+    return a[mask].reset_index(drop=True)
 
 
 # ---------------------------------------------------------------- yardımcılar
