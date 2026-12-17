@@ -1,0 +1,16 @@
+check,expected,observed,passed
+"T1 kayıt sayısı (README 99,728)",99728,99728,True
+"Yargıtay kararı (README 99,324)",99324,99324,True
+"Atıflı kayıt, tüm mahkemeler (README 58,513)",58513,58513,True
+"Atıflı Yargıtay kararı (DATA_CARD 58,159)",58159,58159,True
+"Kenarı olan karar (duyuru 54,865)",54865,54865,True
+"Kenar sayısı (202,740)",202740,202740,True
+"n_mentions toplamı (210,998)",210998,210998,True
+"Kenar ↔ T2 (karar, madde) çiftleri birebir",0,0,True
+Kenar n_mentions = T2 atıf sayısı,0,0,True
+Kanun-düzeyi: law_level_mentions toplamı = T2 is_law_level_only,12336,12336,True
+"Kenarlarda tekrar eden (karar, madde) yok",0,0,True
+T4 n_decisions = tüm kayıtların kenarları (Yargıtay + dışı),0,0,True
+Kimlikteki daire = chamber_code,0,0,True
+decision_id tekil,0,0,True
+Yargıtay kararında year_source == 'none' yok,0,0,True
