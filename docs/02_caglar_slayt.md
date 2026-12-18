@@ -6,21 +6,26 @@ Figür: `outputs/02_fig_kappa.png`. Kaynak tablolar: `01_gold_merged.csv`, `02_k
 
 ## Slayt metni
 
-**n = 0/300 karar iki kişi tarafından etiketlendi** (0/884 atıf; 2/23 öğrenci teslim etti). Dal: ceza + hukuk, dönem: 2006-2025. Ön sonuç.
+**Kappa kapsamı 97/270 atıflı karar** (313/884 atıf; 13/23 öğrenci teslim etti). Dal: ceza + hukuk, dönem: 2006-2025. Ön sonuç.
 
-Henüz iki kişinin de etiketlediği karar yok; bu yüzden kappa hesaplanamıyor. Slaytta sayı yerine yöntem anlatılır:
+| Kapsam | Karar | Atıf | Ham uyum | Şansla beklenen | κ, 4 etiket [%95 GA] | κ, doğru/diğer | Landis–Koch (4 etiket) |
+|---|---|---|---|---|---|---|---|
+| Genel (2006–2025) | 97 | 313 | %97 | %87 | 0,79 [0,59; 0,92] | 0,80 | önemli |
+| Ceza (criminal, 2006–2025) | 45 | 189 | %97 | %94 | 0,57 [0,16; 0,90] | 0,66 | orta |
+| Hukuk (civil, 2006–2025) | 52 | 124 | %97 | %77 | 0,86 [0,65; 1,00] | 0,86 | neredeyse tam |
+| Dönem: 2006–2010 | 34 | 93 | %94 | %79 | 0,69 [0,22; 0,95] | 0,73 | önemli |
+| Dönem: 2011–2016 | 35 | 113 | %98 | %95 | 0,66 [0,00; 1,00] | 0,66 | önemli |
+| Dönem: 2017–2025 | 28 | 107 | %99 | %85 | 0,94 [0,74; 1,00] | 0,94 | neredeyse tam |
 
-- Her kararı iki öğrenci birbirinden bağımsız etiketliyor (23 öğrenci, 300 karar, 884 atıf).
-- Dört etiket: doğru / yanlış kanun / yanlış madde / kanun atfı değil.
-- Ölçü: Cohen's kappa; %95 güven aralığı kararlar üzerinden 1000 bootstrap tekrarı.
-- Baseline: ham uyum ve şansa bağlı beklenen uyum.
-- Uyuşmazlıkları üçüncü kişi metne bakarak çözüyor.
+- **Çakışma:** 313 atıfın 9 tanesinde (%3) etiketler farklı (ceza 5, hukuk 4).
+- **Çözüm:** üçüncü kişi metne bakıp karar verir. Çözülen 0, bekleyen 9.
+- **Kaçırılan atıflar:** iki tarafın da teslim ettiği 108 karardan 26 tanesinde en az bir ekleme var; bunlarda ortalama Jaccard 0,49 (rastgele eşleme: 0,00). Tek kişinin bulduğu atıf: 22.
 
 ## Konuşma notu
 
-1. "Her kararı iki kişi bağımsız okuyor. Ağın güvenilirliğini ölçmeden önce kendi etiketlerimizin güvenilir olduğunu göstermemiz gerekiyor."
-2. "Şu an 2 öğrencinin dosyası elimizde; aynı kararın iki etiketi de henüz gelmedi. Bu yüzden bugün kappa vermiyoruz."
-3. "Kod hazır ve simüle veriyle denendi; dosyalar geldikçe tablo otomatik dolacak."
+1. "Her karara iki kişi atandı. İki geçerli etiketin bulunduğu atıflarda uyumu ölçtük."
+2. "Ham uyum %97; ama şansla bile %87 uyum beklenirdi. Şans payını çıkarınca kappa 0,79."
+3. "9 atıfta anlaşamadık; bunları üçüncü bir kişi metne bakarak çözüyor, 9 tanesi bekliyor."
 
 ## Dürüstçe söylenecek sınırlar
 

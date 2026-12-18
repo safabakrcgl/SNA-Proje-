@@ -81,9 +81,9 @@ Tüm sayılar veri setinin kendisinden koddan hesaplandı. Örnek kimlikler `dec
 
 ### I11. [Orta] T2_references.csv (gold)
 
-- **Ne:** Ön sonuç (196 etiketli atıf, 3 anotatör): yanlış kanun hataları tekrar eden çiftlerde toplanıyor: 4721→818 (3), 5311→2004 (2). Kanun kısaltmasından (abbreviation) çözülen atıflarda yanlış kanun oranı 3/51.
-- **Kaç satır:** 5
-- **Örnek:** YRG_12HD_2020_2597_2020_9981; YRG_2HD_2010_744_2010_2212; YRG_12HD_2019_9856_2020_5609
+- **Ne:** Ön sonuç (960 etiketli atıf, 13 anotatör): yanlış kanun hataları tekrar eden çiftlerde toplanıyor: 5311→2004 (10), 4721→818 (6), 6545→5607 (3), 6183→492 (2), 5237→5271 (2), 6723→2797 (2), UNK→2797 (1), 6762→6098 (1), 2949→2797 (1). Kanun kısaltmasından (abbreviation) çözülen atıflarda yanlış kanun oranı 6/227.
+- **Kaç satır:** 28
+- **Örnek:** YRG_12HD_2024_2560_2024_7559; YRG_12HD_2024_4730_2024_9524; YRG_12HD_2021_7230_2022_80
 - **Önerilen düzeltme:** Tüm anotasyonlar gelince (Kutlu, 04) kesinleştirilecek; tekrar eden çiftler için kural ekle.
 
 ### I12. [Düşük] README.txt / DATA_CARD.md

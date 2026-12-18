@@ -81,10 +81,10 @@ criminal,2011-2016,measure_pair,law_a,degree,pagerank,10.0,64,64,0.3333,0.0889,6
 criminal,2011-2016,measure_pair,law_a,strength,pagerank,10.0,64,64,1.0,0.0881,64,0.887,0.9756
 criminal,2011-2016,measure_pair,law_b,n_decisions,degree,10.0,74,74,0.3333,0.0755,74,0.4409,0.6009
 criminal,2011-2016,measure_pair,law_b,n_decisions,strength,10.0,74,74,0.5385,0.0768,74,0.5959,0.7827
-criminal,2011-2016,measure_pair,law_b,n_decisions,pagerank,10.0,74,74,0.5385,0.0752,74,0.5515,0.7395
+criminal,2011-2016,measure_pair,law_b,n_decisions,pagerank,10.0,74,74,0.5385,0.0752,74,0.5513,0.7394
 criminal,2011-2016,measure_pair,law_b,degree,strength,10.0,74,74,0.3333,0.0803,74,0.5644,0.7052
-criminal,2011-2016,measure_pair,law_b,degree,pagerank,10.0,74,74,0.3333,0.0755,74,0.5309,0.6888
-criminal,2011-2016,measure_pair,law_b,strength,pagerank,10.0,74,74,0.8182,0.0729,74,0.87,0.9641
+criminal,2011-2016,measure_pair,law_b,degree,pagerank,10.0,74,74,0.3333,0.0755,74,0.5307,0.6888
+criminal,2011-2016,measure_pair,law_b,strength,pagerank,10.0,74,74,0.8182,0.0729,74,0.8697,0.9641
 criminal,2011-2016,article_vs_law,law,article_sum:n_decisions,law_a:n_decisions,10.0,64,64,1.0,0.0881,64,0.952,0.9914
 criminal,2011-2016,article_vs_law,law,article_sum:n_decisions,law_b:n_decisions,10.0,64,74,0.5385,0.0769,64,0.6707,0.8003
 criminal,2011-2016,law_a_vs_law_b,law,law_a:n_decisions,law_b:n_decisions,10.0,64,74,0.5385,0.0748,64,0.7052,0.82
@@ -143,16 +143,16 @@ civil,2006-2025,measure_pair,article,degree,pagerank,50.0,350,350,0.5873,0.0772,
 civil,2006-2025,measure_pair,article,strength,pagerank,50.0,350,350,0.4085,0.0772,350,0.7713,0.9255
 civil,2006-2025,measure_pair,law_a,n_decisions,degree,10.0,77,77,0.5385,0.0748,77,0.4198,0.5503
 civil,2006-2025,measure_pair,law_a,n_decisions,strength,10.0,77,77,0.6667,0.0711,77,0.4971,0.6597
-civil,2006-2025,measure_pair,law_a,n_decisions,pagerank,10.0,77,77,0.6667,0.073,77,0.5052,0.6715
+civil,2006-2025,measure_pair,law_a,n_decisions,pagerank,10.0,77,77,0.6667,0.073,77,0.5053,0.6715
 civil,2006-2025,measure_pair,law_a,degree,strength,10.0,77,77,0.6667,0.0732,77,0.6478,0.7806
-civil,2006-2025,measure_pair,law_a,degree,pagerank,10.0,77,77,0.6667,0.0701,77,0.6593,0.7944
-civil,2006-2025,measure_pair,law_a,strength,pagerank,10.0,77,77,0.8182,0.0728,77,0.9459,0.9941
+civil,2006-2025,measure_pair,law_a,degree,pagerank,10.0,77,77,0.6667,0.0701,77,0.6594,0.7944
+civil,2006-2025,measure_pair,law_a,strength,pagerank,10.0,77,77,0.8182,0.0728,77,0.9461,0.9941
 civil,2006-2025,measure_pair,law_b,n_decisions,degree,10.0,94,94,0.5385,0.0599,94,0.3528,0.474
 civil,2006-2025,measure_pair,law_b,n_decisions,strength,10.0,94,94,0.5385,0.057,94,0.4886,0.662
-civil,2006-2025,measure_pair,law_b,n_decisions,pagerank,10.0,94,94,0.6667,0.0583,94,0.5049,0.6814
+civil,2006-2025,measure_pair,law_b,n_decisions,pagerank,10.0,94,94,0.6667,0.0583,94,0.505,0.6814
 civil,2006-2025,measure_pair,law_b,degree,strength,10.0,94,94,0.6667,0.0581,94,0.6194,0.7635
 civil,2006-2025,measure_pair,law_b,degree,pagerank,10.0,94,94,0.8182,0.0589,94,0.6156,0.7589
-civil,2006-2025,measure_pair,law_b,strength,pagerank,10.0,94,94,0.6667,0.0599,94,0.941,0.9921
+civil,2006-2025,measure_pair,law_b,strength,pagerank,10.0,94,94,0.6667,0.0599,94,0.9409,0.9921
 civil,2006-2025,article_vs_law,law,article_sum:n_decisions,law_a:n_decisions,10.0,77,77,0.8182,0.0724,77,0.9329,0.9826
 civil,2006-2025,article_vs_law,law,article_sum:n_decisions,law_b:n_decisions,10.0,77,94,0.8182,0.0583,77,0.6701,0.8053
 civil,2006-2025,law_a_vs_law_b,law,law_a:n_decisions,law_b:n_decisions,10.0,77,94,0.8182,0.0581,77,0.7109,0.8298
@@ -165,10 +165,10 @@ civil,2006-2025,article_vs_law,law,article_sum:strength,law_a:strength,10.0,77,7
 civil,2006-2025,article_vs_law,law,article_sum:strength,law_b:strength,10.0,77,94,0.5385,0.059,77,0.615,0.7886
 civil,2006-2025,law_a_vs_law_b,law,law_a:strength,law_b:strength,10.0,77,94,0.5385,0.0577,77,0.794,0.9203
 civil,2006-2025,top50_count_vs_law,law,top50_count:strength,law_a:strength,,77,77,,,77,0.5088,0.6194
-civil,2006-2025,article_vs_law,law,article_sum:pagerank,law_a:pagerank,10.0,77,77,0.5385,0.0709,77,0.6591,0.8106
-civil,2006-2025,article_vs_law,law,article_sum:pagerank,law_b:pagerank,10.0,77,94,0.6667,0.0579,77,0.5641,0.7303
-civil,2006-2025,law_a_vs_law_b,law,law_a:pagerank,law_b:pagerank,10.0,77,94,0.6667,0.0576,77,0.8057,0.9313
-civil,2006-2025,top50_count_vs_law,law,top50_count:pagerank,law_a:pagerank,,77,77,,,77,0.5459,0.6639
+civil,2006-2025,article_vs_law,law,article_sum:pagerank,law_a:pagerank,10.0,77,77,0.5385,0.0709,77,0.6596,0.8106
+civil,2006-2025,article_vs_law,law,article_sum:pagerank,law_b:pagerank,10.0,77,94,0.6667,0.0579,77,0.5643,0.7306
+civil,2006-2025,law_a_vs_law_b,law,law_a:pagerank,law_b:pagerank,10.0,77,94,0.6667,0.0576,77,0.8051,0.9312
+civil,2006-2025,top50_count_vs_law,law,top50_count:pagerank,law_a:pagerank,,77,77,,,77,0.546,0.6639
 civil,2006-2010,measure_pair,article,n_decisions,degree,50.0,72,72,0.6667,0.5309,72,0.2893,0.4091
 civil,2006-2010,measure_pair,article,n_decisions,strength,50.0,72,72,0.7544,0.5334,72,0.377,0.5441
 civil,2006-2010,measure_pair,article,n_decisions,pagerank,50.0,72,72,0.7241,0.5316,72,0.4252,0.5822
@@ -211,10 +211,10 @@ civil,2011-2016,measure_pair,article,degree,pagerank,50.0,211,211,0.4286,0.1351,
 civil,2011-2016,measure_pair,article,strength,pagerank,50.0,211,211,0.5385,0.1356,211,0.7434,0.9091
 civil,2011-2016,measure_pair,law_a,n_decisions,degree,10.0,55,55,0.5385,0.1051,55,0.4053,0.5283
 civil,2011-2016,measure_pair,law_a,n_decisions,strength,10.0,55,55,0.5385,0.1057,55,0.5077,0.6605
-civil,2011-2016,measure_pair,law_a,n_decisions,pagerank,10.0,55,55,0.5385,0.1039,55,0.5199,0.6815
+civil,2011-2016,measure_pair,law_a,n_decisions,pagerank,10.0,55,55,0.5385,0.1039,55,0.5196,0.6814
 civil,2011-2016,measure_pair,law_a,degree,strength,10.0,55,55,0.5385,0.1051,55,0.6983,0.7921
-civil,2011-2016,measure_pair,law_a,degree,pagerank,10.0,55,55,0.8182,0.1062,55,0.742,0.8344
-civil,2011-2016,measure_pair,law_a,strength,pagerank,10.0,55,55,0.5385,0.1016,55,0.9294,0.9892
+civil,2011-2016,measure_pair,law_a,degree,pagerank,10.0,55,55,0.8182,0.1062,55,0.7425,0.8344
+civil,2011-2016,measure_pair,law_a,strength,pagerank,10.0,55,55,0.5385,0.1016,55,0.93,0.9893
 civil,2011-2016,measure_pair,law_b,n_decisions,degree,10.0,62,62,0.5385,0.0904,62,0.4359,0.5748
 civil,2011-2016,measure_pair,law_b,n_decisions,strength,10.0,62,62,0.5385,0.0903,62,0.5162,0.6815
 civil,2011-2016,measure_pair,law_b,n_decisions,pagerank,10.0,62,62,0.5385,0.0919,62,0.5429,0.712
@@ -233,10 +233,10 @@ civil,2011-2016,article_vs_law,law,article_sum:strength,law_a:strength,10.0,55,5
 civil,2011-2016,article_vs_law,law,article_sum:strength,law_b:strength,10.0,55,62,0.5385,0.0923,55,0.6288,0.7939
 civil,2011-2016,law_a_vs_law_b,law,law_a:strength,law_b:strength,10.0,55,62,0.8182,0.0906,55,0.8083,0.9248
 civil,2011-2016,top50_count_vs_law,law,top50_count:strength,law_a:strength,,55,55,,,55,0.5703,0.6972
-civil,2011-2016,article_vs_law,law,article_sum:pagerank,law_a:pagerank,10.0,55,55,0.4286,0.1031,55,0.695,0.8394
-civil,2011-2016,article_vs_law,law,article_sum:pagerank,law_b:pagerank,10.0,55,62,0.5385,0.0932,55,0.6494,0.8119
-civil,2011-2016,law_a_vs_law_b,law,law_a:pagerank,law_b:pagerank,10.0,55,62,0.8182,0.0906,55,0.7987,0.9208
-civil,2011-2016,top50_count_vs_law,law,top50_count:pagerank,law_a:pagerank,,55,55,,,55,0.5616,0.7025
+civil,2011-2016,article_vs_law,law,article_sum:pagerank,law_a:pagerank,10.0,55,55,0.4286,0.1031,55,0.6955,0.839
+civil,2011-2016,article_vs_law,law,article_sum:pagerank,law_b:pagerank,10.0,55,62,0.5385,0.0932,55,0.648,0.8119
+civil,2011-2016,law_a_vs_law_b,law,law_a:pagerank,law_b:pagerank,10.0,55,62,0.8182,0.0906,55,0.7992,0.9209
+civil,2011-2016,top50_count_vs_law,law,top50_count:pagerank,law_a:pagerank,,55,55,,,55,0.562,0.7025
 civil,2017-2025,measure_pair,article,n_decisions,degree,50.0,50,50,1.0,1.0,50,0.3387,0.4495
 civil,2017-2025,measure_pair,article,n_decisions,strength,50.0,50,50,1.0,1.0,50,0.4113,0.5272
 civil,2017-2025,measure_pair,article,n_decisions,pagerank,50.0,50,50,1.0,1.0,50,0.3972,0.5147
@@ -324,6 +324,6 @@ civil,2006-2025,threshold,article,min5:pagerank,min10:pagerank,50.0,621,350,0.81
 civil,2006-2025,threshold,article,min10:pagerank,min20:pagerank,50.0,350,166,0.6393,0.0782,166,0.7918,0.9305
 civil,2006-2025,threshold,article,min5:pagerank,min20:pagerank,50.0,621,166,0.6393,0.0421,166,0.7194,0.8803
 civil,2006-2025,boilerplate,article,dropped:pagerank,kept:pagerank,50.0,350,372,0.5625,0.0732,350,0.8731,0.975
-civil,2006-2025,boilerplate,law,dropped:pagerank,kept:pagerank,10.0,77,82,0.8182,0.068,77,0.8862,0.9704
+civil,2006-2025,boilerplate,law,dropped:pagerank,kept:pagerank,10.0,77,82,0.8182,0.068,77,0.8866,0.9704
 civil,2006-2010 vs 2011-2016,period,article,2006-2010:pagerank,2011-2016:pagerank,50.0,72,211,0.0989,0.0674,38,0.1634,0.2292
 civil,2011-2016 vs 2017-2025,period,article,2011-2016:pagerank,2017-2025:pagerank,50.0,211,50,0.1364,0.0829,32,0.3387,0.4743
