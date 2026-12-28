@@ -1,24 +1,24 @@
 data_mode,annotator,annot_file_exists,missed_file_exists,expected_decisions,expected_refs,submitted_refs,missing_refs,extra_refs,duplicate_refs,bad_verdict,missing_correct_law,missing_correct_article,annotator_mismatch,missed_rows,missed_issues,total_issues,status
-REAL,Aleksandar Petreski,False,False,24,87,0,87,0,0,0,0,0,0,0,0,1,MISSING_FILE
+REAL,Aleksandar Petreski,True,True,24,87,87,0,0,0,0,0,0,0,14,0,0,OK
 REAL,Ali Arda Fıstıkçı,True,True,24,59,59,0,0,0,0,0,0,0,7,0,0,OK
-REAL,Ali Doğan Pekdaş,False,False,30,122,0,122,0,0,0,0,0,0,0,0,1,MISSING_FILE
+REAL,Ali Doğan Pekdaş,True,True,30,122,122,0,0,0,0,0,0,0,16,0,0,OK
 REAL,Berkem Aras,True,True,30,77,77,0,0,0,0,0,0,0,3,0,0,OK
-REAL,Buğrahan Dutucu,False,False,24,62,0,62,0,0,0,0,0,0,0,0,1,MISSING_FILE
+REAL,Buğrahan Dutucu,True,True,24,62,62,0,0,0,0,0,0,0,13,0,0,OK
 REAL,Doğukan Demir,True,True,24,77,77,0,0,0,0,0,0,0,5,0,0,OK
-REAL,Doğukan Şahin,False,False,24,60,0,60,0,0,0,0,0,0,0,0,1,MISSING_FILE
-REAL,Ebubekir Bağdaş,False,False,30,89,0,89,0,0,0,0,0,0,0,0,1,MISSING_FILE
+REAL,Doğukan Şahin,True,True,24,60,60,0,0,0,0,0,0,0,18,0,0,OK
+REAL,Ebubekir Bağdaş,True,True,30,89,89,0,0,0,0,0,0,0,5,0,0,OK
 REAL,Emirhan Can,True,True,30,81,81,0,0,0,0,0,0,0,11,0,0,OK
 REAL,Erol Kahyaoğlu,True,True,24,60,60,0,0,0,0,0,0,0,9,0,0,OK
-REAL,Furkan Ekiz,False,False,30,76,0,76,0,0,0,0,0,0,0,0,1,MISSING_FILE
+REAL,Furkan Ekiz,True,True,30,76,76,0,0,0,0,0,0,0,8,0,0,OK
 REAL,Hazal Bahadur,True,True,30,92,92,0,0,0,0,0,0,0,14,0,0,OK
 REAL,Kerem Adalı,True,True,24,67,67,0,0,0,0,0,0,0,7,0,0,OK
 REAL,Kutluay Talay,True,True,24,81,81,0,0,0,0,0,0,0,8,0,0,OK
 REAL,Safa Bakırcıoğlu,True,True,24,75,75,0,0,0,0,0,0,0,2,0,0,OK
 REAL,Sena Can,True,True,30,81,81,0,0,0,0,0,0,0,10,0,0,OK
 REAL,Serdar Alsan,True,True,24,92,92,0,0,0,0,0,0,0,7,0,0,OK
-REAL,Ulvi Aliyev,False,False,24,69,0,69,0,0,0,0,0,0,0,0,1,MISSING_FILE
+REAL,Ulvi Aliyev,True,True,24,69,69,0,0,0,0,0,0,0,3,0,0,OK
 REAL,Umut Çağlar Çelik,True,True,24,61,61,0,0,0,0,0,0,0,7,0,0,OK
 REAL,Uğur Aydoğan,True,True,24,57,57,0,0,0,0,0,0,0,14,0,0,OK
-REAL,Yunus Gül,False,False,24,92,0,92,0,0,0,0,0,0,0,0,1,MISSING_FILE
-REAL,Ömer Faruk Aydın,False,False,30,78,0,78,0,0,0,0,0,0,0,0,1,MISSING_FILE
-REAL,İlker Elgin,False,False,24,73,0,73,0,0,0,0,0,0,0,0,1,MISSING_FILE
+REAL,Yunus Gül,True,True,24,92,92,0,0,0,0,0,0,0,13,0,0,OK
+REAL,Ömer Faruk Aydın,True,True,30,78,78,0,0,0,0,0,0,0,4,0,0,OK
+REAL,İlker Elgin,True,True,24,73,73,0,0,0,0,0,0,0,9,0,0,OK

@@ -1,6 +1,6 @@
 # Reliability of Yargıtay’s citation network
 
-CSE4081 · Group 3 · Analysis plan · 18 December 2026
+CSE4081 · Group 3 · Analysis plan
 
 Safa Bakırcıoğlu, Umut Çağlar Çelik, Kutluay Talay, Erol Kahyaoğlu and Kerem Adalı
 

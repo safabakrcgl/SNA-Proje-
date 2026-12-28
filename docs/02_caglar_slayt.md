@@ -6,26 +6,26 @@ Figür: `outputs/02_fig_kappa.png`. Kaynak tablolar: `01_gold_merged.csv`, `02_k
 
 ## Slayt metni
 
-**Kappa kapsamı 97/270 atıflı karar** (313/884 atıf; 13/23 öğrenci teslim etti). Dal: ceza + hukuk, dönem: 2006-2025. Ön sonuç.
+**Kappa kapsamı 270/270 atıflı karar** (884/884 atıf; 23/23 öğrenci teslim etti). Dal: ceza + hukuk, dönem: 2006-2025.
 
 | Kapsam | Karar | Atıf | Ham uyum | Şansla beklenen | κ, 4 etiket [%95 GA] | κ, doğru/diğer | Landis–Koch (4 etiket) |
 |---|---|---|---|---|---|---|---|
-| Genel (2006–2025) | 97 | 313 | %97 | %87 | 0,79 [0,59; 0,92] | 0,80 | önemli |
-| Ceza (criminal, 2006–2025) | 45 | 189 | %97 | %94 | 0,57 [0,16; 0,90] | 0,66 | orta |
-| Hukuk (civil, 2006–2025) | 52 | 124 | %97 | %77 | 0,86 [0,65; 1,00] | 0,86 | neredeyse tam |
-| Dönem: 2006–2010 | 34 | 93 | %94 | %79 | 0,69 [0,22; 0,95] | 0,73 | önemli |
-| Dönem: 2011–2016 | 35 | 113 | %98 | %95 | 0,66 [0,00; 1,00] | 0,66 | önemli |
-| Dönem: 2017–2025 | 28 | 107 | %99 | %85 | 0,94 [0,74; 1,00] | 0,94 | neredeyse tam |
+| Genel (2006–2025) | 270 | 884 | %97 | %89 | 0,76 [0,63; 0,87] | 0,78 | önemli |
+| Ceza (criminal, 2006–2025) | 135 | 559 | %98 | %93 | 0,63 [0,36; 0,86] | 0,65 | önemli |
+| Hukuk (civil, 2006–2025) | 135 | 325 | %97 | %81 | 0,83 [0,68; 0,94] | 0,85 | neredeyse tam |
+| Dönem: 2006–2010 | 90 | 253 | %96 | %90 | 0,56 [0,13; 0,84] | 0,60 | orta |
+| Dönem: 2011–2016 | 90 | 284 | %99 | %89 | 0,87 [0,72; 0,97] | 0,90 | neredeyse tam |
+| Dönem: 2017–2025 | 90 | 347 | %97 | %88 | 0,79 [0,57; 0,97] | 0,79 | önemli |
 
-- **Çakışma:** 313 atıfın 9 tanesinde (%3) etiketler farklı (ceza 5, hukuk 4).
-- **Çözüm:** üçüncü kişi metne bakıp karar verir. Çözülen 0, bekleyen 9.
-- **Kaçırılan atıflar:** iki tarafın da teslim ettiği 108 karardan 26 tanesinde en az bir ekleme var; bunlarda ortalama Jaccard 0,49 (rastgele eşleme: 0,00). Tek kişinin bulduğu atıf: 22.
+- **Çakışma:** 884 atıfın 24 tanesinde (%3) etiketler farklı (ceza 14, hukuk 10).
+- **Çözüm:** üçüncü kişi metne bakıp karar verir. Çözülen 0, bekleyen 24.
+- **Kaçırılan atıflar:** iki tarafın da teslim ettiği 300 karardan 69 tanesinde en az bir ekleme var; bunlarda ortalama Jaccard 0,67 (rastgele eşleme: 0,00). Tek kişinin bulduğu atıf: 34.
 
 ## Konuşma notu
 
 1. "Her karara iki kişi atandı. İki geçerli etiketin bulunduğu atıflarda uyumu ölçtük."
-2. "Ham uyum %97; ama şansla bile %87 uyum beklenirdi. Şans payını çıkarınca kappa 0,79."
-3. "9 atıfta anlaşamadık; bunları üçüncü bir kişi metne bakarak çözüyor, 9 tanesi bekliyor."
+2. "Ham uyum %97; ama şansla bile %89 uyum beklenirdi. Şans payını çıkarınca kappa 0,76."
+3. "24 atıfta anlaşamadık; bunları üçüncü bir kişi metne bakarak çözüyor, 24 tanesi bekliyor."
 
 ## Dürüstçe söylenecek sınırlar
 

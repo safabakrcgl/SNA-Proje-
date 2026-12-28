@@ -1,25 +1,25 @@
 scheme,scope,branch,period,n_decisions,n_refs,percent_agreement,expected_agreement,kappa,ci_low,ci_high,landis_koch
-4class,overall,all,2006-2025,97,313,0.9712,0.8663,0.785,0.5871,0.9219,substantial
-4class,criminal,criminal,2006-2025,45,189,0.9735,0.9379,0.5743,0.1598,0.9009,moderate
-4class,civil,civil,2006-2025,52,124,0.9677,0.7659,0.8622,0.6509,1.0,almost perfect
-4class,2006-2010,all,2006-2010,34,93,0.9355,0.792,0.6898,0.2238,0.9484,substantial
-4class,2011-2016,all,2011-2016,35,113,0.9823,0.9478,0.6612,0.0,1.0,substantial
-4class,2017-2025,all,2017-2025,28,107,0.9907,0.8499,0.9377,0.7426,1.0,almost perfect
-4class,criminal_2006-2010,criminal,2006-2010,13,48,0.9583,0.8993,0.5862,0.3082,1.0,moderate
-4class,criminal_2011-2016,criminal,2011-2016,16,75,0.9733,0.9474,0.4932,0.0,1.0,moderate
-4class,criminal_2017-2025,criminal,2017-2025,16,66,0.9848,0.9555,0.6598,0.0,1.0,substantial
-4class,civil_2006-2010,civil,2006-2010,21,45,0.9111,0.6914,0.712,-0.0142,1.0,substantial
-4class,civil_2011-2016,civil,2011-2016,19,38,1.0,0.9488,1.0,1.0,1.0,almost perfect
-4class,civil_2017-2025,civil,2017-2025,12,41,1.0,0.7002,1.0,1.0,1.0,almost perfect
-binary,overall,all,2006-2025,97,313,0.9744,0.8692,0.8046,0.6249,0.9352,almost perfect
-binary,criminal,criminal,2006-2025,45,189,0.9788,0.9385,0.6561,0.237,0.9203,substantial
-binary,civil,civil,2006-2025,52,124,0.9677,0.7751,0.8566,0.6452,1.0,almost perfect
-binary,2006-2010,all,2006-2010,34,93,0.9462,0.7996,0.7317,0.2897,0.9503,substantial
-binary,2011-2016,all,2011-2016,35,113,0.9823,0.9482,0.6586,0.0,1.0,substantial
-binary,2017-2025,all,2017-2025,28,107,0.9907,0.8537,0.9361,0.74,1.0,almost perfect
-binary,criminal_2006-2010,criminal,2006-2010,13,48,0.9792,0.901,0.7895,0.6405,1.0,substantial
-binary,criminal_2011-2016,criminal,2011-2016,16,75,0.9733,0.9477,0.4898,0.0,1.0,moderate
-binary,criminal_2017-2025,criminal,2017-2025,16,66,0.9848,0.9555,0.6598,0.0,1.0,substantial
-binary,civil_2006-2010,civil,2006-2010,21,45,0.9111,0.7067,0.697,-0.0287,1.0,substantial
-binary,civil_2011-2016,civil,2011-2016,19,38,1.0,0.9488,1.0,1.0,1.0,almost perfect
-binary,civil_2017-2025,civil,2017-2025,12,41,1.0,0.7168,1.0,1.0,1.0,almost perfect
+4class,overall,all,2006-2025,270,884,0.9729,0.8872,0.7593,0.6271,0.871,substantial
+4class,criminal,criminal,2006-2025,135,559,0.975,0.9319,0.632,0.3635,0.8635,substantial
+4class,civil,civil,2006-2025,135,325,0.9692,0.8141,0.8344,0.6844,0.9399,almost perfect
+4class,2006-2010,all,2006-2010,90,253,0.9565,0.9007,0.562,0.1303,0.8377,moderate
+4class,2011-2016,all,2011-2016,90,284,0.9859,0.8883,0.8739,0.7209,0.9744,almost perfect
+4class,2017-2025,all,2017-2025,90,347,0.9741,0.8771,0.789,0.572,0.9702,substantial
+4class,criminal_2006-2010,criminal,2006-2010,45,151,0.9801,0.9608,0.4933,0.0,1.0,moderate
+4class,criminal_2011-2016,criminal,2011-2016,45,190,0.9895,0.9184,0.871,0.6161,1.0,almost perfect
+4class,criminal_2017-2025,criminal,2017-2025,45,218,0.9587,0.9244,0.4538,-0.0235,0.9067,moderate
+4class,civil_2006-2010,civil,2006-2010,45,102,0.9216,0.8169,0.5717,-0.0151,0.9016,moderate
+4class,civil_2011-2016,civil,2011-2016,45,94,0.9787,0.8311,0.874,0.6492,1.0,almost perfect
+4class,civil_2017-2025,civil,2017-2025,45,129,1.0,0.8023,1.0,1.0,1.0,almost perfect
+binary,overall,all,2006-2025,270,884,0.9751,0.8893,0.7753,0.6453,0.8902,substantial
+binary,criminal,criminal,2006-2025,135,559,0.9767,0.9327,0.6546,0.3942,0.8716,substantial
+binary,civil,civil,2006-2025,135,325,0.9723,0.8199,0.8463,0.6995,0.9552,almost perfect
+binary,2006-2010,all,2006-2010,90,253,0.9605,0.9022,0.5957,0.1695,0.8492,moderate
+binary,2011-2016,all,2011-2016,90,284,0.9894,0.8905,0.9035,0.7741,1.0,almost perfect
+binary,2017-2025,all,2017-2025,90,347,0.9741,0.8787,0.7861,0.5672,0.9699,substantial
+binary,criminal_2006-2010,criminal,2006-2010,45,151,0.9868,0.9611,0.6599,0.0,1.0,substantial
+binary,criminal_2011-2016,criminal,2011-2016,45,190,0.9895,0.9193,0.8696,0.6114,1.0,almost perfect
+binary,criminal_2017-2025,criminal,2017-2025,45,218,0.9587,0.925,0.4492,-0.032,0.906,moderate
+binary,civil_2006-2010,civil,2006-2010,45,102,0.9216,0.8214,0.5608,-0.0176,0.8989,moderate
+binary,civil_2011-2016,civil,2011-2016,45,94,0.9894,0.8354,0.9354,0.7517,1.0,almost perfect
+binary,civil_2017-2025,civil,2017-2025,45,129,1.0,0.8065,1.0,1.0,1.0,almost perfect

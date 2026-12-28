@@ -6,18 +6,18 @@ Figür: `outputs/03_fig_pr.png`. Tablolar: `03_pr_table.csv`, `03_tests.csv`, `0
 
 ## Slayt metni
 
-**n = 228/300 karar, 647 atıf anotasyonlu** (334 atıfa henüz tek kişi baktı). Dal: ceza + hukuk, dönem: 2006-2025. Ön sonuç.
+**n = 300/300 karar, 884 atıf anotasyonlu** (0 atıfa henüz tek kişi baktı). Dal: ceza + hukuk, dönem: 2006-2025. Ön sonuç.
 
 | | Precision lenient | Precision strict | Recall lenient | Recall strict |
 |---|---|---|---|---|
-| Genel (647 atıf) | 0.95 [0.92–0.96] | 0.93 [0.91–0.96] | 0.88 [0.85–0.92] | 0.85 [0.81–0.89] |
-| Ceza (408 atıf) | 0.97 [0.95–0.99] | 0.96 [0.93–0.98] | 0.89 [0.84–0.93] | 0.87 [0.81–0.92] |
-| Hukuk (239 atıf) | 0.91 [0.86–0.94] | 0.89 [0.84–0.94] | 0.88 [0.83–0.92] | 0.82 [0.77–0.87] |
+| Genel (884 atıf) | 0.95 [0.94–0.97] | 0.93 [0.91–0.95] | 0.88 [0.85–0.90] | 0.84 [0.81–0.87] |
+| Ceza (559 atıf) | 0.98 [0.96–0.99] | 0.95 [0.93–0.97] | 0.88 [0.84–0.92] | 0.85 [0.81–0.89] |
+| Hukuk (325 atıf) | 0.91 [0.88–0.94] | 0.89 [0.84–0.93] | 0.87 [0.83–0.91] | 0.82 [0.77–0.86] |
 
 Köşeli parantez: %95 GA, kararlar üzerinden küme bootstrap (1000 tekrar, seed 2026).
 
-- Ceza vs hukuk precision farkı: Fisher p = 0.002.
-- Naif baseline (precision = 1): Wilson üst sınırı 0.961.
+- Ceza vs hukuk precision farkı: Fisher p = 0.000.
+- Naif baseline (precision = 1): Wilson üst sınırı 0.966.
 
 ## Dürüstçe söylenecek sınırlar
 
