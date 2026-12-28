@@ -10,18 +10,18 @@ Tüm sayılar: PageRank, Yargıtay, 2006-2025, madde ≥10 karar; aksi yazmadık
 | Ne değişirse? | Listede ortak kalan: ceza | Listede ortak kalan: hukuk |
 |---|---|---|
 | Madde düzeyi → kanun düzeyi (ilk 10 kanun) | 9/10 (τ = 0,70) | 7/10 (τ = 0,66) |
-| Ölçülen hata oranları uygulanırsa: kaçırılan + yanlış atıf (ilk 50 madde)* | ~48/50 | ~41/50 |
+| Ölçülen hata oranları uygulanırsa: kaçırılan + yanlış atıf (ilk 50 madde)* | ~48/50 | ~42/50 |
 | Eşik 5 yerine 20 karar (ilk 50) | 47/50 | 39/50 |
 | Boilerplate çıkarılmazsa (ilk 50) | **11/50** | 36/50 |
 | *Baseline: rastgele iki liste (ilk 50)* | *~5/50* | *~7/50* |
 
-\* **Ön sonuç:** 23/23 kişinin anotasyonu, 58 uyuşmazlıkta hakemlik yapılmadan. Strict oranlar: ceza %15 kaçırılan, %5 yanlış; hukuk %18 kaçırılan, %11 yanlış. Lenient oranlarla ceza ~48, hukuk ~43. Hakemlikten sonra 01, 03 ve 08 yeniden çalışınca güncellenecek.
+\* **Ön sonuç:** 23/23 kişinin anotasyonu, 58 uyuşmazlığın 47'sinde hakem kararı var. Strict oranlar: ceza %14 kaçırılan, %4 yanlış; hukuk %17 kaçırılan, %10 yanlış. Lenient oranlarla ceza ~48, hukuk ~42. Son 11 hakem kararından sonra güncellenecek.
 
 ## Konuşma notu
 
 1. "Ağı madde yerine kanun düzeyinde kurunca zirve değişmiyor: cezada TCK ve CMK, hukukta TMK, HMK ve Kadastro Kanunu. Alt sıralar ise oynuyor."
 2. "Bunun bir nedeni, ortak-atıf ağırlığının yaklaşık %40'ının aynı kanunun maddeleri arasında olması. Kanun düzeyine geçince bu bilgi kayboluyor."
-3. "Ölçtüğümüz hata oranlarını ağa uyguladığımızda ilk 50 maddenin cezada yaklaşık 48'i, hukukta 41'i yerinde kalıyor. Hukukta hem hata oranı daha yüksek hem ağ daha küçük."
+3. "Ölçtüğümüz hata oranlarını ağa uyguladığımızda ilk 50 maddenin cezada yaklaşık 48'i, hukukta 42'si yerinde kalıyor. Hukukta hem hata oranı daha yüksek hem ağ daha küçük."
 4. "En büyük etki hatadan değil, boilerplate kararından geliyor: cezada 50 maddenin yalnızca 11'i ortak kalıyor."
 
 ## Null model (soru gelirse)
