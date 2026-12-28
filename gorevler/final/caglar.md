@@ -24,7 +24,7 @@
 3. `wrong_law` veya `wrong_article` seçersen doğru kanun ve maddeyi nota yaz.
 4. "CSV indir"e bas, inen `hakem_Umut_Caglar_Celik.csv` dosyasını Safa'ya özelden gönder. **GitHub'a koyma.**
 
-Grup kuralları: AİHS gibi sözleşmeler `not_statute`. Madde numarası olmayan bir kanun atfı kaçırılmış atıf sayılmaz. Kararsız kalırsan tahmin etme, nota yaz ve Safa'ya söyle.
+Grup kuralları: AİHS gibi sözleşmeler `not_statute`. Metinde madde numarası olmadan yalnızca kanun geçiyorsa bu da geçerli bir atıftır, `confirmed` olabilir (01 notebook'undaki kural). Form "sistem bunu zaten bulmuş" diyorsa atıf kaçırılmamıştır: `rejected`. Kararsız kalırsan tahmin etme, nota yaz ve Safa'ya söyle.
 
 Kararların (parantez: satır sayısı, yoksa 1):
 - `YRG_1CD_2015_5202_2017_73` (3)
