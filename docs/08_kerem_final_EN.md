@@ -1,12 +1,12 @@
 # Kerem: final report paragraph and speaking notes
 
-Numbers marked `[UPDATE]` are preliminary (23 of 23 annotators, 58 disagreements not adjudicated). They come from `outputs/08_measured_error.csv`, PageRank, article level, `strict`, `both`. All other numbers come from `07_overlap.csv` and `08_robustness.csv` and do not depend on adjudication.
+Numbers marked `[UPDATE]` are preliminary (23 of 23 annotators, 47 of 58 disagreements adjudicated, 28 December). The final numbers are in `sunum_final/Group3_Final_Report.pdf`, which is rebuilt after the last 11 cases. They come from `outputs/08_measured_error.csv`, PageRank, article level, `strict`, `both`. All other numbers come from `07_overlap.csv` and `08_robustness.csv` and do not depend on adjudication.
 
 ## Report paragraph: ranking sensitivity
 
 We linked two articles when the same decision cites both. We built separate criminal and civil networks for 2006-2025, removed 55 boilerplate articles and kept articles cited in at least 10 decisions (498 criminal, 350 civil). We ranked articles by degree, strength and PageRank and counted how many of the top 50 two lists share.
 
-To test extraction errors, we applied the strict error rates measured in each branch. We deleted citations at the miss rate (`[UPDATE]` 14.9% criminal, 18.4% civil) and moved citations to random articles at the wrong-link rate (`[UPDATE]` 4.7% and 11.4%). Over 100 runs, the PageRank top 50 kept on average `[UPDATE]` 48 criminal and 41 civil articles. A null model that preserves the degree of every decision and article kept 37 and 34. Two random lists would share about 5 and 7.
+To test extraction errors, we applied the strict error rates measured in each branch. We deleted citations at the miss rate (`[UPDATE]` 14.2% criminal, 17.4% civil) and moved citations to random articles at the wrong-link rate (`[UPDATE]` 4.1% and 9.5%). Over 100 runs, the PageRank top 50 kept on average `[UPDATE]` 48 criminal and 42 civil articles. A null model that preserves the degree of every decision and article kept 37 and 34. Two random lists would share about 5 and 7.
 
 The boilerplate filter mattered more. When we kept boilerplate articles, only 11 criminal and 36 civil articles stayed in the top 50. Lists built with thresholds of 5 and 20 decisions shared 47 and 39. At law level, summed article scores and a direct law network shared 9 of the top 10 criminal laws and 7 of the top 10 civil laws.
 
@@ -32,7 +32,7 @@ On 18 December we used a test rate of ten percent. Now we use the error rates we
 
 We deleted links at the rate the system misses them. We moved links to random articles at the rate it gets them wrong. We repeated this 100 times.
 
-For criminal cases, about `[UPDATE]` 48 of the top 50 articles stayed. For civil cases, about `[UPDATE]` 41 stayed.
+For criminal cases, about `[UPDATE]` 48 of the top 50 articles stayed. For civil cases, about `[UPDATE]` 42 stayed.
 
 *Point to the dashed lines.*
 
@@ -48,11 +48,11 @@ It keeps how many articles each decision cites and how many decisions cite each 
 
 **How did the measured rates change your result?**
 
-With 10% of links moved, about 48 criminal and 44 civil articles stayed. With the measured rates, criminal is the same and civil drops to about `[UPDATE]` 41, because we now include missed citations too.
+With 10% of links moved, about 48 criminal and 44 civil articles stayed. With the measured rates, criminal is the same and civil drops to about `[UPDATE]` 42, because we now include missed citations too.
 
 **Why use strict error rates?**
 
-They are the pessimistic choice. With lenient rates the result is about `[UPDATE]` 48 criminal and 43 civil articles.
+They are the pessimistic choice. With lenient rates the result is about `[UPDATE]` 48 criminal and 42 civil articles.
 
 **Why is civil more fragile?**
 

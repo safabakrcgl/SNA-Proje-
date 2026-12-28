@@ -52,6 +52,10 @@ LABEL = {'wrong_law': 'Wrong law', 'not_statute': 'Not a statute', 'wrong_articl
 kinds = err[list(LABEL)].sort_values(ascending=False)
 cov = pd.read_csv(OUT / '05_coverage_summary.csv').query("period == '2006-2025'").set_index('group')
 issues = pd.read_csv(OUT / '06_data_issues.csv')
+_e = pd.read_csv(OUT / '04_errors.csv').query("table == 'condition' and branch == 'all' and dimension == 'law_resolved_from'").set_index('level')
+GUESS_N, GUESS_X = (int(_e.loc[['context', 'inferred'], c].sum()) for c in ('n', 'n_error'))
+OTHER_N, OTHER_X = (int(_e.loc[['number', 'abbreviation'], c].sum()) for c in ('n', 'n_error'))
+assert GUESS_X / GUESS_N > 5 * OTHER_X / OTHER_N
 rob = pd.read_csv(OUT / '08_robustness.csv').query("level == 'article' and measure == 'pagerank'")
 ov = pd.read_csv(OUT / '07_overlap.csv').query("period == '2006-2025'")
 
@@ -170,15 +174,15 @@ def build():
         Text(.75, 3.95, 6.5, .4, 'Both reviewers’ correction', 16, MUTED), Text(.75, 4.4, 6.8, .7, 'Law 2004, Article 364', 30, WINE, bold=True),
         fit(FIG / 'ag.png', 7.25, 1.75, 5.6, 5.1))
 
-    third = (f'The reviewers disagreed on {n_dis_ref} labels and {n_dis_miss} possible misses. ' + ('Checks are in progress.' if PRELIM else 'A third person read the text and decided.'))
+    third = (f'The reviewers disagreed on {n_dis_ref} labels and {n_dis_miss} possible misses. ' + (f'{DIS - PENDING} of {DIS} are resolved.' if PRELIM else f'All {DIS} are resolved.'))
     add('Çağlar', 45, f"""We used 300 decisions. Half are criminal and half are civil, with 50 from each branch in each of three
         periods. Two reviewers checked every decision. They labelled {len(gold)} citations and also listed citations that the
-        system missed. They disagreed in {DIS} places. {'A third group member is checking these now, so some results are preliminary.' if PRELIM else 'A third group member, who had not seen the decision before, read the text and decided.'}""",
+        system missed. They disagreed in {DIS} places. A third group member, who had not labelled that decision before, made the final choice. Some labels and third reviews used AI suggestions. {f'We still have {PENDING} open cases, so some results are preliminary.' if PRELIM else ''}""",
         header('We checked 300 decisions in three steps', '150 criminal and 150 civil decisions, 50 per branch in each period, 2006–2025'),
         rows([('01', 'Two reviews', f'23 students gave two labels to each of the {len(gold)} citations.'),
               ('02', 'Agreement', 'We measured agreement before we changed any label.'),
               ('03', 'Third reviewer', third)]),
-        foot('01_merge_annotations.ipynb  ·  Some labels were made with AI suggestions.'))
+        foot('01_merge_annotations.ipynb  ·  Some labels and third reviews used AI suggestions.'))
 
     k = kap.loc['overall']; agree = int((gold.agree == 1).sum())
     add('Çağlar', 60, f"""The reviewers gave the same label to {agree} of {len(gold)} citations. That is {k.percent_agreement:.0%}. But most labels
@@ -194,10 +198,10 @@ def build():
     a = P['all']
     add('Kutluay', 55, f"""Precision asks how many of the found citations are right. Recall asks how many of the real citations the system
         found. Under strict scoring, precision is {p0(a.precision)} and recall is {p0(a.recall)}. Precision is higher in criminal cases, {p0(P['criminal'].precision)}
-        against {p0(P['civil'].precision)}, and this difference is significant. With lenient scoring, precision is {p0(LEN.precision)} and recall is {p0(LEN.recall)}.
+        against {p0(P['civil'].precision)}, and this difference is significant. Strict scoring also counts a wrong link as a missed one. With lenient scoring, recall is {p0(LEN.recall)}.
         {'These numbers may change when the last disagreements are resolved.' if PRELIM else ''}""",
         header('Most links are correct, but some are missing', f'{TAG}, strict scoring, 300 decisions, 2006–2025'), table(),
-        Text(.75, 6.05, 11.8, .45, f'With lenient scoring, precision is {p0(LEN.precision)} and recall is {p0(LEN.recall)}.', 17, MUTED, italic=True),
+        Text(.75, 6.05, 11.8, .45, f'Strict scoring also counts a wrong link as a missed one. With lenient scoring, recall is {p0(LEN.recall)}.', 17, MUTED, italic=True),
         foot(f'03_precision_recall.ipynb  ·  Decision-level bootstrap, 1,000 samples. Criminal vs civil precision: Fisher test (lenient), {PTXT}. {STATUS}'))
 
     cells = pr[(pr.scope == 'cell') & (pr.variant == 'strict')]
@@ -209,13 +213,14 @@ def build():
 
     tot = int(kinds.sum())
     both = int((missed.found_by == 'both').sum())
-    mtxt = 'citations flagged as missing\nby at least one reviewer' if PRELIM else 'missing citations after\nthe third review'
-    add('Kutluay', 40, f"""We found {tot} wrong citations. In {err['wrong_law']} of them the law was wrong. In {err['not_statute']} the text was not a statute reference.
-        Only {err['wrong_article']} had the wrong article. But missing citations are the bigger problem. We counted {err['missed']}. {both} of them were reported
+    mtxt = f'missing citations\n({pend_miss} still under review)' if PRELIM else 'missing citations after\nthe third review'
+    add('Kutluay', 45, f"""We found {tot} wrong citations. In {err['wrong_law']} of them the law was wrong. In {err['not_statute']} the text was not a statute reference.
+        Only {err['wrong_article']} had the wrong article. The risk is highest when the law number is not written next to the article. Then {GUESS_X} of {GUESS_N} links were wrong. But missing citations are the bigger problem. We counted {err['missed']}. {both} of them were reported
         by both reviewers. Erol will now look at the full data set.""",
         header('The system misses more than it gets wrong' if err['missed'] > tot else 'Wrong laws are the most common error', f'Strict scoring, {len(gold)} criminal and civil citations, 2006–2025'),
-        fit(FIG / 'errors.png', .55, 2.3, 7.4, 3.9), Text(8.85, 2.75, 4.0, 1.1, str(err['missed']), 54, WINE, bold=True),
+        fit(FIG / 'errors.png', .55, 2.1, 7.4, 3.8), Text(8.85, 2.75, 4.0, 1.1, str(err['missed']), 54, WINE, bold=True),
         Text(8.85, 4.1, 4.1, .9, mtxt, 18, INK), Text(8.85, 5.4, 4.1, .4, f'Both reviewers reported {both}.', 15, MUTED, italic=True),
+        Text(.75, 6.3, 12, .4, f'When the system took the law from context, {GUESS_X} of {GUESS_N} links were wrong. Otherwise {OTHER_X} of {OTHER_N}.', 16, WINE, bold=True),
         foot(f'04_error_classes.ipynb  ·  {STATUS}'))
 
     cr, cv = cov.loc['criminal'], cov.loc['civil']
@@ -249,7 +254,7 @@ def build():
         header('Boilerplate changes the criminal top 50', 'Articles that stay in the PageRank top 50, 2006–2025'), fit(FIG / 'boilerplate.png', .6, 2.1, 12.2, 4.4),
         foot('07_top50_article_vs_law.ipynb  ·  The main analysis removes 55 boilerplate articles and needs at least 10 decisions per article.'))
 
-    add('Kerem', 65, f"""On 18 December we used a test rate of ten percent. Now we use the error rates that we measured. We deleted links at the
+    add('Kerem', 60, f"""On 18 December we used a test rate of ten percent. Now we use the error rates that we measured. We deleted links at the
         rate the system misses them. We moved links to random articles at the rate it gets them wrong. We repeated this 100 times. For criminal cases, about
         {KEEP['criminal']} of the top 50 articles stay. For civil cases, about {KEEP['civil']} stay. The dashed lines show our null model. It shuffles the links but keeps the
         number of links per node, and it shares only {null['criminal']} criminal and {null['civil']} civil articles. So the criminal ranking is stable. The civil ranking is more
@@ -314,6 +319,112 @@ def speech(N):
     for i, (who, sec, sp) in enumerate(N, 1): L += [f'## {i}. {who} · {sec} sec', '', sp, '']
     (HERE / 'speech_EN.md').write_text('\n'.join(L), encoding='utf-8')
 
+PERSON = {'Safa': 'Safa Bakırcıoğlu', 'Çağlar': 'Umut Çağlar Çelik', 'Kutluay': 'Kutluay Talay', 'Erol': 'Erol Kahyaoğlu', 'Kerem': 'Kerem Adalı'}
+
+def guide_tr():
+    """One entry per slide, in slide order: title, meaning, what to say, (question, answer) pairs."""
+    y = lambda v, d=0: ('%' + f'{v * 100:.{d}f}').replace('.', ',')
+    n = lambda v, d=2: f'{v:.{d}f}'.replace('.', ',')
+    a, c, h, k = P['all'], P['criminal'], P['civil'], kap.loc['overall']
+    cells = pr[(pr.scope == 'cell') & (pr.variant == 'strict')]
+    rc, rv = (cells[cells.branch == b].recall for b in B2)
+    agree, tot, both = int((gold.agree == 1).sum()), int(kinds.sum()), int((missed.found_by == 'both').sum())
+    cr, cv = cov.loc['criminal'], cov.loc['civil']
+    durum = f'{DIS} anlaşmazlığın {DIS - PENDING} tanesi çözüldü, {PENDING} tanesi bekliyor. Bu yüzden sayılar ön sonuç.' if PRELIM else f'{DIS} anlaşmazlığın hepsi çözüldü.'
+    return [
+        ('Açılış', 'Araştırma sorumuzu söylüyor: Yargıtay kararları ile kanun maddeleri arasındaki bağlantılara güvenebilir miyiz?',
+         ['Selam ver, grubu tanıt.', 'Soruyu tek cümleyle söyle: bağlantılar ne kadar doğru ve hatalar sıralamayı değiştiriyor mu?'], []),
+        ('Tek bir yanlış kanun numarası', 'Gerçek bir hata örneği. Sistem madde numarasını (364) doğru bulmuş ama kanunu yanlış yazmış: 5311 yerine 2004 olmalı. Ağda olmayan bir bağlantı oluşuyor.',
+         ['Ağı açıkla: karar bir maddeye atıf yapıyorsa aralarında bağlantı var.', 'Önce 5311’i, sonra 2004’ü göster.', '“Bunun ne sıklıkta olduğunu ölçtük” diyerek sözü Çağlar’a ver.'],
+         [('Kanun numarası neden önemli?', 'Aynı madde numarası birçok kanunda var. 5311:364 ile 2004:364 ağda iki ayrı düğüm.')]),
+        ('300 kararı üç adımda kontrol ettik', f'Yöntemi anlatıyor. İki dal × üç dönem × 50 karar = 300 karar. Her karara iki kişi baktı, anlaşamadıkları yerde üçüncü kişi karar verdi. {durum}',
+         [f'300 karar, {len(gold)} atıf, karar başına iki kişi.', f'Anlaşmazlık: {n_dis_ref} etiket ve {n_dis_miss} olası eksik atıf.', 'Üçüncü kişi o kararı daha önce etiketlememiş biri.', 'Yapay zeka önerisi kullanıldığını açıkça söyle.'],
+         [('Yapay zeka kullandınız mı?', 'Evet, bazı etiketlerde ve üçüncü incelemelerde yapay zeka önerisi kullandık. Bu yüzden kappayı tamamen bağımsız iki insanın uyumu diye sunmuyoruz.'),
+          ('Neden 300 karar?', 'Örneklemi hocamız verdi: her dal ve dönemden 50 karar.')]),
+        ('Değerlendiriciler ne kadar anlaştı?', f'{len(gold)} atıfın {agree} tanesinde aynı etiket verilmiş ({y(k.percent_agreement)}). Çoğu etiket “doğru” olduğu için şansla da {y(k.expected_agreement)} uyum beklenir. Kappa bu şans payını çıkarır: {n(k.kappa)}.',
+         [f'Önce {y(k.percent_agreement)} ve {y(k.expected_agreement)} sayılarını göster.', f'Genel kappa {n(k.kappa)}, ceza {n(kap.loc["criminal"].kappa)}, hukuk {n(kap.loc["civil"].kappa)}.', 'Kappayı üçüncü incelemeden önce hesapladığımızı söyle.', 'Sözü Kutluay’a ver.'],
+         [(f'Uyum {y(k.percent_agreement)} iken ceza kappası neden {n(kap.loc["criminal"].kappa)}?', 'Cezada hata az, neredeyse her etiket “doğru”. Şansla beklenen uyum yükselince kappa düşer. Güven aralığı da geniş.'),
+          ('Neden 270 karar?', 'Diğer 30 kararda sistem hiç atıf bulmadı. Karşılaştıracak etiket yok, ama eksik atıf kontrolünde kullandık.')]),
+        ('Precision ve recall', f'Precision: sistemin bulduklarının kaçı doğru? {y(a.precision)}. Recall: gerçek atıfların kaçını buldu? {y(a.recall)}. Parantezler %95 güven aralığı.',
+         ['İki kavramı birer cümleyle açıkla.', f'Alt satırı göster: {y(a.precision)} ve {y(a.recall)}.', f'Ceza {y(c.precision)}, hukuk {y(h.precision)} precision. Fark anlamlı ({PTXT.replace('.', ',')}).', f'Lenient puanlamada recall {y(LEN.recall)}.'],
+         [('Recall’u nasıl hesapladınız?', f'Doğru bulunan {int(a.TP)}, kaçırılan veya yanlış bağlanan {int(a.FN)}. {int(a.TP)} / {int(a.TP + a.FN)} = {y(a.recall)}.'),
+          ('Strict ve lenient farkı ne?', 'Strict, yanlış bağlanan atıfı hem yanlış hem de eksik sayar. Lenient yalnızca yanlış sayar.')]),
+        ('Zamanla değişti mi?', 'Aynı sonuçlar dal ve dönem kırılımında. Çizgiler güven aralığı. Aralıklar üst üste biniyor, yani zamanla belirgin bir değişim iddia edemeyiz.',
+         [f'Ceza recall {y(rc.min())}–{y(rc.max())}, hukuk {y(rv.min())}–{y(rv.max())} arasında.', 'Hukukta son dönemi göster, “fark var gibi ama kanıt yetmiyor” de.'],
+         [('Hukukta sistem kötüleşti mi?', 'Bunu söyleyemeyiz. O grupta yalnızca 50 karar var, aralıklar örtüşüyor.')]),
+        ('Hata türleri', f'{tot} yanlış atıf var: {err["wrong_law"]} yanlış kanun, {err["not_statute"]} kanun atfı değil, {err["wrong_article"]} yanlış madde. Kaçırılan atıf ise {err["missed"]}. Asıl sorun kaçırılanlar.',
+         ['Çubukları, sonra sağdaki büyük sayıyı göster.', f'Önemli bulgu: kanun numarası maddenin yanında yazmıyorsa sistem bağlamdan tahmin ediyor ve {GUESS_N} atıfın {GUESS_X} tanesi yanlış çıkıyor. Diğerlerinde {OTHER_N} atıfın {OTHER_X} tanesi.', 'Sözü Erol’a ver.'],
+         [('Bütün eksik atıflar kesin mi?', f'{both} tanesini iki kişi de buldu. Yalnız bir kişinin bulduğu {n_dis_miss} tanesine üçüncü kişi baktı' + (f', {pend_miss} tanesi bekliyor.' if PRELIM else '.')),
+          ('Bu sorun nasıl düzelir?', 'Kanun numarası metinde açık değilse atıf işaretlenmeli veya ağdan çıkarılıp sonuç yeniden bakılmalı.')]),
+        ('Kapsam daireye göre değişiyor', f'Artık örneklem değil, bütün kararlar. Her satır bir daire, her sütun bir yıl. Koyu renk, kararların çoğunda kanun atfı var demek. Ceza {y(cr.share_refs, 1)}, hukuk {y(cv.share_refs, 1)}.',
+         ['Satır, sütun ve rengi açıkla.', 'Üstteki iki yüzdeyi göster.', 'Daire farkı büyük: Cramér V cezada 0,37, hukukta 0,63.', 'Düşük oran her zaman hata değildir, bazı kararlar kısa usul kararı.'],
+         [('Düşük kapsam düşük recall mı demek?', 'Hayır. Kapsam, atıf içeren kararların oranı. Recall, gerçek atıfların kaçının bulunduğu.'),
+          ('Karşılaştırma neye göre?', 'Baseline: bütün dairelerde oran aynı olsaydı. Ki-kare testi bunu iki dalda da reddediyor (p < 0,001).')]),
+        (f'{len(issues)} veri sorunu', 'Hocaya bildirilecek sorunların en önemli üçü: 2025’te atıf oranının çökmesi, imkânsız kanun numaraları, çelişkili yıllar.',
+         ['%62’den %1,8’e düşüşü göster, nedenini bilmediğimizi söyle.', '675 atıfta kanun numarası bir veya iki haneli. Bunlar kanun değil, örneğin fıkra numarası veya para tutarı.', '167 kararda yıl, karar numarasıyla çelişiyor.', 'Sözü Kerem’e ver.'],
+         [('2025 neden düştü?', 'Bilmiyoruz. Örneklemde 2025 kararı yok. Metin biçimi değişmiş olabilir, kontrol edilmeli.')]),
+        ('Sıralamalar', f'Solda: farklı ölçülerle yapılan ilk 50 madde listelerinin kaçı ortak. Sağda: kanunları iki yolla sıralayınca ilk 10’un kaçı ortak. PageRank’te ceza {LAW["criminal"]}/10, hukuk {LAW["civil"]}/10.',
+         ['Degree: kaç farklı maddeyle birlikte geçiyor. Strength: ne sıklıkta birlikte geçiyor. PageRank: komşuların önemi de hesaba katılıyor.', f'Strength ile PageRank cezada {SP["criminal"]}, hukukta {SP["civil"]} ortak madde veriyor.', 'Sonuç: ölçü seçimi hukukta daha çok fark yaratıyor.'],
+         [('Rastgele olsaydı kaç ortak olurdu?', 'Yaklaşık 5 ceza veya 7 hukuk maddesi.')]),
+        ('Kalıp maddelerin etkisi', f'Neredeyse her kararda geçen 55 kalıp maddeyi çıkarıyoruz. Çıkarmasaydık cezada ilk 50’nin yalnızca {BP["criminal"]}, hukukta {BP["civil"]} tanesi aynı kalırdı.',
+         ['“Boilerplate” kelimesini açıkla: her kararda tekrar eden standart ifade.', f'Cezadaki {BP["criminal"]} çubuğunu göster.', 'Bu seçim, en az karar eşiğinden çok daha etkili.'],
+         [('Neden 55 madde?', 'Veri setinde aday kalıp madde olarak işaretli gelen maddeler. Bütün gruplar aynı kuralı kullanıyor.')]),
+        ('Hatalar sıralamayı değiştiriyor mu?', f'Örneklemde ölçtüğümüz hata oranlarını ağa uyguladık: kaçırma oranı kadar bağlantı sildik, yanlış oranı kadarını rastgele taşıdık, 100 kez tekrarladık. İlk 50’de cezada {KEEP["criminal"]}, hukukta {KEEP["civil"]} madde kalıyor.',
+         ['18 Aralık’ta %10 varsaymıştık, şimdi ölçülen oranları kullandığımızı söyle.', '“Both” satırlarını göster.', f'Null model cezada {null["criminal"]}, hukukta {null["civil"]}. Bizim sonuçlar bunun üstünde.', 'Sonuç: ceza sıralaması sağlam, hukuk daha kırılgan.'],
+         [('Null model neyi koruyor?', 'Her kararın ve her maddenin bağlantı sayısını koruyor, kimin kime bağlı olduğunu karıştırıyor.'),
+          ('En önemli sınır ne?', 'Hataları rastgele dağıttık. Gerçekte hep aynı kanunlar karışıyorsa etki daha büyük olabilir.')]),
+        ('Sonuçlar tekrar üretilebilir', 'Bütün sayılar sekiz notebook’tan geliyor. Sabit seed (2026) ile sırayla çalıştırınca aynı sonuç çıkıyor.',
+         ['Üç grubu birer cümleyle geç.', 'Veriyi elle değiştirmediğimizi söyle.', 'Sözü Safa’ya ver.'],
+         [('Güven aralıkları nasıl hesaplandı?', '1.000 bootstrap örneği, karar bazında. Aynı karardaki atıflar birlikte kalıyor.')]),
+        ('Cevabımız', f'Araştırma sorusunun cevabı: var olan bağlantılar çoğunlukla doğru ({y(a.precision)}), ama gerçek atıfların yaklaşık {y(MISS_ALL)} kadarı eksik veya yanlış yere bağlı. {durum}',
+         [f'{y(a.precision)} precision, {y(a.recall)} recall.', 'Ceza sıralaması güvenle kullanılabilir, kalıp maddeler çıkarılmışsa.', 'Hukuk sıralamasında, özellikle alt sıralarda dikkat.', '2025 verisi kontrol edilmeden zaman analizi yapılmamalı.'],
+         [('Diğer gruplara öneriniz ne?', 'Kalıp maddeleri çıkarın, 2025’i ayrı tutun, hukuk ağının alt sıralarını kesin sonuç gibi yorumlamayın.')]),
+        ('Kapanış', 'Teşekkür ve sorular.', ['Teşekkür et, soruları al. Soru kimin bölümündeyse o cevaplasın.'], []),
+    ]
+
+def guide(N):
+    """Kim_Ne_Sunacak: Turkish guide by person, as Markdown and PDF."""
+    import base64, html, re
+    import pymupdf
+    G = guide_tr(); assert len(G) == len(N)
+    doc = pymupdf.open(HERE / f'{NAME}.pdf')
+    img = [base64.b64encode(doc[i].get_pixmap(dpi=75).tobytes('jpg', jpg_quality=88)).decode() for i in range(len(N))]
+    mmss = lambda t: f'{t // 60}:{t % 60:02d}'
+    spans = lambda w: ', '.join(f'{x[0]}–{x[-1]}' if len(x) > 1 else str(x[0]) for x in _runs([i + 1 for i, q in enumerate(N) if q[0] == w]))
+    who = list(dict.fromkeys(q[0] for q in N))
+    durum = f'Sayılar ön sonuç: {PENDING} hakem kararı bekleniyor.' if PRELIM else 'Sayılar son hali: bütün hakem kararları işlendi.'
+    head = [(PERSON[w], spans(w), mmss(sum(q[1] for q in N if q[0] == w))) for w in who]
+    md = ['# Kim ne sunacak?', '', 'Final sunumu, 29 Aralık 2026. ' + durum, '', '> Bu dosyayı `sunum_final/build_final.py` üretir, elle düzenlemeyin.', '', '| Kişi | Slaytlar | Süre |', '|---|---|---|']
+    md += [f'| {p} | {sp} | {t} |' for p, sp, t in head] + [f'| **Toplam** | 1–{len(N)} | **{mmss(sum(q[1] for q in N))}** |', '']
+    e = html.escape
+    H_ = [f'<section class=c><h1>Kim ne sunacak?</h1><p>Final sunumu, 29 Aralık 2026. {e(durum)}</p><table><tr><th>Kişi<th>Slaytlar<th>Süre</tr>' + ''.join(f'<tr><td>{e(p)}<td>{sp}<td>{t}</tr>' for p, sp, t in head) + f'<tr class=t><td>Toplam<td>1–{len(N)}<td>{mmss(sum(q[1] for q in N))}</tr></table><p>Sunum İngilizce. Buradaki maddeler ne söyleyeceğinin özeti, kelime kelime ezberlemen gerekmiyor.</p></section>']
+    for w in who:
+        md += [f'## {PERSON[w]}: slayt {spans(w)}', '']
+        H_.append(f'<h2>{e(PERSON[w])} <span>slayt {spans(w)}</span></h2>')
+        for i, q in enumerate(N):
+            if q[0] != w: continue
+            t, mean, say, qa = G[i]
+            md += [f'### Slayt {i + 1}: {t} ({q[1]} sn)', '', mean, '', '**Ne söyleyeceksin?**', *[f'- {x}' for x in say], '']
+            if qa: md += ['**Sorulursa**', *[f'- *{a_}* {b_}' for a_, b_ in qa], '']
+            H_.append(f'<article><img src="data:image/jpeg;base64,{img[i]}"><div><h3>Slayt {i + 1}: {e(t)} <span>{q[1]} sn</span></h3><p>{e(mean)}</p><h4>Ne söyleyeceksin?</h4><ul>' + ''.join(f'<li>{e(x)}</li>' for x in say) + '</ul>' + ('<h4>Sorulursa</h4>' + ''.join(f'<p class=q><b>{e(a_)}</b> {e(b_)}</p>' for a_, b_ in qa) if qa else '') + '</div></article>')
+    (HERE / 'Kim_Ne_Sunacak.md').write_text('\n'.join(md), encoding='utf-8')
+    css = """@page{size:A4;margin:15mm 14mm}*{box-sizing:border-box}body{font:10.5pt/1.45 Georgia,serif;color:#412D24;margin:0}
+h1{font-size:24pt;color:#772330;margin:0 0 6pt}h2{font-size:18pt;color:#772330;margin:0 0 8pt;break-before:page;border-bottom:1.5pt solid #772330;padding-bottom:4pt}
+h2 span,h3 span{font-weight:400;color:#6B5446;font-size:.75em;margin-left:6pt}h3{font-size:12.5pt;margin:0 0 4pt;color:#412D24}h4{font-size:10.5pt;margin:7pt 0 2pt;color:#772330}
+article{display:grid;grid-template-columns:62mm 1fr;gap:6mm;break-inside:avoid;margin:0 0 5mm}img{width:62mm;border:.5pt solid #DFD2C2}p{margin:0 0 4pt}ul{margin:0;padding-left:14pt}.q{margin:0 0 3pt}
+table{border-collapse:collapse;width:100%;margin:12pt 0}th,td{text-align:left;padding:6pt 8pt;border-bottom:.5pt solid #DFD2C2}th{background:#772330;color:#FCF8F0}.t td{font-weight:700}"""
+    f = HERE / '_guide.html'
+    f.write_text(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>Kim ne sunacak?</title><style>{css}</style>{"".join(H_)}</html>', encoding='utf-8')
+    subprocess.run([bs.CHROME, '--headless', '--disable-gpu', '--no-pdf-header-footer', f'--print-to-pdf={HERE / "Kim_Ne_Sunacak.pdf"}', f.as_uri()], check=True, capture_output=True)
+    f.unlink()
+
+def _runs(v):
+    out = []
+    for x in v:
+        if out and x == out[-1][-1] + 1: out[-1].append(x)
+        else: out.append([x])
+    return out
+
 if __name__ == '__main__':
     figures()
     S, N = build(); data_rows_fix(S)
@@ -321,6 +432,7 @@ if __name__ == '__main__':
     h = HERE / f'{NAME}.html'; bs.to_html(S, h)
     h.write_text(h.read_text(encoding='utf-8').replace('lang="tr"', 'lang="en"').replace('Grup 3 · 18 Aralık', 'Group 3 final presentation'), encoding='utf-8')
     subprocess.run([bs.CHROME, '--headless', '--disable-gpu', '--no-pdf-header-footer', f'--print-to-pdf={HERE / (NAME + ".pdf")}', h.as_uri()], check=True, capture_output=True)
+    guide(N)
     words = [(w, sum(len(x[2].split()) for x in N if x[0] == w), sum(x[1] for x in N if x[0] == w)) for w in dict.fromkeys(n[0] for n in N)]
     print(STATUS, len(S), 'slides', words, 'cutoff', boilerplate.base)
     print('kept', KEEP, 'null', null, 'wrong', WRONG, 'miss', MISS)

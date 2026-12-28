@@ -29,8 +29,8 @@ YRG_11CD_2008_18136_2010_4222,2,criminal,2006-2010,5237,5237:204,applied,correct
 YRG_11CD_2008_18136_2010_4222,3,criminal,2006-2010,5237,5237:43,applied,correct,correct,1,correct,correct,correct,0
 YRG_11CD_2008_18136_2010_4222,4,criminal,2006-2010,5237,5237:53,applied,correct,correct,1,correct,correct,correct,0
 YRG_11CD_2008_18136_2010_4222,5,criminal,2006-2010,5237,5237:7,applied,correct,correct,1,correct,correct,correct,0
-YRG_11CD_2008_18136_2010_4222,6,criminal,2006-2010,5349,5349:,applied,correct,not_statute,0,not_statute,correct,,1
-YRG_11CD_2008_18136_2010_4222,7,criminal,2006-2010,5252,5252:,applied,wrong_article,not_statute,0,not_statute,wrong_article,,1
+YRG_11CD_2008_18136_2010_4222,6,criminal,2006-2010,5349,5349:,applied,correct,not_statute,0,not_statute,correct,correct,0
+YRG_11CD_2008_18136_2010_4222,7,criminal,2006-2010,5252,5252:,applied,wrong_article,not_statute,0,not_statute,wrong_article,wrong_article,0
 YRG_11CD_2009_839_2009_10065,1,criminal,2006-2010,5320,5320:8,applied,correct,correct,1,correct,correct,correct,0
 YRG_11CD_2009_839_2009_10065,2,criminal,2006-2010,1412,1412:321,applied,correct,correct,1,correct,correct,correct,0
 YRG_11CD_2010_105_2010_1289,1,criminal,2006-2010,5237,5237:7,applied,correct,correct,1,correct,correct,correct,0
@@ -267,11 +267,11 @@ YRG_13CD_2018_1655_2018_10872,5,criminal,2017-2025,5320,5320:8,applied,correct,c
 YRG_13CD_2018_1655_2018_10872,6,criminal,2017-2025,1412,1412:322,applied,correct,correct,1,correct,correct,correct,0
 YRG_13CD_2018_1655_2018_10872,7,criminal,2017-2025,5271,5271:223,applied,correct,correct,1,correct,correct,correct,0
 YRG_13CD_2019_10214_2020_1021,1,criminal,2017-2025,6545,6545:68,amending_pointer,correct,correct,1,correct,correct,correct,0
-YRG_13CD_2019_10214_2020_1021,2,criminal,2017-2025,90,90:191,applied,wrong_law,correct,0,wrong_law,correct,,1
-YRG_13CD_2019_10214_2020_1021,3,criminal,2017-2025,90,90:58,applied,wrong_law,correct,0,wrong_law,correct,,1
+YRG_13CD_2019_10214_2020_1021,2,criminal,2017-2025,90,90:191,applied,wrong_law,correct,0,wrong_law,correct,wrong_law,0
+YRG_13CD_2019_10214_2020_1021,3,criminal,2017-2025,90,90:58,applied,wrong_law,correct,0,wrong_law,correct,wrong_law,0
 YRG_13CD_2019_10214_2020_1021,4,criminal,2017-2025,5237,5237:53,applied,correct,correct,1,correct,correct,correct,0
 YRG_13CD_2019_10214_2020_1021,5,criminal,2017-2025,5271,5271:193,applied,correct,correct,1,correct,correct,correct,0
-YRG_13CD_2019_10214_2020_1021,6,criminal,2017-2025,1402,1402:196,applied,wrong_law,correct,0,wrong_law,correct,,1
+YRG_13CD_2019_10214_2020_1021,6,criminal,2017-2025,1402,1402:196,applied,wrong_law,correct,0,wrong_law,correct,wrong_law,0
 YRG_13CD_2019_10214_2020_1021,7,criminal,2017-2025,5237,5237:39,applied,correct,correct,1,correct,correct,correct,0
 YRG_13CD_2019_10214_2020_1021,8,criminal,2017-2025,5271,5271:226,applied,correct,correct,1,correct,correct,correct,0
 YRG_13HD_2013_17728_2013_18352,1,civil,2011-2016,1086,1086:440,applied,correct,correct,1,correct,correct,correct,0
@@ -289,7 +289,7 @@ YRG_14CD_2014_259_2015_10344,3,criminal,2011-2016,1412,1412:321,applied,correct,
 YRG_14CD_2017_1864_2018_3257,1,criminal,2017-2025,6763,6763:,applied,correct,correct,1,correct,correct,correct,0
 YRG_14CD_2017_1864_2018_3257,2,criminal,2017-2025,5237,5237:53,applied,correct,correct,1,correct,correct,correct,0
 YRG_14HD_2006_7597_2006_9372,1,civil,2006-2010,492,492:13,applied,correct,correct,1,correct,correct,correct,0
-YRG_14HD_2007_9620_2007_10773,1,civil,2006-2010,6183,6183:13,applied,wrong_law,correct,0,wrong_law,correct,,1
+YRG_14HD_2007_9620_2007_10773,1,civil,2006-2010,6183,6183:13,applied,wrong_law,correct,0,wrong_law,correct,wrong_law,0
 YRG_14HD_2012_1102_2012_1892,1,civil,2011-2016,6183,6183:13,applied,wrong_law,wrong_law,1,wrong_law,wrong_law,wrong_law,0
 YRG_15CD_2012_16386_2014_8195,1,criminal,2011-2016,7201,7201:35,applied,correct,correct,1,correct,correct,correct,0
 YRG_15CD_2012_16386_2014_8195,2,criminal,2011-2016,5237,5237:157,applied,correct,correct,1,correct,correct,correct,0
@@ -368,7 +368,7 @@ YRG_18CD_2017_7947_2019_16778,1,criminal,2017-2025,5237,5237:53,applied,correct,
 YRG_18HD_2010_10486_2010_15811,1,civil,2006-2010,634,634:33,applied,correct,correct,1,correct,correct,correct,0
 YRG_18HD_2011_3139_2011_4984,1,civil,2011-2016,4650,4650:,applied,correct,correct,1,correct,correct,correct,0
 YRG_18HD_2014_10262_2014_11573,1,civil,2011-2016,4650,4650:,applied,correct,correct,1,correct,correct,correct,0
-YRG_18HD_2016_9322_2016_10610,1,civil,2011-2016,4650,4650:,applied,correct,not_statute,0,not_statute,correct,,1
+YRG_18HD_2016_9322_2016_10610,1,civil,2011-2016,4650,4650:,applied,correct,not_statute,0,not_statute,correct,correct,0
 YRG_18HD_2016_9322_2016_10610,2,civil,2011-2016,1086,1086:428,applied,correct,correct,1,correct,correct,correct,0
 YRG_19CD_2015_2406_2015_2308,1,criminal,2011-2016,5846,5846:,applied,correct,correct,1,correct,correct,correct,0
 YRG_19CD_2015_9765_2017_9389,1,criminal,2017-2025,6831,6831:,applied,correct,correct,1,correct,correct,correct,0
@@ -396,9 +396,9 @@ YRG_1CD_2015_5202_2017_73,2,criminal,2017-2025,5237,5237:35,applied,correct,corr
 YRG_1CD_2015_5202_2017_73,3,criminal,2017-2025,5237,5237:29,applied,correct,correct,1,correct,correct,correct,0
 YRG_1CD_2015_5202_2017_73,4,criminal,2017-2025,5237,5237:62,applied,correct,correct,1,correct,correct,correct,0
 YRG_1CD_2015_5202_2017_73,5,criminal,2017-2025,1412,1412:326,applied,correct,correct,1,correct,correct,correct,0
-YRG_1CD_2015_5202_2017_73,6,criminal,2017-2025,914,914:53,applied,correct,wrong_law,0,wrong_law,correct,,1
-YRG_1CD_2015_5202_2017_73,7,criminal,2017-2025,914,914:63,applied,correct,wrong_law,0,wrong_law,correct,,1
-YRG_1CD_2015_5202_2017_73,8,criminal,2017-2025,914,914:54,applied,correct,wrong_law,0,wrong_law,correct,,1
+YRG_1CD_2015_5202_2017_73,6,criminal,2017-2025,914,914:53,applied,correct,wrong_law,0,wrong_law,correct,wrong_law,0
+YRG_1CD_2015_5202_2017_73,7,criminal,2017-2025,914,914:63,applied,correct,wrong_law,0,wrong_law,correct,wrong_law,0
+YRG_1CD_2015_5202_2017_73,8,criminal,2017-2025,914,914:54,applied,correct,wrong_law,0,wrong_law,correct,wrong_law,0
 YRG_1CD_2015_5202_2017_73,9,criminal,2017-2025,5237,5237:53,applied,correct,correct,1,correct,correct,correct,0
 YRG_1CD_2015_5202_2017_73,10,criminal,2017-2025,1412,1412:322,applied,correct,correct,1,correct,correct,correct,0
 YRG_1CD_2015_5202_2017_73,11,criminal,2017-2025,5237,5237:53,applied,correct,correct,1,correct,correct,correct,0
@@ -413,8 +413,8 @@ YRG_1HD_2011_8206_2011_10065,1,civil,2011-2016,5737,5737:17,applied,correct,corr
 YRG_1HD_2014_18907_2016_9400,1,civil,2011-2016,2863,2863:,applied,correct,correct,1,correct,correct,correct,0
 YRG_1HD_2014_18907_2016_9400,2,civil,2011-2016,6100,6100:,unknown,not_statute,not_statute,1,not_statute,not_statute,not_statute,0
 YRG_20HD_2007_10682_2007_13604,1,civil,2006-2010,3402,3402:4,applied,correct,correct,1,correct,correct,correct,0
-YRG_20HD_2007_7191_2007_8456,1,civil,2006-2010,3116,3116:,applied,not_statute,correct,0,not_statute,correct,,1
-YRG_20HD_2007_7191_2007_8456,2,civil,2006-2010,3302,3302:,applied,wrong_article,correct,0,wrong_article,correct,,1
+YRG_20HD_2007_7191_2007_8456,1,civil,2006-2010,3116,3116:,applied,not_statute,correct,0,not_statute,correct,correct,0
+YRG_20HD_2007_7191_2007_8456,2,civil,2006-2010,3302,3302:,applied,wrong_article,correct,0,wrong_article,correct,correct,0
 YRG_20HD_2007_7191_2007_8456,3,civil,2006-2010,1086,1086:438,applied,correct,correct,1,correct,correct,correct,0
 YRG_20HD_2008_10435_2008_12223,1,civil,2006-2010,1744,1744:,amending_pointer,correct,correct,1,correct,correct,correct,0
 YRG_20HD_2008_10435_2008_12223,2,civil,2006-2010,6831,6831:,applied,correct,correct,1,correct,correct,correct,0
@@ -424,8 +424,8 @@ YRG_20HD_2008_3876_2008_5723,1,civil,2006-2010,3402,3402:25,applied,correct,corr
 YRG_20HD_2009_16200_2009_18387,1,civil,2006-2010,6831,6831:,applied,correct,correct,1,correct,correct,correct,0
 YRG_20HD_2009_16200_2009_18387,2,civil,2006-2010,3302,3302:,applied,correct,correct,1,correct,correct,correct,0
 YRG_20HD_2009_306_2009_1164,1,civil,2006-2010,1744,1744:,applied,correct,correct,1,correct,correct,correct,0
-YRG_20HD_2009_7831_2009_10013,1,civil,2006-2010,3116,3116:,applied,not_statute,correct,0,not_statute,correct,,1
-YRG_20HD_2009_7831_2009_10013,2,civil,2006-2010,4999,4999:,applied,not_statute,correct,0,not_statute,correct,,1
+YRG_20HD_2009_7831_2009_10013,1,civil,2006-2010,3116,3116:,applied,not_statute,correct,0,not_statute,correct,correct,0
+YRG_20HD_2009_7831_2009_10013,2,civil,2006-2010,4999,4999:,applied,not_statute,correct,0,not_statute,correct,correct,0
 YRG_20HD_2013_3154_2013_8600,1,civil,2011-2016,3402,3402:4,applied,correct,correct,1,correct,correct,correct,0
 YRG_20HD_2013_3154_2013_8600,2,civil,2011-2016,5304,5304:,amending_pointer,correct,correct,1,correct,correct,correct,0
 YRG_20HD_2013_9507_2014_625,1,civil,2011-2016,6831,6831:2,applied,correct,correct,1,correct,correct,correct,0
@@ -520,8 +520,8 @@ YRG_2CD_2021_7640_2022_21470,4,criminal,2017-2025,5237,5237:168,applied,correct,
 YRG_2CD_2021_7640_2022_21470,5,criminal,2017-2025,5237,5237:31,applied,correct,correct,1,correct,correct,correct,0
 YRG_2CD_2021_7640_2022_21470,6,criminal,2017-2025,5237,5237:61,applied,correct,correct,1,correct,correct,correct,0
 YRG_2CD_2021_8356_2022_4555,1,criminal,2017-2025,5395,5395:35,applied,correct,correct,1,correct,correct,correct,0
-YRG_2CD_2021_8356_2022_4555,2,criminal,2017-2025,5395,5395:20,applied,correct,not_statute,0,not_statute,correct,,1
-YRG_2CD_2021_8356_2022_4555,3,criminal,2017-2025,5395,5395:21,applied,correct,not_statute,0,not_statute,correct,,1
+YRG_2CD_2021_8356_2022_4555,2,criminal,2017-2025,5395,5395:20,applied,correct,not_statute,0,not_statute,correct,not_statute,0
+YRG_2CD_2021_8356_2022_4555,3,criminal,2017-2025,5395,5395:21,applied,correct,not_statute,0,not_statute,correct,not_statute,0
 YRG_2CD_2023_20972_2024_2062,1,criminal,2017-2025,5271,5271:309,applied,correct,correct,1,correct,correct,correct,0
 YRG_2CD_2023_20972_2024_2062,2,criminal,2017-2025,5271,5271:309,applied,correct,correct,1,correct,correct,correct,0
 YRG_2CD_2023_8548_2023_9723,1,criminal,2017-2025,5275,5275:108,applied,correct,correct,1,correct,correct,correct,0
@@ -595,7 +595,7 @@ YRG_3CD_2011_384_2012_24081,2,criminal,2011-2016,5271,5271:231,applied,correct,c
 YRG_3CD_2011_384_2012_24081,3,criminal,2011-2016,5271,5271:232,applied,correct,correct,1,correct,correct,correct,0
 YRG_3CD_2011_384_2012_24081,4,criminal,2011-2016,2709,2709:40,applied,correct,correct,1,correct,correct,correct,0
 YRG_3CD_2011_38611_2013_7860,1,criminal,2011-2016,5237,5237:86,applied,correct,correct,1,correct,correct,correct,0
-YRG_3CD_2011_38611_2013_7860,2,criminal,2011-2016,5237,5237:3,applied,wrong_article,correct,0,wrong_article,correct,,1
+YRG_3CD_2011_38611_2013_7860,2,criminal,2011-2016,5237,5237:3,applied,wrong_article,correct,0,wrong_article,correct,wrong_article,0
 YRG_3CD_2011_38611_2013_7860,3,criminal,2011-2016,5237,5237:35,applied,correct,correct,1,correct,correct,correct,0
 YRG_3CD_2011_38611_2013_7860,4,criminal,2011-2016,5320,5320:8,applied,correct,correct,1,correct,correct,correct,0
 YRG_3CD_2011_38611_2013_7860,5,criminal,2011-2016,1412,1412:321,applied,correct,correct,1,correct,correct,correct,0
@@ -658,7 +658,7 @@ YRG_5CD_2010_3183_2010_5745,4,criminal,2006-2010,5320,5320:8,applied,correct,cor
 YRG_5CD_2010_3183_2010_5745,5,criminal,2006-2010,1412,1412:321,applied,correct,correct,1,correct,correct,correct,0
 YRG_5CD_2010_3777_2010_6902,1,criminal,2006-2010,5271,5271:250,applied,correct,correct,1,correct,correct,correct,0
 YRG_5CD_2022_6516_2022_11751,1,criminal,2017-2025,5271,5271:18,applied,correct,correct,1,correct,correct,correct,0
-YRG_5HD_2009_15120_2010_459,1,civil,2006-2010,4650,4650:,applied,correct,not_statute,0,not_statute,correct,,1
+YRG_5HD_2009_15120_2010_459,1,civil,2006-2010,4650,4650:,applied,correct,not_statute,0,not_statute,correct,correct,0
 YRG_5HD_2009_15120_2010_459,2,civil,2006-2010,2942,2942:10,applied,correct,correct,1,correct,correct,correct,0
 YRG_5HD_2010_1990_2010_9661,1,civil,2006-2010,4650,4650:,applied,correct,correct,1,correct,correct,correct,0
 YRG_5HD_2010_1990_2010_9661,2,civil,2006-2010,2942,2942:10,applied,correct,correct,1,correct,correct,correct,0
@@ -712,7 +712,7 @@ YRG_6CD_2008_19929_2010_7287,5,criminal,2006-2010,1412,1412:322,transitional,cor
 YRG_6CD_2009_19436_2010_9962,1,criminal,2006-2010,5728,5728:562,amending_pointer,correct,correct,1,correct,correct,correct,0
 YRG_6CD_2009_19436_2010_9962,2,criminal,2006-2010,5271,5271:231,applied,correct,correct,1,correct,correct,correct,0
 YRG_6CD_2009_19436_2010_9962,3,criminal,2006-2010,5728,5728:G1,unknown,correct,correct,1,correct,correct,correct,0
-YRG_6CD_2009_8363_2010_3381,1,criminal,2006-2010,5728,5728:1,transitional,wrong_article,correct,0,wrong_article,correct,,1
+YRG_6CD_2009_8363_2010_3381,1,criminal,2006-2010,5728,5728:1,transitional,wrong_article,correct,0,wrong_article,correct,correct,0
 YRG_6CD_2009_8363_2010_3381,2,criminal,2006-2010,5271,5271:231,applied,correct,correct,1,correct,correct,correct,0
 YRG_6CD_2009_9865_2010_9928,1,criminal,2006-2010,6136,6136:,applied,correct,correct,1,correct,correct,correct,0
 YRG_6CD_2009_9865_2010_9928,2,criminal,2006-2010,5237,5237:61,applied,correct,correct,1,correct,correct,correct,0
@@ -776,7 +776,7 @@ YRG_7CD_2008_17350_2010_11682,3,criminal,2006-2010,5237,5237:7,applied,correct,c
 YRG_7CD_2008_17350_2010_11682,4,criminal,2006-2010,5320,5320:8,applied,correct,correct,1,correct,correct,correct,0
 YRG_7CD_2008_17350_2010_11682,5,criminal,2006-2010,1412,1412:321,applied,correct,correct,1,correct,correct,correct,0
 YRG_7CD_2008_18121_2011_1525,1,criminal,2011-2016,5237,5237:154,applied,correct,correct,1,correct,correct,correct,0
-YRG_7CD_2008_18121_2011_1525,2,criminal,2011-2016,2863,2863:,applied,not_statute,correct,0,not_statute,correct,,1
+YRG_7CD_2008_18121_2011_1525,2,criminal,2011-2016,2863,2863:,applied,not_statute,correct,0,not_statute,correct,correct,0
 YRG_7CD_2008_4907_2010_15344,1,criminal,2006-2010,765,765:102,applied,correct,correct,1,correct,correct,correct,0
 YRG_7CD_2008_4907_2010_15344,2,criminal,2006-2010,5320,5320:8,applied,correct,correct,1,correct,correct,correct,0
 YRG_7CD_2008_4907_2010_15344,3,criminal,2006-2010,1412,1412:321,applied,correct,correct,1,correct,correct,correct,0

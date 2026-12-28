@@ -2,15 +2,15 @@
 
 > `sunum_final/build_final.py` writes this file. Do not edit it by hand.
 
-**Status:** Preliminary: 58 of 58 disagreements are still open.
+**Status:** Preliminary: 11 of 58 disagreements are still open.
 
 | Speaker | Slides | Time |
 |---|---|---|
 | Safa | 1–2 | 0:50 |
 | Çağlar | 3–4 | 1:45 |
-| Kutluay | 5–7 | 2:00 |
+| Kutluay | 5–7 | 2:05 |
 | Erol | 8–9 | 1:45 |
-| Kerem | 10–13 | 2:35 |
+| Kerem | 10–13 | 2:30 |
 | Safa | 14–15 | 0:45 |
 | **Total** | | **9:40** |
 
@@ -24,7 +24,7 @@ In our network, a link means that a decision cites an article. Here the system f
 
 ## 3. Çağlar · 45 sec
 
-We used 300 decisions. Half are criminal and half are civil, with 50 from each branch in each of three periods. Two reviewers checked every decision. They labelled 884 citations and also listed citations that the system missed. They disagreed in 58 places. A third group member is checking these now, so some results are preliminary.
+We used 300 decisions. Half are criminal and half are civil, with 50 from each branch in each of three periods. Two reviewers checked every decision. They labelled 884 citations and also listed citations that the system missed. They disagreed in 58 places. A third group member, who had not labelled that decision before, made the final choice. Some labels and third reviews used AI suggestions. We still have 11 open cases, so some results are preliminary.
 
 ## 4. Çağlar · 60 sec
 
@@ -32,15 +32,15 @@ The reviewers gave the same label to 860 of 884 citations. That is 97%. But most
 
 ## 5. Kutluay · 55 sec
 
-Precision asks how many of the found citations are right. Recall asks how many of the real citations the system found. Under strict scoring, precision is 93% and recall is 84%. Precision is higher in criminal cases, 95% against 89%, and this difference is significant. With lenient scoring, precision is 95% and recall is 88%. These numbers may change when the last disagreements are resolved.
+Precision asks how many of the found citations are right. Recall asks how many of the real citations the system found. Under strict scoring, precision is 94% and recall is 85%. Precision is higher in criminal cases, 96% against 90%, and this difference is significant. Strict scoring also counts a wrong link as a missed one. With lenient scoring, recall is 88%. These numbers may change when the last disagreements are resolved.
 
 ## 6. Kutluay · 25 sec
 
-We also split the results by period. Criminal recall stays between 84% and 86%. Civil recall is between 78% and 85%. The intervals overlap, so we do not claim a change over time.
+We also split the results by period. Criminal recall stays between 85% and 87%. Civil recall is between 78% and 86%. The intervals overlap, so we do not claim a change over time.
 
-## 7. Kutluay · 40 sec
+## 7. Kutluay · 45 sec
 
-We found 63 wrong citations. In 31 of them the law was wrong. In 24 the text was not a statute reference. Only 8 had the wrong article. But missing citations are the bigger problem. We counted 119. 85 of them were reported by both reviewers. Erol will now look at the full data set.
+We found 54 wrong citations. In 31 of them the law was wrong. In 16 the text was not a statute reference. Only 7 had the wrong article. The risk is highest when the law number is not written next to the article. Then 25 of 38 links were wrong. But missing citations are the bigger problem. We counted 113. 85 of them were reported by both reviewers. Erol will now look at the full data set.
 
 ## 8. Erol · 60 sec
 
@@ -58,9 +58,9 @@ We ranked articles with degree, strength and PageRank. In criminal cases, streng
 
 Some articles appear in almost every decision as standard text. We call them boilerplate and remove 55 of them. This choice is important. If we keep them, only 11 of the top 50 criminal articles stay the same. In civil cases 36 stay. Changing the minimum number of decisions has a smaller effect.
 
-## 12. Kerem · 65 sec
+## 12. Kerem · 60 sec
 
-On 18 December we used a test rate of ten percent. Now we use the error rates that we measured. We deleted links at the rate the system misses them. We moved links to random articles at the rate it gets them wrong. We repeated this 100 times. For criminal cases, about 48 of the top 50 articles stay. For civil cases, about 41 stay. The dashed lines show our null model. It shuffles the links but keeps the number of links per node, and it shares only 37 criminal and 34 civil articles. So the criminal ranking is stable. The civil ranking is more fragile. Real errors may not be random, so the true effect could be larger.
+On 18 December we used a test rate of ten percent. Now we use the error rates that we measured. We deleted links at the rate the system misses them. We moved links to random articles at the rate it gets them wrong. We repeated this 100 times. For criminal cases, about 48 of the top 50 articles stay. For civil cases, about 42 stay. The dashed lines show our null model. It shuffles the links but keeps the number of links per node, and it shares only 37 criminal and 34 civil articles. So the criminal ranking is stable. The civil ranking is more fragile. Real errors may not be random, so the true effect could be larger.
 
 ## 13. Kerem · 20 sec
 
@@ -68,7 +68,7 @@ All results come from eight notebooks. Run them in order with seed 2026 and you 
 
 ## 14. Safa · 40 sec
 
-So, how reliable is the network? The links that exist are mostly right. Precision is 93%. But the system misses or mislinks about 16% of the real citations. Criminal rankings can be used with confidence if boilerplate is removed. Civil rankings, especially lower positions, need more care. And 2025 needs a check before any time analysis.
+So, how reliable is the network? The links that exist are mostly right. Precision is 94%. But the system misses or mislinks about 15% of the real citations. Criminal rankings can be used with confidence if boilerplate is removed. Civil rankings, especially lower positions, need more care. And 2025 needs a check before any time analysis.
 
 ## 15. Safa · 5 sec
 
