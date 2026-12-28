@@ -35,23 +35,25 @@ Kararların (parantez: satır sayısı, yoksa 1):
 - `YRG_5HD_2018_12819_2019_11063`
 
 ## 2. Notebook'lar: 07 ve 08
-- [ ] **08'in yeni halini şimdi push et.** 28 Aralık 16:30 civarındaki kontrolde GitHub'da yoktu.
+- [x] 08'in yeni hali GitHub'da: oranlar 03'ten dal bazında okunuyor (`outputs/08_measured_error.csv`).
 - [ ] Hata oranını 03'ten okurken strict mi lenient mi kullandığını yaz. Hakemlik öncesi toplam kaçırma oranı: strict %16,1, lenient %12,4.
 - [ ] Kutluay 03'ü push edince 08'i yeniden çalıştır. `07`'yi hakemlik etkilemez, temiz kernel ile bir kez çalıştırıp aynı sonucu verdiğini gör.
-- [ ] 08'in ürettiği slayt notundaki "%10 hata oranı varsayım" cümlesini güncelle.
+- [x] Slayt notundaki "%10 varsayım" cümlesi güncellendi.
 - [ ] `outputs/07_*`, `outputs/08_*`, `docs/07_kerem_slayt.md` ve notebook'larını push et, Safa'ya haber ver.
 
 ## 3. Metin paragrafı (İngilizce, yaklaşık 200 kelime)
 - Yöntem: en az 10 kararda geçen maddeler, 55 kalıp madde çıkarıldı, degree/strength/PageRank ile top-50, madde ve kanun düzeyi, silme ve kaydırma hataları, dereceyi koruyan null (100 tekrar).
-- Eski %10 sonuçları (PageRank, 2006-2025): Jaccard ceza 0,94, hukuk 0,79; null 0,59 ve 0,53. Yeni oranlarla `[UPDATE]`.
+- Ölçülen oranlarla (strict, ikisi birlikte): ilk 50'de ceza 48, hukuk 41 madde kalıyor; null 37 ve 34. Taslağın hazır: `docs/08_kerem_final_EN.md`. Hakemlikten sonra `[UPDATE]` sayılarını yenile.
 - En büyük etki kalıp maddelerden geliyor: çıkarılmazsa ceza top-50'sinde yalnızca 11 madde ortak kalıyor, hukukta 36.
 - Sınır: eklenen hatalar rastgele. Gerçek hatalar sistematikse etki daha büyük olabilir.
 
-**Şekil 3 sende:** `outputs/08_fig_robustness.png`. `outputs/07_fig_top50.png` yer kalırsa Şekil 4 olur.
+**Şekil 3 sende:** `outputs/08_fig_measured_error.png`. `outputs/07_fig_top50.png` yer kalırsa Şekil 4 olur.
 
 ## 4. Sunum: yaklaşık 2:15
 - [ ] Sıralamalar, kalıp maddelerin etkisi ve hata deneyi. Ana mesaj: ceza sıralaması çıkarım hatasına dayanıklı, hukuk daha kırılgan. Yeni sonuç farklı çıkarsa mesajı değiştir.
 - [ ] Çalış: null model neyi koruyor, neyi karıştırıyor? Gerçek hata oranını kullanmak sonucu nasıl değiştirdi?
+
+**Slaytların ve İngilizce konuşman:** `sunum_final/Group3_Final_Presentation.pdf` ve `sunum_final/speech_EN.md`. Süreler oradaki tabloda.
 
 ## Ortak sıra
 | Adım | Kim | Neyi bekler |

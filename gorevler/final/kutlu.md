@@ -57,6 +57,8 @@ Kararların (parantez: satır sayısı, yoksa 1):
 - [ ] Precision/recall ve hata türleri. Ana mesaj: bulunan atıfların çoğu doğru, asıl sorun kaçırılanlar.
 - [ ] Çalış: strict ve lenient farkı nedir? Hakemlikten sonra ne değişti?
 
+**Slaytların ve İngilizce konuşman:** `sunum_final/Group3_Final_Presentation.pdf` ve `sunum_final/speech_EN.md`. Süreler oradaki tabloda.
+
 ## Ortak sıra
 | Adım | Kim | Neyi bekler |
 |---|---|---|

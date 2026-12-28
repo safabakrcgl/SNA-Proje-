@@ -40,6 +40,7 @@ Kararların (parantez: satır sayısı, yoksa 1):
 ## 2. Notebook'lar: 01 ve 02
 - [ ] Safa'nın push'undan sonra `git pull` yap. 23 öğrencinin dosyası `annotations/` içinde olmalı.
 - [ ] Safa'dan gelen birleşik çizelgeyi `outputs/private/01_conflicts_to_review.csv` olarak koy.
+- [ ] **01'e maddesiz atıfları `rejected` yapan bir kural ekleme.** İki değerlendiricinin de bulduğu 85 eksik atıfın hepsi (8'i maddesiz) `confirmed` kalmalı. Eklediysen yalnızca o değişikliği geri al.
 - [ ] `01_merge_annotations.ipynb`'yi çalıştır. Kontrol: 58 `verdict_final` dolu, 300 karar, 884 atıf.
 - [ ] `02_kappa.ipynb`'yi çalıştır. **Kappa değişmemeli**, çünkü ilk iki etiketi kullanır: genel 0,76, ceza 0,63, hukuk 0,83. Değişirse dur ve Safa'ya haber ver.
 - [ ] `outputs/01_*`, `outputs/02_*` ve `docs/02_caglar_slayt.md` dosyalarını push et, Kutluay'a haber ver.
@@ -55,6 +56,8 @@ Kararların (parantez: satır sayısı, yoksa 1):
 ## 4. Sunum: yaklaşık 1:45
 - [ ] Değerlendirme süreci ve uyum. Hakemlikte kaç satırın nasıl çözüldüğünü bir cümleyle söyle.
 - [ ] Çalış: ham uyum %97 iken ceza kappası neden 0,63? (Etiketlerin çoğu `correct`, şansla beklenen uyum yüksek.)
+
+**Slaytların ve İngilizce konuşman:** `sunum_final/Group3_Final_Presentation.pdf` ve `sunum_final/speech_EN.md`. Süreler oradaki tabloda.
 
 ## Ortak sıra
 | Adım | Kim | Neyi bekler |

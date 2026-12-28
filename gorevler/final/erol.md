@@ -55,6 +55,8 @@ Hakemlik bu ikisini değiştirmez, **beklemeden başlayabilirsin**.
 - [ ] Kapsam ve en önemli üç veri sorunu. Ana mesaj: ağ ceza kararlarını hukuktan daha iyi kapsıyor, daireler arasında büyük fark var.
 - [ ] Çalış: düşük atıf oranı neden kesin hata sayılmaz? 2025 yılı neden dikkatli kullanılmalı?
 
+**Slaytların ve İngilizce konuşman:** `sunum_final/Group3_Final_Presentation.pdf` ve `sunum_final/speech_EN.md`. Süreler oradaki tabloda.
+
 ## Ortak sıra
 | Adım | Kim | Neyi bekler |
 |---|---|---|

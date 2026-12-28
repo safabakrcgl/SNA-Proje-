@@ -38,7 +38,7 @@ Kararların (parantez: satır sayısı, yoksa 1):
 
 ## 2. Koordinasyon
 - [ ] Hakem formları GitHub'da: `outputs/private/hakem/`. Herkese kendi formunu doldurmasını hatırlat.
-- [ ] Yerel değişiklikleri GitHub'a gönder. Çağlar 10 yeni anotasyon dosyası olmadan 01'i çalıştıramaz.
+- [x] Yerel değişiklikler GitHub'da.
 - [ ] Gelen beş CSV'yi tek çizelgede birleştir (bu bilgisayardaki Claude yapabilir), Çağlar'a özelden gönder.
 - [ ] `docs/06_data_issues.md` raporunu hocaya gönder.
 - [ ] Final paketinin adını, içeriğini, teslim yolunu ve bireysel anotasyonların teslimini hocanın duyurusundan doğrula.
@@ -51,8 +51,11 @@ Kararların (parantez: satır sayısı, yoksa 1):
 
 ## 4. Sunum: yaklaşık 1:30
 - [ ] Açılış: soru ve örneklem. Kapanış: 18 Aralık'taki "Next steps" yerine RQ1'in cevabı.
-- [ ] Final sunumunu ayrı sürüm olarak hazırla, 18 Aralık dosyasının üzerine yazma.
+- [x] Taslak hazır: `sunum_final/`, konuşma metni `sunum_final/speech_EN.md`.
+- [ ] 01-04 ve 08 bitince sunumu yenile: `python sunum_final/build_final.py`.
 - [ ] Ortak provayı topla. Final ZIP'ine ham veri, karar metni ve hakem dosyaları girmez.
+
+**Slaytların ve İngilizce konuşman:** `sunum_final/Group3_Final_Presentation.pdf` ve `sunum_final/speech_EN.md`. Süreler oradaki tabloda.
 
 ## Ortak sıra
 | Adım | Kim | Neyi bekler |

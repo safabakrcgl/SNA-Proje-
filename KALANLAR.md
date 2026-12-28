@@ -1,6 +1,6 @@
 # Grup 3: final için kalanlar
 
-**Final sunum: 29 Aralık 2026 Salı, 10 dakika.** Durum kontrolü: 28 Aralık, 16:25.
+**Final sunum: 29 Aralık 2026 Salı, 10 dakika.** Son güncelleme: 28 Aralık akşamı.
 
 ## Kim ne yapıyor
 | Kişi | Hakemlik | Notebook | Metin | Sunum |
@@ -15,14 +15,16 @@ Konuşma toplamı 9:15, geçişlere 45 saniye kalıyor.
 
 ## Bugün, sırayla
 
-### 1. Hakemlik (beş kişi) - BAŞLAMADI
+### 1. Hakemlik (beş kişi) - SÜRÜYOR
 Kişisel görev dosyaları: `gorevler/final/`. Hakem formları: `outputs/private/hakem/` (GitHub'da, herkes yalnızca kendi formunu doldurur).
 
-- [ ] 58 uyuşmazlığa üçüncü göz bakacak. Şu an **58'in 58'i boş**.
+- [ ] 58 uyuşmazlığa üçüncü göz bakacak. Birleşik çizelgeye henüz karar girilmedi, beş kişinin CSV'si bekleniyor.
   - 24 satır etiket farkı: `correct`, `wrong_law`, `wrong_article` veya `not_statute` yazılacak.
   - 34 satır olası eksik atıf: `confirmed` veya `rejected` yazılacak.
 - [ ] Kimse kendi incelediği karara hakemlik yapmayacak. Dağılım aşağıda.
 - [ ] Karar metni okunacak, tahminle doldurulmayacak. Yalnızca `verdict_final` sütunu değişecek.
+
+**Maddesiz atıf kuralı:** Metinde yalnızca kanun geçiyor, madde yazmıyorsa bu geçerli bir atıftır (01 notebook'undaki kural). İki değerlendiricinin de bulduğu 85 eksik atıf (8'i maddesiz) `confirmed` kalır, bunlara hakemlik yapılmaz. 28 Aralık'ta kısa süre yayında kalan "maddesiz atıf sayılmaz" kuralı yanlıştı.
 
 **Hakemlik dağılımı** (parantez: satır sayısı, yoksa 1)
 
@@ -39,7 +41,7 @@ Dosya: `outputs/private/01_conflicts_to_review.csv`. Karar metni içerdiği içi
 ### 2. Sayıları yenilemek - hakemlikten sonra
 - [ ] Eksik Python paketlerini kur: statsmodels, networkx, igraph, nbconvert (Python 3.12).
 - [ ] 01-04 notebook'larını yeniden çalıştır. Kappa değişmemeli, precision ve recall değişebilir.
-- [ ] 08: Kerem hata oranını 03'ün tablosundan dal bazında okuyacak şekilde değiştirdiğini söyledi (28 Aralık). **Henüz GitHub'da değil**, buradaki kopya hâlâ %10 varsayıyor. 01 ve 03 bitince Kerem yenileyecek.
+- [ ] 08: Kerem ölçülen oranları 03'ün tablosundan okutuyor (`outputs/08_measured_error.csv`). 03 yenilenince 08 bir kez daha çalışacak.
 - [ ] Mümkünse 01-08'in tamamını temiz kernel ile baştan çalıştır (tekrarlanabilirlik notun %20'si).
 
 ### 3. Teslim edilecekler
@@ -47,17 +49,18 @@ Dosya: `outputs/private/01_conflicts_to_review.csv`. Karar metni içerdiği içi
 |---|---|
 | 1 sayfalık analiz planı | Hazır: `docs/00_analysis_plan.md`, PDF'i `output/pdf/00_analysis_plan.pdf` |
 | 8 notebook | Hazır, son çalıştırma bekliyor |
-| 2-4 şekil | Adaylar var, final seçimi yapılmadı |
+| 2-4 şekil | Adaylar hazır, metin için son seçim yapılmadı |
 | 1-2 tablo | Yapılmadı (öneri: kappa + precision/recall, hata türleri) |
-| 2 sayfa yöntem ve bulgular, İngilizce | **Yapılmadı** |
-| 10 dakikalık İngilizce final sunumu | **Yapılmadı**, elde yalnızca 18 Aralık sürümü var |
-| Prova metinleri (İngilizce, Türkçe) | **Yapılmadı**, 18 Aralık metinleri temel alınabilir |
+| 2 sayfa yöntem ve bulgular, İngilizce | Kerem'in paragrafı hazır (`docs/08_kerem_final_EN.md`), diğerleri bekleniyor |
+| 10 dakikalık İngilizce final sunumu | Taslak hazır: `sunum_final/`, hakemlikten sonra yenilenecek |
+| Prova metinleri | İngilizcesi hazır: `sunum_final/speech_EN.md`. Türkçesi yok |
 | Final ZIP'i | **Yapılmadı** |
 
-Şekil adayları: `outputs/03_fig_pr.png`, `outputs/05_fig_coverage.png`, `outputs/07_fig_top50.png`, `outputs/08_fig_robustness.png`.
+Şekil adayları: `outputs/03_fig_pr.png`, `outputs/05_fig_coverage.png`, `outputs/07_fig_top50.png`, `outputs/08_fig_measured_error.png`.
 
 ### 4. Sunumda değişecekler
-- [ ] 14. slayttaki "Next steps" yerine gerçek sonuç ve RQ1'in cevabı.
+- [x] "Next steps" yerine RQ1'in cevabı kondu.
+- [ ] 01-04 ve 08 bitince sunumu yenile: `python sunum_final/build_final.py`.
 - [ ] Her sayıda dal, dönem ve n; karşılaştırmalarda baseline veya null.
 - [ ] Beş kişinin konuşma sırası ve süresi, birlikte en az bir prova.
 
@@ -66,7 +69,7 @@ Dosya: `outputs/private/01_conflicts_to_review.csv`. Karar metni içerdiği içi
 - [ ] Final paketinin adını, içeriğini ve teslim yolunu hocanın duyurusundan doğrula.
 - [ ] Bireysel 24 kararlık anotasyonların nasıl teslim edileceğini doğrula.
 - [ ] Yapay zekâ desteği konusunu netleştir: Safa'nın 24 kararındaki etiketler yapay zekâ önerisiyle yapıldı. Diğer üyelere de sor, yöntem bölümüne bir cümle ekle. Kappa "tamamen bağımsız iki insan" diye anlatılmamalı.
-- [ ] Yereldeki değişiklikleri commit edip gönder. Tablolar, 10 kişinin anotasyonları ve İngilizce notlar henüz GitHub'da değil.
+- [x] Anotasyonlar, tablolar, formlar ve sunum GitHub'da.
 
 ## Hazır olanlar
 - 23 kişinin anotasyonu geldi, 300 kararın hepsi iki kişi tarafından incelendi.
