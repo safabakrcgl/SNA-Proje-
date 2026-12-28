@@ -17,7 +17,7 @@
 ## 1. Hakemlik: 12 satır
 İki değerlendirici bu satırlarda anlaşamadı. Sen üçüncü gözsün, bu kararların hiçbirini daha önce etiketlemedin.
 
-1. Safa'nın özelden gönderdiği `hakem_Safa_Bakircioglu.html` dosyasını tarayıcıda aç. Karar metni içinde.
+1. `git pull` yap, `outputs/private/hakem/hakem_Safa_Bakircioglu.html` dosyasını bilgisayarda tarayıcıyla aç. Karar metni içinde.
 2. Metni oku, her satır için seçim yap:
    - "Sistemin bulduğu atıf": `correct`, `wrong_law`, `wrong_article` veya `not_statute`.
    - "Kaçırılmış atıf": metinde varsa ve sistem bulmamışsa `confirmed`, değilse `rejected`.
@@ -37,7 +37,7 @@ Kararların (parantez: satır sayısı, yoksa 1):
 - `YRG_6CD_2009_8363_2010_3381`
 
 ## 2. Koordinasyon
-- [ ] Hakem formlarını özelden gönder: `outputs/private/hakem/hakem_*.html`. Herkese yalnızca kendi dosyası.
+- [ ] Hakem formları GitHub'da: `outputs/private/hakem/`. Herkese kendi formunu doldurmasını hatırlat.
 - [ ] Yerel değişiklikleri GitHub'a gönder. Çağlar 10 yeni anotasyon dosyası olmadan 01'i çalıştıramaz.
 - [ ] Gelen beş CSV'yi tek çizelgede birleştir (bu bilgisayardaki Claude yapabilir), Çağlar'a özelden gönder.
 - [ ] `docs/06_data_issues.md` raporunu hocaya gönder.

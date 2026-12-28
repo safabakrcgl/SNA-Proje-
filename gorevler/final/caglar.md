@@ -17,7 +17,7 @@
 ## 1. Hakemlik: 12 satır
 İki değerlendirici bu satırlarda anlaşamadı. Sen üçüncü gözsün, bu kararların hiçbirini daha önce etiketlemedin.
 
-1. Safa'nın özelden gönderdiği `hakem_Umut_Caglar_Celik.html` dosyasını tarayıcıda aç. Karar metni içinde.
+1. `git pull` yap, `outputs/private/hakem/hakem_Umut_Caglar_Celik.html` dosyasını bilgisayarda tarayıcıyla aç. Karar metni içinde.
 2. Metni oku, her satır için seçim yap:
    - "Sistemin bulduğu atıf": `correct`, `wrong_law`, `wrong_article` veya `not_statute`.
    - "Kaçırılmış atıf": metinde varsa ve sistem bulmamışsa `confirmed`, değilse `rejected`.

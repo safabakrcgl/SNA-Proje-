@@ -16,7 +16,7 @@ Konuşma toplamı 9:15, geçişlere 45 saniye kalıyor.
 ## Bugün, sırayla
 
 ### 1. Hakemlik (beş kişi) - BAŞLAMADI
-Kişisel görev dosyaları: `gorevler/final/`. Hakem formları: `outputs/private/hakem/` (özelden gönderilir).
+Kişisel görev dosyaları: `gorevler/final/`. Hakem formları: `outputs/private/hakem/` (GitHub'da, herkes yalnızca kendi formunu doldurur).
 
 - [ ] 58 uyuşmazlığa üçüncü göz bakacak. Şu an **58'in 58'i boş**.
   - 24 satır etiket farkı: `correct`, `wrong_law`, `wrong_article` veya `not_statute` yazılacak.
