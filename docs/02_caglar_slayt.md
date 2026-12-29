@@ -18,14 +18,14 @@ Figür: `outputs/02_fig_kappa.png`. Kaynak tablolar: `01_gold_merged.csv`, `02_k
 | Dönem: 2017–2025 | 90 | 347 | %97 | %88 | 0,79 [0,57; 0,97] | 0,79 | önemli |
 
 - **Çakışma:** 884 atıfın 24 tanesinde (%3) etiketler farklı (ceza 14, hukuk 10).
-- **Çözüm:** üçüncü kişi metne bakıp karar verir. Çözülen 20, bekleyen 4.
+- **Çözüm:** üçüncü kişi metne bakıp karar verir. Çözülen 24, bekleyen 0.
 - **Kaçırılan atıflar:** iki tarafın da teslim ettiği 300 karardan 69 tanesinde en az bir ekleme var; bunlarda ortalama Jaccard 0,67 (rastgele eşleme: 0,00). Tek kişinin bulduğu atıf: 34.
 
 ## Konuşma notu
 
 1. "Her karara iki kişi atandı. İki geçerli etiketin bulunduğu atıflarda uyumu ölçtük."
 2. "Ham uyum %97; ama şansla bile %89 uyum beklenirdi. Şans payını çıkarınca kappa 0,76."
-3. "24 atıfta anlaşamadık; bunları üçüncü bir kişi metne bakarak çözüyor, 4 tanesi bekliyor."
+3. "24 atıfta anlaşamadık; bunları üçüncü bir kişi metne bakarak çözüyor, 0 tanesi bekliyor."
 
 ## Dürüstçe söylenecek sınırlar
 

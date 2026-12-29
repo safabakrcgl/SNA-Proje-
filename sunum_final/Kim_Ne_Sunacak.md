@@ -1,6 +1,6 @@
 # Kim ne sunacak?
 
-Final sunumu, 29 Aralık 2026. Sayılar ön sonuç: 11 hakem kararı bekleniyor.
+Final sunumu, 29 Aralık 2026. Sayılar son hali: bütün hakem kararları işlendi.
 
 > Bu dosyayı `sunum_final/build_final.py` üretir, elle düzenlemeyin.
 
@@ -12,6 +12,27 @@ Final sunumu, 29 Aralık 2026. Sayılar ön sonuç: 11 hakem kararı bekleniyor.
 | Erol Kahyaoğlu | 8–9 | 1:45 |
 | Kerem Adalı | 10–13 | 2:30 |
 | **Toplam** | 1–15 | **9:40** |
+
+## Gelişim sunumundan bu yana ne değişti?
+
+Katı (strict) puanlama, 300 karar, 2006–2025.
+
+| | Gelişim sunumu | Şimdi |
+|---|---|---|
+| Precision, genel | %92,9 | %94,0 |
+| Precision, ceza | %95,3 | %96,1 |
+| Precision, hukuk | %88,6 | %90,5 |
+| Recall, genel | %83,9 | %84,9 |
+| Recall, ceza | %85,1 | %86,2 |
+| Recall, hukuk | %81,6 | %82,6 |
+| Yanlış atıf | 63 | 53 |
+| Eksik atıf | 119 | 110 |
+| Kappa | 0,76 | 0,76 |
+
+- Tartışmalı 24 etiketin 10 tanesi doğru çıktı, 14 tanesi hata olarak kaldı. 34 olası eksik atıfın 25 tanesi onaylandı, 9 tanesi reddedildi.
+- Kappa ilk iki etiketten hesaplandığı için değişmez.
+- Gelişim sunumunda hata simülasyonu varsayılan oranlarla yapılmıştı. Şimdi ölçtüğümüz oranları kullanıyoruz: ilk 50’de cezada 48, hukukta 42 madde kalıyor.
+- Sunumun sonundaki yedek slaytta bu karşılaştırma var. Hoca sorarsa oraya geç.
 
 ## Safa Bakırcıoğlu: slayt 1–2, 14–15
 
@@ -37,7 +58,7 @@ Gerçek bir hata örneği. Sistem madde numarasını (364) doğru bulmuş ama ka
 
 ### Slayt 14: Cevabımız (40 sn)
 
-Araştırma sorusunun cevabı: var olan bağlantılar çoğunlukla doğru (%94), ama gerçek atıfların yaklaşık %15 kadarı eksik veya yanlış yere bağlı. 58 anlaşmazlığın 47 tanesi çözüldü, 11 tanesi bekliyor. Bu yüzden sayılar ön sonuç.
+Araştırma sorusunun cevabı: var olan bağlantılar çoğunlukla doğru (%94), ama gerçek atıfların yaklaşık %15 kadarı eksik veya yanlış yere bağlı. 58 anlaşmazlığın hepsi çözüldü.
 
 **Ne söyleyeceksin?**
 - %94 precision, %85 recall.
@@ -59,7 +80,7 @@ Teşekkür ve sorular.
 
 ### Slayt 3: 300 kararı üç adımda kontrol ettik (45 sn)
 
-Yöntemi anlatıyor. İki dal × üç dönem × 50 karar = 300 karar. Her karara iki kişi baktı, anlaşamadıkları yerde üçüncü kişi karar verdi. 58 anlaşmazlığın 47 tanesi çözüldü, 11 tanesi bekliyor. Bu yüzden sayılar ön sonuç.
+Yöntemi anlatıyor. İki dal × üç dönem × 50 karar = 300 karar. Her karara iki kişi baktı, anlaşamadıkları yerde üçüncü kişi karar verdi. 58 anlaşmazlığın hepsi çözüldü.
 
 **Ne söyleyeceksin?**
 - 300 karar, 884 atıf, karar başına iki kişi.
@@ -94,11 +115,11 @@ Precision: sistemin bulduklarının kaçı doğru? %94. Recall: gerçek atıflar
 **Ne söyleyeceksin?**
 - İki kavramı birer cümleyle açıkla.
 - Alt satırı göster: %94 ve %85.
-- Ceza %96, hukuk %90 precision. Fark anlamlı (p = 0,003).
+- Ceza %96, hukuk %90 precision. Fark anlamlı (p = 0,001).
 - Lenient puanlamada recall %88.
 
 **Sorulursa**
-- *Recall’u nasıl hesapladınız?* Doğru bulunan 830, kaçırılan veya yanlış bağlanan 151. 830 / 981 = %85.
+- *Recall’u nasıl hesapladınız?* Doğru bulunan 831, kaçırılan veya yanlış bağlanan 148. 831 / 979 = %85.
 - *Strict ve lenient farkı ne?* Strict, yanlış bağlanan atıfı hem yanlış hem de eksik sayar. Lenient yalnızca yanlış sayar.
 
 ### Slayt 6: Zamanla değişti mi? (25 sn)
@@ -111,18 +132,19 @@ Aynı sonuçlar dal ve dönem kırılımında. Çizgiler güven aralığı. Aral
 
 **Sorulursa**
 - *Hukukta sistem kötüleşti mi?* Bunu söyleyemeyiz. O grupta yalnızca 50 karar var, aralıklar örtüşüyor.
+- *Cezada precision %99 iken %94 olmuş, bu düşüş değil mi?* Bir düşüş eğilimi var ama sınırda kalıyor (Fisher p = 0,051, eşik 0,05). Bu yüzden kesin bir değişim demiyoruz.
 
 ### Slayt 7: Hata türleri (45 sn)
 
-54 yanlış atıf var: 31 yanlış kanun, 16 kanun atfı değil, 7 yanlış madde. Kaçırılan atıf ise 113. Asıl sorun kaçırılanlar.
+53 yanlış atıf var: 31 yanlış kanun, 15 kanun atfı değil, 7 yanlış madde. Kaçırılan atıf ise 110. Asıl sorun kaçırılanlar.
 
 **Ne söyleyeceksin?**
 - Çubukları, sonra sağdaki büyük sayıyı göster.
-- Önemli bulgu: kanun numarası maddenin yanında yazmıyorsa sistem bağlamdan tahmin ediyor ve 38 atıfın 25 tanesi yanlış çıkıyor. Diğerlerinde 846 atıfın 29 tanesi.
+- Önemli bulgu: kanun numarası maddenin yanında yazmıyorsa sistem bağlamdan tahmin ediyor ve 38 atıfın 25 tanesi yanlış çıkıyor. Diğerlerinde 846 atıfın 28 tanesi.
 - Sözü Erol’a ver.
 
 **Sorulursa**
-- *Bütün eksik atıflar kesin mi?* 85 tanesini iki kişi de buldu. Yalnız bir kişinin bulduğu 34 tanesine üçüncü kişi baktı, 7 tanesi bekliyor.
+- *Bütün eksik atıflar kesin mi?* 85 tanesini iki kişi de buldu. Yalnız bir kişinin bulduğu 34 tanesine üçüncü kişi baktı.
 - *Bu sorun nasıl düzelir?* Kanun numarası metinde açık değilse atıf işaretlenmeli veya ağdan çıkarılıp sonuç yeniden bakılmalı.
 
 ## Erol Kahyaoğlu: slayt 8–9

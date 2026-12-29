@@ -2,7 +2,7 @@
 
 > `sunum_final/build_final.py` writes this file. Do not edit it by hand.
 
-**Status:** Preliminary: 11 of 58 disagreements are still open.
+**Status:** A third reviewer resolved all 58 disagreements.
 
 | Speaker | Slides | Time |
 |---|---|---|
@@ -24,7 +24,7 @@ In our network, a link means that a decision cites an article. Here the system f
 
 ## 3. Çağlar · 45 sec
 
-We used 300 decisions. Half are criminal and half are civil, with 50 from each branch in each of three periods. Two reviewers checked every decision. They labelled 884 citations and also listed citations that the system missed. They disagreed in 58 places. A third group member, who had not labelled that decision before, made the final choice. Some labels and third reviews used AI suggestions. We still have 11 open cases, so some results are preliminary.
+We used 300 decisions. Half are criminal and half are civil, with 50 from each branch in each of three periods. Two reviewers checked every decision. They labelled 884 citations and also listed citations that the system missed. They disagreed in 58 places. A third group member, who had not labelled that decision before, made the final choice. Some labels and third reviews used AI suggestions.
 
 ## 4. Çağlar · 60 sec
 
@@ -32,7 +32,7 @@ The reviewers gave the same label to 860 of 884 citations. That is 97%. But most
 
 ## 5. Kutluay · 55 sec
 
-Precision asks how many of the found citations are right. Recall asks how many of the real citations the system found. Under strict scoring, precision is 94% and recall is 85%. Precision is higher in criminal cases, 96% against 90%, and this difference is significant. Strict scoring also counts a wrong link as a missed one. With lenient scoring, recall is 88%. These numbers may change when the last disagreements are resolved.
+Precision asks how many of the found citations are right. Recall asks how many of the real citations the system found. Under strict scoring, precision is 94% and recall is 85%. Precision is higher in criminal cases, 96% against 90%, and this difference is significant. Strict scoring also counts a wrong link as a missed one. With lenient scoring, recall is 88%.
 
 ## 6. Kutluay · 25 sec
 
@@ -40,7 +40,7 @@ We also split the results by period. Criminal recall stays between 85% and 87%. 
 
 ## 7. Kutluay · 45 sec
 
-We found 54 wrong citations. In 31 of them the law was wrong. In 16 the text was not a statute reference. Only 7 had the wrong article. The risk is highest when the law number is not written next to the article. Then 25 of 38 links were wrong. But missing citations are the bigger problem. We counted 113. 85 of them were reported by both reviewers. Erol will now look at the full data set.
+We found 53 wrong citations. In 31 of them the law was wrong. In 15 the text was not a statute reference. Only 7 had the wrong article. The risk is highest when the law number is not written next to the article. Then 25 of 38 links were wrong. But missing citations are the bigger problem. We counted 110. 85 of them were reported by both reviewers. Erol will now look at the full data set.
 
 ## 8. Erol · 60 sec
 

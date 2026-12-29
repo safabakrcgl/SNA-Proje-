@@ -153,6 +153,31 @@ def table():
             els.append(Text(x + .2, top + .72 + r * rh, w - .4, rh, v, 18, WINE if r == 2 else INK, bold=r == 2 or al == 'left', align=al, valign='middle'))
     return els
 
+def before_review(branch=None):
+    """Strict results from the first two labels only, as in the progress presentation."""
+    g, m = (d if branch is None else d[d.branch == branch] for d in (gold, missed))
+    v = g.verdict_strict
+    tp, fp = int((v == 'correct').sum()), int((v != 'correct').sum())
+    return dict(TP=tp, FP=fp, missed=len(m), precision=tp / (tp + fp), recall=tp / (tp + len(m) + int(v.isin(['wrong_law', 'wrong_article']).sum())))
+
+OLD = {b: before_review(None if b == 'all' else b) for b in P}
+_d, _s = gold[(gold.agree == 0) & gold.verdict_final.notna()], missed[(missed.found_by != 'both') & missed.verdict_final.notna()]
+FIXED, CONFIRMED, REJECTED = int((_d.verdict_final == 'correct').sum()), int((_s.verdict_final == 'confirmed').sum()), int((_s.verdict_final == 'rejected').sum())
+if not PRELIM:
+    assert OLD['all']['FP'] - FIXED == int(kinds.sum()) and OLD['all']['missed'] - REJECTED == err['missed']
+
+def compare_table():
+    cols = [(.75, 4.6, 'Criminal and civil', 'left'), (5.35, 3.6, 'Progress talk', 'right'), (8.95, 3.62, 'After third review' if not PRELIM else 'Now', 'right')]
+    o, a = OLD['all'], P['all']
+    data = [('Precision', f"{o['precision']:.1%}", f'{a.precision:.1%}'), ('Recall', f"{o['recall']:.1%}", f'{a.recall:.1%}'),
+            ('Wrong citations', str(o['FP']), str(int(kinds.sum()))), ('Missing citations', str(o['missed']), str(err['missed']))]
+    top, rh = 2.05, .74
+    els = [Rect(.75, top, 11.82, .62, WINE)] + [Text(x + .2, top, w - .4, .62, l, 15.5, PAPER, bold=al == 'left', align=al, valign='middle') for x, w, l, al in cols]
+    for i, vals in enumerate(data):
+        for (x, w, _, al), v, c in zip(cols, vals, (INK, MUTED, WINE)):
+            els.append(Text(x + .2, top + .62 + i * rh, w - .4, rh, v, 19, c, bold=c != MUTED, align=al, valign='middle'))
+    return els
+
 def build():
     S, N = [], []
     def add(who, sec, speech, *els):
@@ -284,9 +309,14 @@ def build():
     add('Safa', 5, 'Thank you for listening. We are happy to take your questions.', Rect(0, 0, W, H, DARK),
         Text(0, 2.95, W, 1.3, 'Thank you', 60, PAPER, bold=True, align='center', valign='middle'))
 
+    # Backup slide after the closing slide. It has no speaker and no time.
+    S.append(header('The third review changed few results', f'Strict scoring, 300 decisions, {len(gold)} citations, 2006–2025') + compare_table()
+             + [Text(.75, 5.95, 11.8, .45, f'{FIXED} of {n_dis_ref} disputed labels became correct. {CONFIRMED} of {n_dis_miss} possible misses were confirmed.', 17, INK)]
+             + foot(f"Backup slide  ·  01_merge_annotations.ipynb, 03_precision_recall.ipynb  ·  Kappa stays {kap.loc['overall'].kappa:.2f} because it uses the first two labels. {STATUS}"))
+
     for i, s in enumerate(S, 1):
         full = isinstance(s[0], Rect) and s[0].w == W
-        s.append(Text(11.6, 7.05, 1.45, .3, f'{i} / {len(S)}', 10, PAPER if full else WINE, align='right'))
+        s.append(Text(11.6, 7.05, 1.45, .3, f'{i} / {len(N)}' if i <= len(N) else 'Backup', 10, PAPER if full else WINE, align='right'))
     return S, N
 
 MISS_ALL = 1 - P['all'].recall
@@ -328,6 +358,9 @@ def guide_tr():
     a, c, h, k = P['all'], P['criminal'], P['civil'], kap.loc['overall']
     cells = pr[(pr.scope == 'cell') & (pr.variant == 'strict')]
     rc, rv = (cells[cells.branch == b].recall for b in B2)
+    pc_ = cells[cells.branch == 'criminal'].set_index('period').precision
+    P_CRIM_T = pd.read_csv(OUT / '03_tests.csv').query("test == 'criminal: 2006-2010 vs 2017-2025' and metric == 'precision'").p_value.iloc[0]
+    assert P_CRIM_T > .05, 'Slide 6 says that there is no clear change. Check it again.'
     agree, tot, both = int((gold.agree == 1).sum()), int(kinds.sum()), int((missed.found_by == 'both').sum())
     cr, cv = cov.loc['criminal'], cov.loc['civil']
     durum = f'{DIS} anlaşmazlığın {DIS - PENDING} tanesi çözüldü, {PENDING} tanesi bekliyor. Bu yüzden sayılar ön sonuç.' if PRELIM else f'{DIS} anlaşmazlığın hepsi çözüldü.'
@@ -351,7 +384,8 @@ def guide_tr():
           ('Strict ve lenient farkı ne?', 'Strict, yanlış bağlanan atıfı hem yanlış hem de eksik sayar. Lenient yalnızca yanlış sayar.')]),
         ('Zamanla değişti mi?', 'Aynı sonuçlar dal ve dönem kırılımında. Çizgiler güven aralığı. Aralıklar üst üste biniyor, yani zamanla belirgin bir değişim iddia edemeyiz.',
          [f'Ceza recall {y(rc.min())}–{y(rc.max())}, hukuk {y(rv.min())}–{y(rv.max())} arasında.', 'Hukukta son dönemi göster, “fark var gibi ama kanıt yetmiyor” de.'],
-         [('Hukukta sistem kötüleşti mi?', 'Bunu söyleyemeyiz. O grupta yalnızca 50 karar var, aralıklar örtüşüyor.')]),
+         [('Hukukta sistem kötüleşti mi?', 'Bunu söyleyemeyiz. O grupta yalnızca 50 karar var, aralıklar örtüşüyor.'),
+          (f'Cezada precision {y(pc_["2006-2010"])} iken {y(pc_["2017-2025"])} olmuş, bu düşüş değil mi?', f'Bir düşüş eğilimi var ama sınırda kalıyor (Fisher p = {n(P_CRIM_T, 3)}, eşik 0,05). Bu yüzden kesin bir değişim demiyoruz.')]),
         ('Hata türleri', f'{tot} yanlış atıf var: {err["wrong_law"]} yanlış kanun, {err["not_statute"]} kanun atfı değil, {err["wrong_article"]} yanlış madde. Kaçırılan atıf ise {err["missed"]}. Asıl sorun kaçırılanlar.',
          ['Çubukları, sonra sağdaki büyük sayıyı göster.', f'Önemli bulgu: kanun numarası maddenin yanında yazmıyorsa sistem bağlamdan tahmin ediyor ve {GUESS_N} atıfın {GUESS_X} tanesi yanlış çıkıyor. Diğerlerinde {OTHER_N} atıfın {OTHER_X} tanesi.', 'Sözü Erol’a ver.'],
          [('Bütün eksik atıflar kesin mi?', f'{both} tanesini iki kişi de buldu. Yalnız bir kişinin bulduğu {n_dis_miss} tanesine üçüncü kişi baktı' + (f', {pend_miss} tanesi bekliyor.' if PRELIM else '.')),
@@ -395,9 +429,19 @@ def guide(N):
     durum = f'Sayılar ön sonuç: {PENDING} hakem kararı bekleniyor.' if PRELIM else 'Sayılar son hali: bütün hakem kararları işlendi.'
     head = [(PERSON[w], spans(w), mmss(sum(q[1] for q in N if q[0] == w))) for w in who]
     md = ['# Kim ne sunacak?', '', 'Final sunumu, 29 Aralık 2026. ' + durum, '', '> Bu dosyayı `sunum_final/build_final.py` üretir, elle düzenlemeyin.', '', '| Kişi | Slaytlar | Süre |', '|---|---|---|']
+    y1 = lambda v: ('%' + f'{v * 100:.1f}').replace('.', ',')
+    diff = [('Precision, genel', y1(OLD['all']['precision']), y1(P['all'].precision)), ('Precision, ceza', y1(OLD['criminal']['precision']), y1(P['criminal'].precision)), ('Precision, hukuk', y1(OLD['civil']['precision']), y1(P['civil'].precision)),
+            ('Recall, genel', y1(OLD['all']['recall']), y1(P['all'].recall)), ('Recall, ceza', y1(OLD['criminal']['recall']), y1(P['criminal'].recall)), ('Recall, hukuk', y1(OLD['civil']['recall']), y1(P['civil'].recall)),
+            ('Yanlış atıf', str(OLD['all']['FP']), str(int(kinds.sum()))), ('Eksik atıf', str(OLD['all']['missed']), str(err['missed'])), ('Kappa', *[f"{kap.loc['overall'].kappa:.2f}".replace('.', ',')] * 2)]
+    dnote = [f'Tartışmalı {n_dis_ref} etiketin {FIXED} tanesi doğru çıktı, {len(_d) - FIXED} tanesi hata olarak kaldı. {n_dis_miss} olası eksik atıfın {CONFIRMED} tanesi onaylandı, {REJECTED} tanesi reddedildi.',
+             'Kappa ilk iki etiketten hesaplandığı için değişmez.',
+             f'Gelişim sunumunda hata simülasyonu varsayılan oranlarla yapılmıştı. Şimdi ölçtüğümüz oranları kullanıyoruz: ilk 50’de cezada {KEEP["criminal"]}, hukukta {KEEP["civil"]} madde kalıyor.',
+             'Sunumun sonundaki yedek slaytta bu karşılaştırma var. Hoca sorarsa oraya geç.']
     md += [f'| {p} | {sp} | {t} |' for p, sp, t in head] + [f'| **Toplam** | 1–{len(N)} | **{mmss(sum(q[1] for q in N))}** |', '']
     e = html.escape
     H_ = [f'<section class=c><h1>Kim ne sunacak?</h1><p>Final sunumu, 29 Aralık 2026. {e(durum)}</p><table><tr><th>Kişi<th>Slaytlar<th>Süre</tr>' + ''.join(f'<tr><td>{e(p)}<td>{sp}<td>{t}</tr>' for p, sp, t in head) + f'<tr class=t><td>Toplam<td>1–{len(N)}<td>{mmss(sum(q[1] for q in N))}</tr></table><p>Sunum İngilizce. Buradaki maddeler ne söyleyeceğinin özeti, kelime kelime ezberlemen gerekmiyor.</p></section>']
+    md += ['## Gelişim sunumundan bu yana ne değişti?', '', 'Katı (strict) puanlama, 300 karar, 2006–2025.', '', '| | Gelişim sunumu | Şimdi |', '|---|---|---|', *[f'| {a_} | {b_} | {c_} |' for a_, b_, c_ in diff], '', *[f'- {x}' for x in dnote], '']
+    H_.append('<section class=c><h2 class=n>Gelişim sunumundan bu yana ne değişti?</h2><p>Katı (strict) puanlama, 300 karar, 2006–2025.</p><table class=d><tr><th><th>Gelişim sunumu<th>Şimdi</tr>' + ''.join(f'<tr><td>{a_}<td>{b_}<td><b>{c_}</b></tr>' for a_, b_, c_ in diff) + '</table><ul>' + ''.join(f'<li>{e(x)}</li>' for x in dnote) + '</ul></section>')
     for w in who:
         md += [f'## {PERSON[w]}: slayt {spans(w)}', '']
         H_.append(f'<h2>{e(PERSON[w])} <span>slayt {spans(w)}</span></h2>')
@@ -412,7 +456,7 @@ def guide(N):
 h1{font-size:24pt;color:#772330;margin:0 0 6pt}h2{font-size:18pt;color:#772330;margin:0 0 8pt;break-before:page;border-bottom:1.5pt solid #772330;padding-bottom:4pt}
 h2 span,h3 span{font-weight:400;color:#6B5446;font-size:.75em;margin-left:6pt}h3{font-size:12.5pt;margin:0 0 4pt;color:#412D24}h4{font-size:10.5pt;margin:7pt 0 2pt;color:#772330}
 article{display:grid;grid-template-columns:62mm 1fr;gap:6mm;break-inside:avoid;margin:0 0 5mm}img{width:62mm;border:.5pt solid #DFD2C2}p{margin:0 0 4pt}ul{margin:0;padding-left:14pt}.q{margin:0 0 3pt}
-table{border-collapse:collapse;width:100%;margin:12pt 0}th,td{text-align:left;padding:6pt 8pt;border-bottom:.5pt solid #DFD2C2}th{background:#772330;color:#FCF8F0}.t td{font-weight:700}"""
+table{border-collapse:collapse;width:100%;margin:12pt 0}th,td{text-align:left;padding:6pt 8pt;border-bottom:.5pt solid #DFD2C2}th{background:#772330;color:#FCF8F0}.t td{font-weight:700}h2.n{break-before:auto;margin-top:10mm}.d td,.d th{padding:4pt 8pt}"""
     f = HERE / '_guide.html'
     f.write_text(f'<!doctype html><html lang="tr"><meta charset="utf-8"><title>Kim ne sunacak?</title><style>{css}</style>{"".join(H_)}</html>', encoding='utf-8')
     subprocess.run([bs.CHROME, '--headless', '--disable-gpu', '--no-pdf-header-footer', f'--print-to-pdf={HERE / "Kim_Ne_Sunacak.pdf"}', f.as_uri()], check=True, capture_output=True)
